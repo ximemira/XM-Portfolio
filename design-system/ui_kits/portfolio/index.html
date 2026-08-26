@@ -1,0 +1,89 @@
+<!-- @dsCard group="UI Kits" viewport="1280x720" name="Portfolio – Hero & Projects" -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../_ds_bundle.js"></script>
+
+<style>
+  body { margin: 0; background: var(--white); font-family: var(--font-sans); }
+  .hero { position: relative; background: var(--dark-accent); color: var(--white); padding: 96px 64px 80px; overflow: hidden; min-height: 500px; display: flex; align-items: center; }
+  .hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero-content { position: relative; max-width: 960px; z-index: 1; }
+  .hero-label { font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mint); margin-bottom: 20px; }
+  .hero-title { font-size: 56px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; margin: 0 0 20px 0; }
+  .hero-subtitle { font-size: 19px; line-height: 1.6; color: #c7d0da; max-width: 640px; margin: 0; }
+  .section { padding: 96px 64px; }
+  .section-label { font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dark-accent); margin-bottom: 12px; }
+  .section-title { font-size: 34px; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 48px 0; }
+  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+  .cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 32px; font-size: 15px; font-weight: 700; }
+</style>
+
+<div id="root"></div>
+
+<script type="text/babel">
+  const ns = Object.keys(window).find(k => k.startsWith('XimenaMirandaPortfolioDesignSystem'));
+  const { Button, ProjectCard, WaveField } = window[ns];
+
+  function Hero() {
+    const waveRef = React.useRef(null);
+    return (
+      <div className="hero">
+        <div className="hero-canvas">
+          <WaveField />
+        </div>
+        <div className="hero-content">
+          <div className="hero-label">UX Designer & Researcher</div>
+          <h1 className="hero-title">Ximena Miranda</h1>
+          <p className="hero-subtitle">Design systems, research infrastructure, and the intersection of storytelling and interface craft. 10+ years across banking, cultural heritage, and digital media.</p>
+          <div className="cta">
+            <Button variant="accent">View Work</Button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  function ProjectsSection() {
+    const projects = [
+      {
+        title: 'Entre parcelles et portraits',
+        subtitle: 'Costa Rican digital heritage platform',
+        tags: ['Research', 'UX/UI', 'Storytelling'],
+      },
+      {
+        title: 'Scriven 2026',
+        subtitle: 'Event discovery & planning tool',
+        tags: ['Product', 'Speed', 'PWA'],
+      },
+      {
+        title: 'Peak Financial Group',
+        subtitle: 'KYC forms & design system',
+        tags: ['Systems', 'Research', 'Compliance'],
+      },
+    ];
+
+    return (
+      <section className="section">
+        <div className="section-label">Work</div>
+        <h2 className="section-title">Selected Projects</h2>
+        <div className="projects-grid">
+          {projects.map((p) => (
+            <ProjectCard key={p.title} title={p.title} subtitle={p.subtitle} tags={p.tags} />
+          ))}
+        </div>
+      </section>
+    );
+  }
+
+  const root = ReactDOM.createRoot(document.getElementById('root'));
+  root.render(
+    <>
+      <Hero />
+      <ProjectsSection />
+    </>
+  );
+</script>

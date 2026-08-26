@@ -1,0 +1,108 @@
+<!-- @dsCard group="UI Kits" viewport="1280x720" name="Case Study – Peak Financial" -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+
+<style>
+  body { margin: 0; background: var(--white); font-family: var(--font-sans); }
+  .case-hero { background: var(--dark-accent); color: var(--white); padding: 64px 64px; margin-bottom: 48px; }
+  .case-label { font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mint); margin-bottom: 12px; }
+  .case-title { font-size: 48px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 16px 0; }
+  .case-subtitle { font-size: 18px; color: #c7d0da; margin: 0; }
+  .split-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 64px 64px; align-items: start; }
+  .split-left { }
+  .split-right { background: var(--mint); padding: 48px; clip-path: polygon(4px 0, calc(100% - 4px) 0, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 0 calc(100% - 4px), 0 4px); min-height: 300px; display: flex; align-items: center; justify-content: center; }
+  .panel-label { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dark-accent); margin-bottom: 12px; }
+  .panel-title { font-size: 26px; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 16px 0; }
+  .panel-text { font-size: 18px; line-height: 1.6; color: var(--ink); margin: 0 0 20px 0; }
+  .impact-block { background: var(--yellow); padding: 32px; clip-path: polygon(4px 0, calc(100% - 4px) 0, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 0 calc(100% - 4px), 0 4px); margin-top: 32px; }
+  .impact-label { font-size: 11px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); margin-bottom: 8px; }
+  .impact-stat { font-size: 28px; font-weight: 800; color: var(--ink); margin: 0; }
+</style>
+
+<div id="root"></div>
+
+<script type="text/babel">
+  const ns = Object.keys(window).find(k => k.startsWith('XimenaMirandaPortfolioDesignSystem'));
+  const { Stepper, SummaryTable, Button } = window[ns];
+
+  function CaseStudy() {
+    const [step, setStep] = React.useState(0);
+    
+    const steps = ['Background', 'Research', 'Design', 'Testing', 'Impact'];
+    
+    const content = {
+      0: {
+        title: 'The Problem',
+        text: 'PEAK's financial advisors manage an overwhelming form system. 300+ forms generated excessive support calls, frequent user errors, and visual inconsistencies—impacting efficiency and client service in a highly regulated $13B asset management environment.',
+        rightLabel: 'Context',
+      },
+      1: {
+        title: 'Research Insights',
+        text: 'Triangular testing revealed three critical pain points: unclear entity types causing high error rates, missing definitions preventing completion, and repetitive information requests causing abandonment. Users needed mental models, not just interface clarity.',
+        rightLabel: 'Method: Think-aloud + Heuristic Review',
+      },
+      2: {
+        title: 'Design System',
+        text: 'Applied ISO form standards and developed a comprehensive design system: 18 paragraph styles, 26 interactive components, color-coded hierarchy. Restructured from fragmented to scaffolded flow following user mental models.',
+        rightLabel: 'Output: ~100 forms, unified system',
+      },
+      3: {
+        title: 'Validation',
+        text: 'Two-session A/B study (N=25) showed significant improvements: +0.8 aesthetic appeal, +0.6 focused attention, 3.2/5 vs 2.6/5 overall engagement. Learning effect persisted (+0.4 score, +0.7 immersion, 85% completion both sessions).',
+        rightLabel: 'Result: 40% faster onboarding',
+      },
+      4: {
+        title: 'Impact',
+        text: '95% design recommendation approval. 65% reduction in project delivery time. Customers spontaneously report satisfaction on form updates. Demonstrated that great UX in regulated industries requires equal parts user empathy, stakeholder diplomacy, and systematic execution.',
+        rightLabel: 'Strategic win',
+      },
+    };
+
+    const current = content[step];
+
+    return (
+      <>
+        <div className="case-hero">
+          <div className="case-label">Case Study</div>
+          <h1 className="case-title">Peak Financial Group</h1>
+          <p className="case-subtitle">Redesigning 300+ forms to transform a regulatory touchpoint into an intuitive, confidence-building experience</p>
+        </div>
+
+        <div style={{ padding: '0 64px', marginBottom: '48px' }}>
+          <Stepper steps={steps} currentStep={step} onStepChange={setStep} />
+        </div>
+
+        <div className="split-panel">
+          <div className="split-left">
+            <div className="panel-label">{steps[step]}</div>
+            <h2 className="panel-title">{current.title}</h2>
+            <p className="panel-text">{current.text}</p>
+            {step === 4 && (
+              <div className="impact-block">
+                <div className="impact-label">Impact</div>
+                <div style={{ display: 'grid', gap: 12 }}>
+                  <div><div className="impact-stat">40%</div><div style={{ fontSize: 14, color: 'var(--ink)' }}>faster client onboarding</div></div>
+                  <div><div className="impact-stat">15%</div><div style={{ fontSize: 14, color: 'var(--ink)' }}>reduction in completion time</div></div>
+                </div>
+              </div>
+            )}
+          </div>
+          <div className="split-right">
+            <div style={{ textAlign: 'center', color: 'var(--ink)' }}>
+              <div style={{ fontSize: 12, fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: 12 }}>Visual</div>
+              <div style={{ fontSize: 14 }}>{current.rightLabel}</div>
+            </div>
+          </div>
+        </div>
+      </>
+    );
+  }
+
+  const root = ReactDOM.createRoot(document.getElementById('root'));
+  root.render(<CaseStudy />);
+</script>

@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --font-sans: 'Inter', Helvetica, Arial, sans-serif;
+
+  --font-size-display: 56px;
+  --font-size-h2: 34px;
+  --font-size-h3: 26px;
+  --font-size-body: 18px;
+  --font-size-label: 12px;
+
+  --weight-display: 800;
+  --weight-h2: 800;
+  --weight-h3: 700;
+  --weight-body: 400;
+  --weight-label: 800;
+
+  --tracking-tight: -0.02em;
+  --tracking-label: 0.08em;
+}

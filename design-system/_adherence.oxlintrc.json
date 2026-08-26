@@ -1,0 +1,230 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/**",
+              "components/cards/**",
+              "components/core/**",
+              "components/data/**",
+              "components/motion/**",
+              "components/navigation/**",
+              "components/security/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Inter))/i]",
+        "message": "Font not provided by the design system. Available: Inter."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|children|onClick|disabled|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, children, onClick, disabled."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|accent|secondary)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'accent' | 'secondary'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='DataTable'] > JSXAttribute > JSXIdentifier[name!=/^(?:headers|rows|key|ref|className|style|children)$/]",
+        "message": "<DataTable> doesn't accept that prop. Declared props: headers, rows."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconBadge'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|label|background|size|key|ref|className|style|children)$/]",
+        "message": "<IconBadge> doesn't accept that prop. Declared props: icon, label, background, size."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconBadge'] > JSXAttribute[name.name='background'] > Literal[value!=/^(?:mint|yellow)$/]",
+        "message": "<IconBadge> background must be one of 'mint' | 'yellow'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='NavLink'] > JSXAttribute > JSXIdentifier[name!=/^(?:href|children|key|ref|className|style|children)$/]",
+        "message": "<NavLink> doesn't accept that prop. Declared props: href, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='NdaGate'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|description|password|onUnlock|key|ref|className|style|children)$/]",
+        "message": "<NdaGate> doesn't accept that prop. Declared props: title, description, password, onUnlock."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ProjectCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|subtitle|tags|imageBackground|imagePlaceholder|key|ref|className|style|children)$/]",
+        "message": "<ProjectCard> doesn't accept that prop. Declared props: title, subtitle, tags, imageBackground, imagePlaceholder."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Stepper'] > JSXAttribute > JSXIdentifier[name!=/^(?:steps|activeIndex|onChange|key|ref|className|style|children)$/]",
+        "message": "<Stepper> doesn't accept that prop. Declared props: steps, activeIndex, onChange."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SummaryTable'] > JSXAttribute > JSXIdentifier[name!=/^(?:rows|key|ref|className|style|children)$/]",
+        "message": "<SummaryTable> doesn't accept that prop. Declared props: rows."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='WaveField'] > JSXAttribute > JSXIdentifier[name!=/^(?:strandCount|cols|style|key|ref|className|style|children)$/]",
+        "message": "<WaveField> doesn't accept that prop. Declared props: strandCount, cols, style."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Button": {
+        "replaces": []
+      },
+      "DataTable": {
+        "replaces": []
+      },
+      "IconBadge": {
+        "replaces": []
+      },
+      "NavLink": {
+        "replaces": []
+      },
+      "NdaGate": {
+        "replaces": []
+      },
+      "ProjectCard": {
+        "replaces": []
+      },
+      "Stepper": {
+        "replaces": []
+      },
+      "SummaryTable": {
+        "replaces": []
+      },
+      "WaveField": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--color-accent-primary",
+      "--color-accent-secondary",
+      "--color-border-subtle",
+      "--color-focus-ring",
+      "--color-surface-dark",
+      "--color-surface-page",
+      "--color-text",
+      "--color-text-muted",
+      "--color-text-on-dark",
+      "--dark-accent",
+      "--dark-text",
+      "--font-sans",
+      "--font-size-body",
+      "--font-size-display",
+      "--font-size-h2",
+      "--font-size-h3",
+      "--font-size-label",
+      "--gray-100",
+      "--gray-200",
+      "--gray-500",
+      "--gray-700",
+      "--hatch-pattern",
+      "--ink",
+      "--mint",
+      "--shadow-focus",
+      "--shadow-medium",
+      "--shadow-subtle",
+      "--spacing-2xl",
+      "--spacing-3xl",
+      "--spacing-4xl",
+      "--spacing-5xl",
+      "--spacing-lg",
+      "--spacing-md",
+      "--spacing-sm",
+      "--spacing-xl",
+      "--spacing-xs",
+      "--tracking-label",
+      "--tracking-tight",
+      "--weight-body",
+      "--weight-display",
+      "--weight-h2",
+      "--weight-h3",
+      "--weight-label",
+      "--white",
+      "--yellow"
+    ],
+    "tokenKinds": {
+      "--mint": "color",
+      "--yellow": "color",
+      "--dark-accent": "color",
+      "--dark-text": "font",
+      "--ink": "color",
+      "--white": "color",
+      "--gray-700": "color",
+      "--gray-500": "color",
+      "--gray-200": "color",
+      "--gray-100": "color",
+      "--color-surface-page": "color",
+      "--color-surface-dark": "color",
+      "--color-text": "font",
+      "--color-text-muted": "font",
+      "--color-text-on-dark": "font",
+      "--color-accent-primary": "color",
+      "--color-accent-secondary": "color",
+      "--color-border-subtle": "color",
+      "--color-focus-ring": "color",
+      "--font-sans": "font",
+      "--font-size-display": "font",
+      "--font-size-h2": "font",
+      "--font-size-h3": "font",
+      "--font-size-body": "font",
+      "--font-size-label": "font",
+      "--weight-display": "font",
+      "--weight-h2": "font",
+      "--weight-h3": "font",
+      "--weight-body": "font",
+      "--weight-label": "font",
+      "--tracking-tight": "font",
+      "--tracking-label": "font",
+      "--spacing-xs": "spacing",
+      "--spacing-sm": "spacing",
+      "--spacing-md": "spacing",
+      "--spacing-lg": "spacing",
+      "--spacing-xl": "spacing",
+      "--spacing-2xl": "spacing",
+      "--spacing-3xl": "spacing",
+      "--spacing-4xl": "spacing",
+      "--spacing-5xl": "spacing",
+      "--shadow-subtle": "shadow",
+      "--shadow-medium": "shadow",
+      "--shadow-focus": "shadow",
+      "--hatch-pattern": "other"
+    },
+    "fontFamilies": [
+      "Inter"
+    ]
+  }
+}

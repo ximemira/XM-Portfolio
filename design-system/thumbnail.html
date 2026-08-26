@@ -1,0 +1,27 @@
+<!-- Design system homepage thumbnail -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./styles.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: var(--font-sans); }
+  .hero { background: var(--dark-accent); display: flex; align-items: center; justify-content: center; width: 75%; height: 100vh; }
+  .brand { font-size: 64px; font-weight: 900; letter-spacing: -0.02em; color: var(--white); text-align: center; line-height: 1.1; }
+  .swatches { width: 25%; height: 100vh; display: flex; flex-direction: column; }
+  .swatch { flex: 1; }
+  .s1 { background: var(--white); }
+  .s2 { background: var(--mint); }
+  .s3 { background: var(--yellow); }
+  .s4 { background: var(--ink); }
+</style>
+<div style="display: flex; height: 100vh;">
+  <div class="hero">
+    <div class="brand">Ximena<br>Miranda</div>
+  </div>
+  <div class="swatches">
+    <div class="swatch s1"></div>
+    <div class="swatch s2"></div>
+    <div class="swatch s3"></div>
+    <div class="swatch s4"></div>
+  </div>
+</div>
