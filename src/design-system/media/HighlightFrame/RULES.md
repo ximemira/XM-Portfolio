@@ -35,7 +35,7 @@ A tilted yellow outline that points at one detail of a screenshot.
 - Put the image and the frame in a wrapper with `position: relative` (a `figure` that you control).
 
 ## Don't
-- Don't use it on a `DuotoneImage` with a mint ground: yellow on mint has no contrast.
+- Don't use it on a duotone `Figure` (mint ground): yellow on mint has no contrast.
 
 ## Related
-`DuotoneImage`, `ArrowTag`
+`Figure`, `ArrowTag`

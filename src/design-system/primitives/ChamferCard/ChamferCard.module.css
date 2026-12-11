@@ -31,6 +31,18 @@
   background: var(--color-surface-structure);
 }
 
+.hover-none {
+  /* no feedback */
+}
+
+.hover-yellow {
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.hover-yellow:hover {
+  background: var(--color-surface-structure);
+}
+
 .cut-sm {
   --cut: var(--chamfer-sm);
 }

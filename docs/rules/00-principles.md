@@ -24,6 +24,7 @@ Ink on mint, yellow and white (white on mint fails). 16px minimum reading size, 
 
 1. **Tokens only.** Colours, spacing, type and shape come from `src/styles/tokens/`. Raw hex, off-scale px, shadows and gradients fail lint.
 2. **One home per component.** Every component lives in `src/design-system/<layer>/<Name>/` with the same six files, and is imported from `@ds` only.
-3. **Variation by typed props.** Components accept no `className` or `style`. A new look is a new documented variant.
-4. **Every component has `RULES.md`.** `npm run ds:index` fails without it.
-5. **Accessibility is tested.** `jsx-a11y` lint plus axe on every story in a real browser (including contrast) fail the build; keyboard and screen-reader checks stay manual.
+3. **Compose, don't multiply.** Bigger components are built from smaller ones (`Stack`, `ChamferCard`, `Figure`, `Heading`, `Text`, `StatTile`) and their variants. A new look is first a variant of an existing component, then a recipe documented in its `RULES.md`; only then a new component.
+4. **Variation by typed props.** Components accept no `className` or `style`. A new look is a new documented variant.
+5. **Every component has `RULES.md`.** `npm run ds:index` fails without it.
+6. **Accessibility is tested.** `jsx-a11y` lint plus axe on every story in a real browser (including contrast) fail the build; keyboard and screen-reader checks stay manual.

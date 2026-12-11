@@ -48,7 +48,7 @@ scripts/               Scaffolding, validation, publishing
 - **The catalogue**: [`src/design-system/INDEX.md`](src/design-system/INDEX.md) is generated and lists every component with its status and tokens. Storybook shows each one with all variants, on white, mint and yellow, with an accessibility check.
 - Pages import components from `@ds` only. Components take typed props and no `className` or `style`, so a change to one component updates every place it is used. See [`docs/rules/00-principles.md`](docs/rules/00-principles.md).
 
-Currently in the library: Button, Heading, Text, Label, Link, ArrowTag, ChamferCard, IconBadge, NavLink, SkipLink, DiamondList, ProCon, StatTile, InsightList, SummaryTable, DataTable, plus Foundations pages for colours (with live contrast ratios), typography, spacing and grid, and shape and focus. More are being ported from the earlier version.
+Run `npm run ds:index` to list the current library: see `src/design-system/INDEX.md`. More are being ported from the earlier version.
 
 ## Everyday commands
 

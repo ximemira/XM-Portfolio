@@ -20,12 +20,28 @@
   height: 44%;
 }
 
+.xs {
+  --badge-size: var(--space-4);
+}
+
 .md {
   --badge-size: var(--space-8);
 }
 
 .sm {
   --badge-size: var(--space-6);
+}
+
+.none {
+  border-radius: 0;
+}
+
+/* Without a circle the logo fills its box. */
+.none > svg,
+.none > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .mint {

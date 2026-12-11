@@ -20,6 +20,7 @@ Running text: paragraphs, intro lines, captions and eyebrows.
 ## Variants and props
 | Prop | Type | Default | Notes |
 |---|---|---|---|
+| `strong` | boolean | false | Heavy weight, for the name in a name + description pair (a tool tile). |
 | `variant` | `body` \| `lead` \| `small` \| `eyebrow` | `body` | body 18px, lead italic 20px, small 15px captions, eyebrow muted bold 15px |
 | `as` | `p` \| `span` \| `div` | `p` | Use `span` inside other text. |
 | `lang` | string | none | French and Spanish passages. |

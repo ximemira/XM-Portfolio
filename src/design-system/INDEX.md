@@ -10,8 +10,9 @@ Import every component from `@ds`. Read a component's RULES.md before using or c
 | Grid | layout | beta | `<div>` | --grid-cols, --grid-gutter, --space-4 | [RULES](layout/Grid/RULES.md) |
 | ImpactBand | layout | beta | `<section>` | --color-surface-mint, --marker-size, --border-strong, --space-3, --space-4, --space-6, --font-size-body, --white | [RULES](layout/ImpactBand/RULES.md) |
 | RailSection | layout | beta | `<section>` | --rail-width, --color-surface-structure, --color-surface-mint, --font-size-h2, --font-size-lead, --outline-stroke, --grid-margin | [RULES](layout/RailSection/RULES.md) |
+| Stack | layout | beta | `<div>, <ul>, <ol> or <li>` | --space-1, --space-2, --space-3, --space-4, --space-6 | [RULES](layout/Stack/RULES.md) |
 | TakeawayBand | layout | beta | `<section>` | --color-surface-mint, --border-strong, --space-4, --space-6, --space-8, --font-size-lead, --font-size-body, --weight-heavy | [RULES](layout/TakeawayBand/RULES.md) |
-| DuotoneImage | media | beta | `<figure> with <img>` | --color-surface-mint, --space-1, --font-size-small | [RULES](media/DuotoneImage/RULES.md) |
+| Figure | media | beta | `<figure> with <img>` | --color-surface-mint, --gray-100, --space-1, --duration-fast, --ease-standard | [RULES](media/Figure/RULES.md) |
 | HighlightFrame | media | beta | `<div>` | --color-surface-structure, --border-strong | [RULES](media/HighlightFrame/RULES.md) |
 | Footer | navigation | beta | `<footer>` | --color-surface-mint, --color-surface-page, --space-6, --font-size-h3, --font-size-small, --border-strong, --border-hairline | [RULES](navigation/Footer/RULES.md) |
 | NavBar | navigation | beta | `<header> with <nav>` | --grid-margin, --space-8, --size-target-min, --border-hairline, --color-border-subtle, --font-size-lead, --weight-black | [RULES](navigation/NavBar/RULES.md) |
@@ -22,7 +23,7 @@ Import every component from `@ds`. Read a component's RULES.md before using or c
 | DiamondList | patterns | stable | `<ul> or <ol> with role="list"` | --space-1, --space-4, --marker-size, --font-size-body, --line-height-body, --measure, --weight-heavy, --color-text | [RULES](patterns/DiamondList/RULES.md) |
 | InsightList | patterns | stable | `<section> with a heading and <ul>` | --space-1, --space-2, --marker-size, --font-size-body, --line-height-body, --measure, --color-text | [RULES](patterns/InsightList/RULES.md) |
 | ProCon | patterns | stable | `<ul> with role="list"` | --space-1, --space-4, --marker-size, --color-positive, --color-negative, --font-size-body, --line-height-tight, --measure, --color-text | [RULES](patterns/ProCon/RULES.md) |
-| ProjectCard | patterns | beta | `<article> with one <a>` | --color-surface-page, --chamfer-lg, --font-size-stat, --weight-heavy, --duration-fast, --ease-standard, --focus-ring-width, --focus-ring-offset, --space-2, --space-3, --measure | [RULES](patterns/ProjectCard/RULES.md) |
+| ProjectCard | patterns | beta | `<article> with the title as a link` | --gray-100, --space-2, --space-3, --space-12, --focus-ring-offset | [RULES](patterns/ProjectCard/RULES.md) |
 | StatTile | patterns | stable | `<div> with two <p>` | --space-1, --space-3, --space-12, --font-size-stat, --font-size-small, --weight-black, --weight-bold, --tracking-tight, --color-text, --color-surface-structure, --color-surface-mint, --color-surface-tint | [RULES](patterns/StatTile/RULES.md) |
 | SummaryTable | patterns | stable | `<table> with <th scope="row">` | --space-3, --space-4, --border-strong, --font-size-body, --line-height-tight, --weight-semibold, --weight-regular, --color-surface-structure, --color-text | [RULES](patterns/SummaryTable/RULES.md) |
 | ArrowTag | primitives | stable | `<span>` | --space-1, --space-2, --space-3, --arrow-tag-tip, --color-text, --color-surface-structure, --color-surface-mint, --font-size-small, --weight-bold | [RULES](primitives/ArrowTag/RULES.md) |

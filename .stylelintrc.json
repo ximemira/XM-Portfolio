@@ -31,7 +31,16 @@
       "lower",
       {
         "ignoreProperties": [
-          "font-family", "--font-sans"
+          "font-family",
+          "--font-sans"
+        ]
+      }
+    ],
+    "selector-pseudo-class-no-unknown": [
+      true,
+      {
+        "ignorePseudoClasses": [
+          "global"
         ]
       }
     ]

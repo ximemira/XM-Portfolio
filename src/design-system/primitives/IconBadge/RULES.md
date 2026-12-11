@@ -23,8 +23,8 @@ An icon in a solid mint or yellow circle. Icons come from `lucide-react` (instal
 |---|---|---|---|
 | `icon` | ReactNode | required | e.g. `<Search strokeWidth={2} />`. Use 2px strokes. |
 | `label` | string | none | Visible caption, ink, 15px. |
-| `tone` | `mint` \| `yellow` | `mint` | On a mint ground use `yellow`. |
-| `size` | `sm` \| `md` | `md` | 48 / 64 px. |
+| `tone` | `mint` \| `yellow` \| `none` | `mint` | On a mint ground use `yellow`. `none` shows the icon or logo alone, with no circle (tool logos). |
+| `size` | `xs` \| `sm` \| `md` | `md` | 32 / 48 / 64 px. |
 
 ## Accessibility contract
 - The icon is `aria-hidden`; the caption (or neighbouring text) is the accessible name.

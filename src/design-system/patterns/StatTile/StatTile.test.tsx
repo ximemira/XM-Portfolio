@@ -8,4 +8,10 @@ describe('StatTile', () => {
     expect(container).toHaveTextContent('85%Completion rate');
     expect(screen.getByText('85%')).toBeInTheDocument();
   });
+
+  it('can drop the box and put the label beside the number', () => {
+    const { container } = render(<StatTile value="40%" label="Faster onboarding" tone="none" layout="inline" />);
+    expect(container.firstChild).toHaveClass('none');
+    expect(container).toHaveTextContent('40%Faster onboarding');
+  });
 });

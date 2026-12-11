@@ -13,6 +13,10 @@ type Story = StoryObj<typeof meta>;
 export const Yellow: Story = {};
 export const Mint: Story = { args: { tone: 'mint', value: '+0.8', label: 'Aesthetic appeal' } };
 export const Tint: Story = { args: { tone: 'tint', value: '3.2/5', label: 'Overall engagement' } };
+export const NoBox: Story = { args: { tone: 'none', value: '40%', label: 'Faster onboarding' } };
+/** Label beside the number in small caps: the form used inside a ProjectCard. */
+export const Inline: Story = { args: { tone: 'none', layout: 'inline', value: '<24 hrs', label: 'Research to shipped tool' } };
+export const InlineOnMint: Story = { args: { tone: 'none', layout: 'inline', value: '80%', label: 'Unassisted completion' }, globals: { backgrounds: { value: 'mint' } } };
 export const Row: Story = {
   render: () => (
     <div style={{ display: 'flex', gap: 24 }}>

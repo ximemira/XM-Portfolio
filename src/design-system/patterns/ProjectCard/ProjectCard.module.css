@@ -1,100 +1,12 @@
 .root {
   position: relative;
-  min-height: calc(var(--space-12) * 5);
-  height: 100%;
-  overflow: hidden;
-  background: var(--gray-100);
+  display: block;
   color: var(--color-text);
   font-family: var(--font-sans);
 }
 
-.media {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-}
-
-.still,
-.motion {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: saturate(0.92);
-  transition:
-    transform var(--duration-fast) var(--ease-standard),
-    filter var(--duration-fast) var(--ease-standard),
-    opacity var(--duration-fast) var(--ease-standard);
-}
-
-/* The animated version sits on top of the still and fades in on hover or keyboard focus. */
-.motion {
-  opacity: 0;
-}
-
-.root:hover .still,
-.root:hover .motion {
-  filter: saturate(1);
-  transform: scale(1.04);
-}
-
-.root:hover .motion {
-  opacity: 1;
-}
-
-.root:has(.link:focus-visible) .still,
-.root:has(.link:focus-visible) .motion {
-  filter: saturate(1);
-  transform: scale(1.04);
-}
-
-.root:has(.link:focus-visible) .motion {
-  opacity: 1;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .motion {
-    display: none;
-  }
-
-  .root:hover .still,
-  .root:has(.link:focus-visible) .still {
-    transform: none;
-  }
-}
-
-.caption {
-  position: absolute;
-  inset: auto var(--space-3) var(--space-3);
-  max-width: 35rem;
-  pointer-events: none; /* clicks reach the link through its ::after */
-}
-
-.stack {
-  display: grid;
-  gap: var(--space-2);
-  justify-items: start;
-}
-
-.title {
-  max-width: var(--measure);
-}
-
-/* One link for the whole card: its ::after covers the card, so the accessible name stays the title. */
 .link {
   color: inherit;
-  text-decoration: none;
-}
-
-.link::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-}
-
-.link:hover {
   text-decoration: none;
 }
 
@@ -108,35 +20,43 @@
   outline-offset: calc(var(--focus-ring-offset) * -3);
 }
 
-.impact {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--space-1) var(--space-2);
-  margin: 0;
+.root:hover .link {
+  text-decoration: underline;
+  text-decoration-thickness: var(--border-strong);
+  text-underline-offset: 0.2em;
 }
 
-.value {
-  font-size: var(--font-size-stat);
-  font-variant-numeric: tabular-nums;
-  font-weight: var(--weight-heavy);
-  letter-spacing: var(--tracking-tight);
-  line-height: 1;
+/* Covers the card for mouse and touch. It sits above the caption (which is clipped to its chamfer). */
+.cover {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
 }
 
-.arrow {
-  display: inline-block;
-  transition: transform var(--duration-fast) var(--ease-standard);
+/* overlay: the image fills the card and the caption sits on it, lower left. */
+.overlay {
+  display: grid;
+  height: 100%;
+  min-height: calc(var(--space-12) * 5);
+  overflow: hidden;
+  background: var(--gray-100);
 }
 
-.root:hover .arrow,
-.root:has(.link:focus-visible) .arrow {
-  transform: translateX(var(--space-1));
+.overlay .caption {
+  z-index: 1;
+  grid-area: 1 / 1;
+  align-self: end;
+  max-width: 35rem;
+  margin: var(--space-3);
+}
+
+/* stacked: image above, caption below, normal flow. */
+.stacked .caption {
+  margin-top: var(--space-2);
 }
 
 @media (width < 720px) {
-  .caption {
-    inset-inline: var(--space-2);
-    inset-block-end: var(--space-2);
+  .overlay .caption {
+    margin: var(--space-2);
   }
 }

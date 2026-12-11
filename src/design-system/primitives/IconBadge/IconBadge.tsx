@@ -2,12 +2,13 @@ import type { ReactNode } from 'react';
 import styles from './IconBadge.module.css';
 
 export interface IconBadgeProps {
-  /** An icon element, e.g. `<Mail />` from lucide-react. Decorative: it is hidden from assistive tech. */
+  /** An icon element (`<Mail />` from lucide-react) or a logo `<img alt="" />`. Decorative: it is hidden from assistive tech. */
   icon: ReactNode;
   /** Visible caption under the badge. Without it the badge must sit next to text that names it. */
   label?: string;
-  tone?: 'mint' | 'yellow';
-  size?: 'sm' | 'md';
+  /** none = the icon or logo alone, with no circle (tool logos). */
+  tone?: 'mint' | 'yellow' | 'none';
+  size?: 'xs' | 'sm' | 'md';
 }
 
 /** Icon in a solid circle. The only circle in the system besides flow nodes. */

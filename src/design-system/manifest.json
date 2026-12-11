@@ -99,6 +99,25 @@
     "path": "src/design-system/layout/RailSection"
   },
   {
+    "name": "Stack",
+    "layer": "layout",
+    "status": "beta",
+    "element": "<div>, <ul>, <ol> or <li>",
+    "tokens": [
+      "--space-1",
+      "--space-2",
+      "--space-3",
+      "--space-4",
+      "--space-6"
+    ],
+    "a11y": [
+      "no semantics of its own",
+      "lists get role=\"list\"",
+      "source order is reading order"
+    ],
+    "path": "src/design-system/layout/Stack"
+  },
+  {
     "name": "TakeawayBand",
     "layer": "layout",
     "status": "beta",
@@ -122,21 +141,24 @@
     "path": "src/design-system/layout/TakeawayBand"
   },
   {
-    "name": "DuotoneImage",
+    "name": "Figure",
     "layer": "media",
     "status": "beta",
     "element": "<figure> with <img>",
     "tokens": [
       "--color-surface-mint",
+      "--gray-100",
       "--space-1",
-      "--font-size-small"
+      "--duration-fast",
+      "--ease-standard"
     ],
     "a11y": [
       "image has alt text",
-      "caption sits in the figcaption of the figure",
+      "animated image is decorative and hidden under reduced motion",
+      "caption sits in the figcaption",
       "no information lives only in the colour treatment"
     ],
-    "path": "src/design-system/media/DuotoneImage"
+    "path": "src/design-system/media/Figure"
   },
   {
     "name": "HighlightFrame",
@@ -370,28 +392,22 @@
     "name": "ProjectCard",
     "layer": "patterns",
     "status": "beta",
-    "element": "<article> with one <a>",
+    "element": "<article> with the title as a link",
     "tokens": [
-      "--color-surface-page",
-      "--chamfer-lg",
-      "--font-size-stat",
-      "--weight-heavy",
-      "--duration-fast",
-      "--ease-standard",
-      "--focus-ring-width",
-      "--focus-ring-offset",
+      "--gray-100",
       "--space-2",
       "--space-3",
-      "--measure"
+      "--space-12",
+      "--focus-ring-offset"
     ],
     "a11y": [
-      "one link named by the title",
-      "stretched over the card",
+      "one keyboard link named by the visible title",
+      "a hidden cover link for mouse and touch",
       "title is a real heading",
       "still image has alt",
       "animated image is decorative and hidden under reduced motion",
       "focus ring drawn inside the card",
-      "ink on white caption"
+      "ink text on white or tint caption"
     ],
     "path": "src/design-system/patterns/ProjectCard"
   },

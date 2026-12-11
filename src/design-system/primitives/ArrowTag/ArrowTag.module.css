@@ -22,3 +22,13 @@
 .mint {
   background: var(--color-surface-mint);
 }
+
+.arrow {
+  display: inline-block;
+  margin-inline-start: var(--space-1);
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+:global([data-hover-group]:is(:hover, :has(:focus-visible))) .arrow {
+  transform: translateX(var(--space-1));
+}

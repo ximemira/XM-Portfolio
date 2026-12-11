@@ -14,4 +14,9 @@ describe('ArrowTag', () => {
     render(<ArrowTag tone="mint">Tool</ArrowTag>);
     expect(screen.getByText('Tool').className).toContain('mint');
   });
+
+  it('can add a decorative arrow', () => {
+    const { container } = render(<ArrowTag arrow>View case study</ArrowTag>);
+    expect(container.querySelector('[aria-hidden="true"]')).toHaveTextContent('→');
+  });
 });

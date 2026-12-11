@@ -17,6 +17,11 @@
   background: var(--color-surface-tint);
 }
 
+.none {
+  min-width: 0;
+  padding: 0;
+}
+
 .value {
   margin: 0;
   font-size: var(--font-size-stat);

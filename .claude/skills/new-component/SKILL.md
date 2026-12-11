@@ -4,7 +4,7 @@ description: Add a new design-system component (or a new variant of an existing 
 user-invocable: true
 ---
 
-1. Check `src/design-system/INDEX.md`. If an existing component fits, say so and stop; if a variant would fit, propose it instead of a new component.
+1. Check `src/design-system/INDEX.md`. **Compose, don't multiply.** In this order, prefer: (a) an existing component as it is; (b) a new typed variant of an existing component (for example `ChamferCard hover`, `StatTile layout="inline"`, `Figure treatment`); (c) a composition of existing ones, documented as a recipe in the parent's `RULES.md` and shown as a story (the tool tile is `ChamferCard` + `IconBadge` + `Text` + `Stack`); (d) only then a new component, and say which of a to c you ruled out and why. Compose bigger pieces with `Stack`, `Grid` and the primitives instead of writing layout CSS.
 2. Agree with the user: name (PascalCase), layer (`primitives | patterns | layout | navigation | media | motion | security`), purpose, props, states, and which surfaces it sits on (white, mint, yellow, tint).
 3. Read `docs/component-spec-template.md`, the nearest sibling's folder (copy its shape), and `docs/rules/style.md` + `accessibility.md`. If porting a legacy `.jsx`, find it with `git show legacy-v0:design-system/components/...` or the old Drive folder.
 4. Scaffold: `npm run ds:new -- <layer> <Name>`. It creates six files and exports from `@ds`.

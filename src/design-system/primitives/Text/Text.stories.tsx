@@ -20,3 +20,5 @@ export const Small: Story = { args: { variant: 'small', children: 'Figure 2. Val
 export const Eyebrow: Story = { args: { variant: 'eyebrow', children: 'Case study 1: Feature prioritization' } };
 export const OnMint: Story = { globals: { backgrounds: { value: 'mint' } } };
 export const OnYellow: Story = { globals: { backgrounds: { value: 'yellow' } } };
+
+export const Strong: Story = { args: { strong: true, children: 'Figma' } };

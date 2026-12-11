@@ -33,3 +33,7 @@
   font-weight: var(--weight-bold);
   line-height: var(--line-height-tight);
 }
+
+.strong {
+  font-weight: var(--weight-heavy);
+}

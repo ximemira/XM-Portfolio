@@ -17,4 +17,9 @@ describe('Text', () => {
     render(<Text lang="es">Hola</Text>);
     expect(screen.getByText('Hola')).toHaveAttribute('lang', 'es');
   });
+
+  it('can be heavy', () => {
+    render(<Text strong>Figma</Text>);
+    expect(screen.getByText('Figma')).toHaveClass('strong');
+  });
 });

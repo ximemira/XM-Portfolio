@@ -13,3 +13,9 @@ type Story = StoryObj<typeof meta>;
 export const Yellow: Story = {};
 export const Mint: Story = { args: { tone: 'mint', children: 'Figma' } };
 export const YellowOnMint: Story = { globals: { backgrounds: { value: 'mint' } } };
+
+/** The → nudges while a linked card (hover group) is hovered or focused. Hover the box. */
+export const WithArrow: Story = {
+  args: { arrow: true, children: 'View case study' },
+  decorators: [(Story) => <a href="/work/" data-hover-group="" style={{ display: 'inline-block' }}><Story /></a>],
+};

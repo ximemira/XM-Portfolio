@@ -25,7 +25,8 @@ Ximena Miranda's UX portfolio. Astro + React + TypeScript, deployed to GitHub Pa
 1. Tokens only: no raw hex, off-scale px, shadows or gradients in CSS.
 2. No inline `style`, and no `className`/`style` props on library components. New look = new documented variant.
 3. Pages and layouts import components from `@ds` only.
-4. Every component has `RULES.md`, stories (all variants and surfaces, `play` for interactions) and a unit test. Accessibility is checked by the story tests. Use `npm run ds:new`.
-5. Ink text on mint, yellow and white; visible focus; 44px targets; respect `prefers-reduced-motion`.
-6. Never commit `_private/`, `inbox/`, `brief.md`, zips or source PDFs. Never put NDA plaintext in public files.
-7. Do not push or commit unless asked.
+4. Compose, don't multiply. Build bigger pieces from the small ones (`Stack`, `ChamferCard`, `Figure`, `Heading`, `Text`, `StatTile`, `ArrowTag`, `IconBadge`) and add a typed variant before adding a component. A look that is one component's variant lives as a story or a recipe in its `RULES.md`, not a new folder.
+5. Every component has `RULES.md`, stories (all variants and surfaces, `play` for interactions) and a unit test. Accessibility is checked by the story tests. Use `npm run ds:new`.
+6. Ink text on mint, yellow and white; visible focus; 44px targets; respect `prefers-reduced-motion`.
+7. Never commit `_private/`, `inbox/`, `brief.md`, zips or source PDFs. Never put NDA plaintext in public files.
+8. Do not push or commit unless asked.

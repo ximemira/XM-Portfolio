@@ -8,6 +8,13 @@ describe('ChamferCard', () => {
     expect(screen.getByText('Insight')).toBeInTheDocument();
   });
 
+  it('has no hover feedback by default and a yellow one on request', () => {
+    const { container, rerender } = render(<ChamferCard>A</ChamferCard>);
+    expect(container.firstChild).toHaveClass('hover-none');
+    rerender(<ChamferCard hover="yellow">A</ChamferCard>);
+    expect(container.firstChild).toHaveClass('hover-yellow');
+  });
+
   it('can be a list item or an article', () => {
     const { container, rerender } = render(<ChamferCard as="article">A</ChamferCard>);
     expect(container.querySelector('article')).not.toBeNull();

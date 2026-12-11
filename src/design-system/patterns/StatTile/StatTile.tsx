@@ -1,3 +1,5 @@
+import { Label } from '../../primitives/Label';
+import { Stack } from '../../layout/Stack';
 import styles from './StatTile.module.css';
 
 export interface StatTileProps {
@@ -5,15 +7,27 @@ export interface StatTileProps {
   value: string;
   /** Three words or fewer. */
   label: string;
-  tone?: 'yellow' | 'mint' | 'tint';
+  /** A coloured tile, or `none`: the number and label alone, with no box (inside a card, on a band). */
+  tone?: 'yellow' | 'mint' | 'tint' | 'none';
+  /** stacked = label under the number. inline = label beside it, in small caps, lined up on the baseline. */
+  layout?: 'stacked' | 'inline';
 }
 
 /** A big number with a short label. Group tiles in a row ("A: vs benchmark", "B: learning effect"). */
-export function StatTile({ value, label, tone = 'yellow' }: StatTileProps) {
+export function StatTile({ value, label, tone = 'yellow', layout = 'stacked' }: StatTileProps) {
   return (
     <div className={`${styles.root} ${styles[tone]}`}>
-      <p className={styles.value}>{value}</p>
-      <p className={styles.label}>{label}</p>
+      {layout === 'inline' ? (
+        <Stack direction="row" align="baseline" wrap gap={2}>
+          <p className={styles.value}>{value}</p>
+          <Label as="p">{label}</Label>
+        </Stack>
+      ) : (
+        <>
+          <p className={styles.value}>{value}</p>
+          <p className={styles.label}>{label}</p>
+        </>
+      )}
     </div>
   );
 }

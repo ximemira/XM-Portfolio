@@ -21,6 +21,7 @@ Yellow pentagon pointing right. A tag, not a button.
 ## Variants and props
 | Prop | Type | Default | Notes |
 |---|---|---|---|
+| `arrow` | boolean | false | Adds a → that nudges right while a hover group (a card with `data-hover-group`) is hovered or has keyboard focus inside. Decorative (`aria-hidden`). |
 | `tone` | `yellow` \| `mint` | `yellow` | Yellow is structure. Use mint on a yellow ground so the tag stays visible. |
 | `children` | ReactNode | required | Short text, 1 to 4 words. |
 
@@ -33,7 +34,7 @@ Yellow pentagon pointing right. A tag, not a button.
 - Keep the tag the top layer when stacked with a swimlane bar (see `style.md` §3).
 
 ## Don't
-- No icons inside; no second tone on the same row.
+- No icons inside (the `arrow` glyph is the one exception); no second tone on the same row.
 
 ## Related
 `StatTile`, `FeatureSwimlane` (planned)
