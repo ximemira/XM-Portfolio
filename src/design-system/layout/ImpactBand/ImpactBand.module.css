@@ -9,14 +9,8 @@
   margin-bottom: var(--space-4);
 }
 
-/* Small screens: the nodes stack, so the row becomes a column. */
 @media (width < 720px) {
   .root {
     padding-inline: var(--grid-margin);
-  }
-
-  .root ol {
-    flex-direction: column;
-    gap: var(--space-3);
   }
 }

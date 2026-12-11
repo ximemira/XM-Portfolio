@@ -10,6 +10,11 @@ describe('ImpactBand', () => {
     expect(items.map((li) => li.textContent)).toEqual(['One', 'Two', 'Three']);
   });
 
+  it('passes the tone to every node', () => {
+    render(<ImpactBand items={['One', 'Two']} tone="ink" />);
+    expect(screen.getAllByRole('listitem').every((li) => li.classList.contains('tone-ink'))).toBe(true);
+  });
+
   it('makes the first item a start node, the last an end node and the rest middle nodes', () => {
     render(<ImpactBand items={['One', 'Two', 'Three']} />);
     const items = screen.getAllByRole('listitem');

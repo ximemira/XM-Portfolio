@@ -1,5 +1,5 @@
 ---
-name: TimelineNode
+name: LineNode
 layer: patterns
 status: beta
 element: <li>
@@ -7,12 +7,12 @@ tokens: [--marker-size, --border-strong, --space-3, --space-4, --white, --ink, -
 a11y: [list item inside an ordered list, diamond and line are decorative, ink text on mint, stacks under 720px, order is the sequence]
 ---
 
-# TimelineNode
+# LineNode
 
-One diamond on a line with a key value and/or text under it. The part that impact bands, proof bands and career timelines are made of. A `start`, `middle` and `end` position make the nodes join into one line.
+One diamond on a line with a key value and/or text under it. The part a `NodeLine` is made of. A `start`, `middle` and `end` position make the nodes join into one line.
 
 ## Use when
-- Inside an `ImpactBand`, or any ordered sequence on a mint ground that is shown as a line (outcomes, career steps).
+- Only inside a `NodeLine`, which sets the positions and the tone for you. Use `LineNode` directly only for a one-off in an `ol` you build.
 
 ## Don't use when
 - Isolated numbers with no sequence: use `StatTile` in a `Grid`.
@@ -22,15 +22,16 @@ One diamond on a line with a key value and/or text under it. The part that impac
 | Prop | Type | Default | Notes |
 |---|---|---|---|
 | `position` | `start` \| `middle` \| `end` | `middle` | start: the line begins here. end: the line stops on this node's diamond, at its right edge. |
+| `tone` | `white` \| `ink` | `white` | Colour of the line **and** its diamonds, always the same. White on mint or ink grounds; ink on white, mint or yellow. |
 | `value` | string | none | The key value with its unit. Rendered by `StatTile` with no box. |
 | `text` | string | none | With a `value`: its label. Without one: a short phrase on its own. |
 
 Content combinations: value + text, value only, text only, or neither (just the diamond, as a line terminator).
 
 ## Accessibility contract
-- Renders an `li`: always place nodes in an `ol` (`Stack as="ol"`, or `ImpactBand`).
+- Renders an `li`: always place nodes in an `ol` (`NodeLine` does).
 - The line and the diamonds are CSS decoration; the list order carries the sequence.
-- White line on mint is decoration, so the 3:1 non-text rule does not apply; text is ink on mint.
+- The line and diamonds are decoration, so the 3:1 non-text rule does not apply; they still need a ground they show on (white tone: mint or ink; ink tone: white, mint or yellow). Text is always ink.
 - Under 720px the nodes stack and the line runs down the left.
 
 ## Do
@@ -38,7 +39,7 @@ Content combinations: value + text, value only, text only, or neither (just the 
 - Keep `text` to 8 words or fewer.
 
 ## Don't
-- Don't use it on white: the line is white.
+- Don't use the white tone on a white or yellow ground: it disappears.
 
 ## Related
-`ImpactBand`, `StatTile`, `Stack`
+`NodeLine`, `StatTile`, `Stack`

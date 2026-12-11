@@ -10,23 +10,32 @@
   font-family: var(--font-sans);
 }
 
-/* The line: white on mint. It reaches half a gap past the node so neighbours meet. */
+/* One colour for the line and its diamonds, set by `tone`. */
+.tone-white {
+  --node-color: var(--white);
+}
+
+.tone-ink {
+  --node-color: var(--ink);
+}
+
+/* The line. It reaches half a gap past the node so neighbours meet. */
 .root::before {
   content: '';
   position: absolute;
   inset-block-start: calc(var(--marker-size) / 2 - var(--border-strong) / 2);
   height: var(--border-strong);
-  background: var(--white);
+  background: var(--node-color);
 }
 
-/* The diamond: a rotated square, solid ink. */
+/* The diamond: a rotated square, the same colour as the line. */
 .root::after {
   content: '';
   position: absolute;
   inset-block-start: 0;
   width: var(--marker-size);
   height: var(--marker-size);
-  background: var(--ink);
+  background: var(--node-color);
   transform: rotate(45deg);
 }
 

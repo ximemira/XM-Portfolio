@@ -9,6 +9,7 @@ const meta = {
     showTitle: { control: 'boolean' },
     terminator: { control: 'boolean' },
     titleSize: { control: 'inline-radio', options: ['h3', 'label'] },
+    tone: { control: 'inline-radio', options: ['white', 'ink'] },
   },
   args: {
     items: [
@@ -52,5 +53,7 @@ export const Mixed: Story = {
   args: { items: [{ value: '85%', text: 'Completion rate (N=25)' }, { value: '−50%' }, 'Design system adopted by 4 teams', { value: '3', text: 'Languages' }] },
 };
 
+/** Ink (black) line and diamonds. */
+export const InkLine: Story = { args: { tone: 'ink' } };
 export const WithoutTitle: Story = { args: { showTitle: false } };
 export const CustomTitle: Story = { args: { title: 'Outcomes', level: 2 } };

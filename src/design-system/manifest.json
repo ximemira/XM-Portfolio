@@ -59,7 +59,6 @@
     "element": "<section>",
     "tokens": [
       "--color-surface-mint",
-      "--space-3",
       "--space-4",
       "--space-6",
       "--grid-margin"
@@ -363,6 +362,49 @@
     "path": "src/design-system/patterns/InsightList"
   },
   {
+    "name": "LineNode",
+    "layer": "patterns",
+    "status": "beta",
+    "element": "<li>",
+    "tokens": [
+      "--marker-size",
+      "--border-strong",
+      "--space-3",
+      "--space-4",
+      "--white",
+      "--ink",
+      "--color-text"
+    ],
+    "a11y": [
+      "list item inside an ordered list",
+      "diamond and line are decorative",
+      "ink text on mint",
+      "stacks under 720px",
+      "order is the sequence"
+    ],
+    "path": "src/design-system/patterns/LineNode"
+  },
+  {
+    "name": "NodeLine",
+    "layer": "patterns",
+    "status": "beta",
+    "element": "<ol> of LineNode",
+    "tokens": [
+      "--white",
+      "--ink",
+      "--marker-size",
+      "--border-strong",
+      "--space-3"
+    ],
+    "a11y": [
+      "ordered list so the sequence is real",
+      "line and diamonds are decorative and share one colour",
+      "ink text on every ground",
+      "stacks under 720px"
+    ],
+    "path": "src/design-system/patterns/NodeLine"
+  },
+  {
     "name": "ProCon",
     "layer": "patterns",
     "status": "stable",
@@ -457,29 +499,6 @@
       "no layout tables"
     ],
     "path": "src/design-system/patterns/SummaryTable"
-  },
-  {
-    "name": "TimelineNode",
-    "layer": "patterns",
-    "status": "beta",
-    "element": "<li>",
-    "tokens": [
-      "--marker-size",
-      "--border-strong",
-      "--space-3",
-      "--space-4",
-      "--white",
-      "--ink",
-      "--color-text"
-    ],
-    "a11y": [
-      "list item inside an ordered list",
-      "diamond and line are decorative",
-      "ink text on mint",
-      "stacks under 720px",
-      "order is the sequence"
-    ],
-    "path": "src/design-system/patterns/TimelineNode"
   },
   {
     "name": "ArrowTag",

@@ -1,0 +1,7 @@
+/* Small screens: the nodes stack, so the row becomes a column and the line runs down the left. */
+@media (width < 720px) {
+  .root ol {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+}
