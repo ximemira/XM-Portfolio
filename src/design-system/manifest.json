@@ -122,6 +122,40 @@
     "path": "src/design-system/layout/TakeawayBand"
   },
   {
+    "name": "DuotoneImage",
+    "layer": "media",
+    "status": "beta",
+    "element": "<figure> with <img>",
+    "tokens": [
+      "--color-surface-mint",
+      "--space-1",
+      "--font-size-small"
+    ],
+    "a11y": [
+      "image has alt text",
+      "caption sits in the figcaption of the figure",
+      "no information lives only in the colour treatment"
+    ],
+    "path": "src/design-system/media/DuotoneImage"
+  },
+  {
+    "name": "HighlightFrame",
+    "layer": "media",
+    "status": "beta",
+    "element": "<div>",
+    "tokens": [
+      "--color-surface-structure",
+      "--border-strong"
+    ],
+    "a11y": [
+      "decorative unless labelled",
+      "never intercepts pointer events",
+      "yellow outline marks a region and is not the only way the detail is described",
+      "one per image"
+    ],
+    "path": "src/design-system/media/HighlightFrame"
+  },
+  {
     "name": "Footer",
     "layer": "navigation",
     "status": "beta",
@@ -331,6 +365,35 @@
       "markers pass 3:1 on white and tint"
     ],
     "path": "src/design-system/patterns/ProCon"
+  },
+  {
+    "name": "ProjectCard",
+    "layer": "patterns",
+    "status": "beta",
+    "element": "<article> with one <a>",
+    "tokens": [
+      "--color-surface-page",
+      "--chamfer-lg",
+      "--font-size-stat",
+      "--weight-heavy",
+      "--duration-fast",
+      "--ease-standard",
+      "--focus-ring-width",
+      "--focus-ring-offset",
+      "--space-2",
+      "--space-3",
+      "--measure"
+    ],
+    "a11y": [
+      "one link named by the title",
+      "stretched over the card",
+      "title is a real heading",
+      "still image has alt",
+      "animated image is decorative and hidden under reduced motion",
+      "focus ring drawn inside the card",
+      "ink on white caption"
+    ],
+    "path": "src/design-system/patterns/ProjectCard"
   },
   {
     "name": "StatTile",

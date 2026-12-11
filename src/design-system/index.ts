@@ -23,3 +23,6 @@ export * from './layout/TakeawayBand';
 export * from './navigation/Stepper';
 export * from './navigation/NavBar';
 export * from './navigation/Footer';
+export * from './patterns/ProjectCard';
+export * from './media/DuotoneImage';
+export * from './media/HighlightFrame';

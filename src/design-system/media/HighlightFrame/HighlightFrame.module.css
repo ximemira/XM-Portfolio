@@ -1,0 +1,10 @@
+.root {
+  position: absolute;
+  inset-block-start: var(--hf-top);
+  inset-inline-start: var(--hf-left);
+  width: var(--hf-width);
+  height: var(--hf-height);
+  border: calc(var(--border-strong) * 1.5) solid var(--color-surface-structure);
+  pointer-events: none;
+  transform: rotate(var(--hf-rotate));
+}
