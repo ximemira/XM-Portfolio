@@ -5,22 +5,31 @@
   font-family: var(--font-sans);
 }
 
-.link {
+.cta,
+.titleLink {
   color: inherit;
   text-decoration: none;
 }
 
+/* The call to action is the link. Its target is the full 44px even though the tag is shorter. */
+.cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-target-min);
+}
+
 /* The ring is drawn on the card, inside its edge, so overflow cannot clip it. */
-.link:focus-visible {
+.cta:focus-visible,
+.titleLink:focus-visible {
   outline: none;
 }
 
-.root:has(.link:focus-visible) {
+.root:has(.cta:focus-visible, .titleLink:focus-visible) {
   outline: var(--focus-ring-width) solid var(--color-focus-ring);
   outline-offset: calc(var(--focus-ring-offset) * -3);
 }
 
-.root:hover .link {
+.root:hover .titleLink {
   text-decoration: underline;
   text-decoration-thickness: var(--border-strong);
   text-underline-offset: 0.2em;

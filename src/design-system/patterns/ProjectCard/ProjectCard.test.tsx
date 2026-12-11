@@ -14,12 +14,31 @@ const props = {
 };
 
 describe('ProjectCard', () => {
-  it('has one link for keyboard and screen readers: the title', () => {
+  it('has one link: the call to action, named by its words and then the project', () => {
     render(<ProjectCard {...props} />);
     const links = screen.getAllByRole('link');
     expect(links).toHaveLength(1);
-    expect(links[0]).toHaveAccessibleName('Peak: KYC Forms Redesign');
+    expect(links[0]).toHaveAccessibleName('View case study: Peak: KYC Forms Redesign');
     expect(links[0]).toHaveAttribute('href', '/work/peak/');
+  });
+
+  it('keeps the title as plain text while the call to action is on', () => {
+    render(<ProjectCard {...props} />);
+    expect(screen.getByRole('heading')).not.toContainElement(screen.queryByRole('link'));
+    expect(screen.getByRole('heading')).toHaveTextContent('Peak: KYC Forms Redesign');
+  });
+
+  it('makes the title the link when the call to action is off', () => {
+    render(<ProjectCard {...props} showCta={false} />);
+    const links = screen.getAllByRole('link');
+    expect(links).toHaveLength(1);
+    expect(links[0]).toHaveAccessibleName('Peak: KYC Forms Redesign');
+    expect(screen.getByRole('heading')).toContainElement(links[0]);
+  });
+
+  it('uses a custom call to action text as the visible link text', () => {
+    render(<ProjectCard {...props} cta="Read it" />);
+    expect(screen.getByRole('link')).toHaveAccessibleName('Read it: Peak: KYC Forms Redesign');
   });
 
   it('makes the whole card clickable with a hidden cover link that is not a tab stop', () => {
@@ -43,7 +62,7 @@ describe('ProjectCard', () => {
     expect(screen.getByText('300+ forms drove errors.')).toBeInTheDocument();
     expect(screen.getByText('40%')).toBeInTheDocument();
     expect(screen.getByText('Faster onboarding')).toBeInTheDocument();
-    expect(screen.getByText(/View case study/)).toBeInTheDocument();
+    expect(screen.getAllByText(/View case study/).length).toBeGreaterThan(0);
   });
 
   it.each([

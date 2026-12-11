@@ -2,9 +2,9 @@
 name: ProjectCard
 layer: patterns
 status: beta
-element: <article> with the title as a link
+element: <article> with one link
 tokens: [--gray-100, --space-2, --space-3, --space-12, --focus-ring-offset]
-a11y: [one keyboard link named by the visible title, a hidden cover link for mouse and touch, title is a real heading, still image has alt, animated image is decorative and hidden under reduced motion, focus ring drawn inside the card, ink text on white or tint caption]
+a11y: [one real link (the call to action, or the title when it is off) whose name starts with its visible words, a hidden cover link for mouse and touch, title is a real heading, still image has alt, animated image is decorative and hidden under reduced motion, focus ring drawn inside the card, ink text on white or tint caption]
 ---
 
 # ProjectCard
@@ -26,7 +26,7 @@ Content (all optional except `href` and `title`):
 | Prop | Type | Notes |
 |---|---|---|
 | `href` | string | The page it opens. |
-| `title` | string | Project and what was done. It is the link text. |
+| `title` | string | Project and what was done. A heading; plain text while the call to action is on, the link text when it is off. |
 | `index` | string | "01". Generate from list order. |
 | `problem` | string | One or two sentences. |
 | `impact`, `impactLabel` | string | Number with unit, and what it measures. Both needed to show. |
@@ -40,11 +40,10 @@ Switches (all default to `true`; content is kept when off): `showImage`, `showMo
 Layout: `overlay` (caption on a full-bleed image; the card fills its parent, so give the parent a size) or `stacked` (image above, caption on a tint card below).
 
 ## Accessibility contract
-- The title is a real link inside a real heading, so its accessible name equals its visible text (WCAG 2.5.3 Label in Name; the browser axe check enforces it).
-- A second, empty cover link makes the whole card clickable for mouse and touch. It is `aria-hidden` and `tabindex="-1"`, so keyboard and screen readers meet one link per card.
-- The visual call to action is `aria-hidden`: it repeats what the title link does.
+- One real link per card, never two to the same place. With `showCta` on it is the call to action ("View case study"); with it off it is the title. Its accessible name starts with the visible words and, for the call to action, ends with the project title (": Peak Financial Group …") so a list of links is understandable out of context. The browser axe check enforces Label in Name (WCAG 2.5.3).
+- The link is at least 44px tall. A second, empty cover link makes the whole card clickable for mouse and touch. It is `aria-hidden` and `tabindex="-1"`, so keyboard and screen readers meet one link per card.
 - The still has `alt`; the GIF is decorative, hidden under `prefers-reduced-motion`, and lazy.
-- Hover and keyboard focus do the same: the image zooms 4%, the GIF fades in, the arrow nudges 8px (the `data-hover-group` contract, see `Figure`). Focus on the title link draws a 3px ink ring around the whole card, inside its edge.
+- Hover and keyboard focus do the same: the image zooms 4%, the GIF fades in, the arrow nudges 8px (the `data-hover-group` contract, see `Figure`). Focus on the link draws a 3px ink ring around the whole card, inside its edge.
 - Caption text is ink on white (overlay) or tint (stacked); it never sits directly on the image.
 
 ## Do

@@ -78,21 +78,28 @@ export function ProjectCard({
           <Stack gap={2}>
             {showIndex && index ? <ArrowTag>{index}</ArrowTag> : null}
             <Heading level={level} size="h3">
-              <a className={styles.link} href={href}>
-                {title}
-              </a>
+              {/* With the call to action on, the title is plain text: one destination, one link. Without it, the title is the link. */}
+              {showCta ? (
+                title
+              ) : (
+                <a className={styles.titleLink} href={href}>
+                  {title}
+                </a>
+              )}
             </Heading>
             {showProblem && problem ? <Text>{problem}</Text> : null}
             {showImpact && impact && impactLabel ? <StatTile tone="none" layout="inline" value={impact} label={impactLabel} /> : null}
             {showCta ? (
-              <span aria-hidden="true">
+              <a className={styles.cta} href={href}>
                 <ArrowTag arrow>{cta}</ArrowTag>
-              </span>
+                {/* Gives the link its purpose when links are listed out of context. The visible words come first, so voice control still works. */}
+                <span className="visually-hidden">: {title}</span>
+              </a>
             ) : null}
           </Stack>
         </ChamferCard>
       </div>
-      {/* Mouse and touch only: makes the whole card clickable. Keyboard and screen readers use the title link above, whose name is the visible title. */}
+      {/* Mouse and touch only: makes the whole card clickable. Keyboard and screen readers use the one real link: the call to action, or the title when the call to action is off. */}
       {/* eslint-disable-next-line jsx-a11y/anchor-has-content -- intentionally empty: hidden from assistive tech and the tab order, it only widens the click target */}
       <a className={styles.cover} href={href} aria-hidden="true" tabIndex={-1} />
     </article>
