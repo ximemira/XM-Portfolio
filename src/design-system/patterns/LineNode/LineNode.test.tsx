@@ -40,6 +40,28 @@ describe('LineNode', () => {
     expect(node).toHaveClass('empty');
   });
 
+  it('gives an end node with content a second diamond, and no other node', () => {
+    const { container, rerender } = render(
+      <ol>
+        <LineNode position="end" value="10+ yrs" />
+      </ol>,
+    );
+    expect(container.querySelectorAll('.endMarker')).toHaveLength(1);
+    expect(container.querySelector('.endMarker')).toHaveAttribute('aria-hidden', 'true');
+    rerender(
+      <ol>
+        <LineNode position="start" value="10+ yrs" />
+        <LineNode position="middle" value="10+ yrs" />
+      </ol>,
+    );
+    expect(container.querySelectorAll('.endMarker')).toHaveLength(0);
+  });
+
+  it('keeps a bare terminator as a single diamond', () => {
+    const { container } = inList(<LineNode position="end" />);
+    expect(container.querySelectorAll('.endMarker')).toHaveLength(0);
+  });
+
   it('is white by default and can be ink', () => {
     const { rerender } = inList(<LineNode text="x" />);
     expect(screen.getByRole('listitem')).toHaveClass('tone-white');

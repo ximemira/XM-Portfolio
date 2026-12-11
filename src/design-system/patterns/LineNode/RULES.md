@@ -21,16 +21,16 @@ One diamond on a line with a key value and/or text under it. The part a `NodeLin
 ## Variants and props
 | Prop | Type | Default | Notes |
 |---|---|---|---|
-| `position` | `start` \| `middle` \| `end` | `middle` | start: the line begins here. end: the line stops on this node's diamond, at its right edge. |
+| `position` | `start` \| `middle` \| `end` | `middle` | start: the line begins here. end: the line runs across the node and stops on a **second diamond** at its far edge, so the end node has one at each end. |
 | `tone` | `white` \| `ink` | `white` | Colour of the line **and** its diamonds, always the same. White on mint or ink grounds; ink on white, mint or yellow. |
 | `value` | string | none | The key value with its unit. Rendered by `StatTile` with no box. |
 | `text` | string | none | With a `value`: its label. Without one: a short phrase on its own. |
 
-Content combinations: value + text, value only, text only, or neither (just the diamond, as a line terminator).
+Content combinations: value + text, value only, text only, or neither. With neither, an end node is a bare terminator: a single diamond that closes the line after the last content node.
 
 ## Accessibility contract
 - Renders an `li`: always place nodes in an `ol` (`NodeLine` does).
-- The line and the diamonds are CSS decoration; the list order carries the sequence.
+- The line and the diamonds (including the end node's second one, which is `aria-hidden`) are decoration; the list order carries the sequence.
 - The line and diamonds are decoration, so the 3:1 non-text rule does not apply; they still need a ground they show on (white tone: mint or ink; ink tone: white, mint or yellow). Text is always ink.
 - Under 720px the nodes stack and the line runs down the left.
 
