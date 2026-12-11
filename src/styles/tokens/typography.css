@@ -1,0 +1,33 @@
+/* Type tokens. See docs/rules/style.md §2. One family (Inter), hierarchy by weight and size.
+   Sizes are rem so they respect the reader's browser setting (1rem = 16px). */
+:root {
+  --font-sans: 'Inter Variable', 'Inter', Helvetica, Arial, sans-serif;
+
+  --font-size-hero: clamp(3.5rem, 8vw, 8rem); /* 56 to 128px, landing hero only */
+  --font-size-display: clamp(2.5rem, 5vw, 4.5rem); /* 40 to 72px */
+  --font-size-stat: clamp(2.25rem, 5vw, 3.25rem); /* 36 to 52px, big numbers */
+  --font-size-h2: 2.125rem; /* 34px */
+  --font-size-h3: 1.625rem; /* 26px */
+  --font-size-lead: 1.25rem; /* 20px */
+  --font-size-body: 1.125rem; /* 18px; reading text is never below 16px */
+  --font-size-small: 0.9375rem; /* 15px: eyebrows, captions only */
+  --font-size-label: 0.75rem; /* 12px: bold caps labels only */
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-heavy: 800;
+  --weight-black: 900;
+
+  --line-height-body: 1.65;
+  --line-height-display: 1.05;
+  --line-height-hero: 0.95;
+  --line-height-tight: 1.3;
+
+  --tracking-tight: -0.02em;
+  --tracking-label: 0.08em;
+
+  --measure: 65ch; /* max line length for paragraphs */
+  --outline-stroke: 2px; /* decorative outlined display text only */
+}

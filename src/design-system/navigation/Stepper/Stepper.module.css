@@ -1,0 +1,74 @@
+.root {
+  background: var(--color-surface-page);
+  border-block: var(--border-hairline) solid var(--color-border-subtle);
+  font-family: var(--font-sans);
+}
+
+.sticky {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 10;
+}
+
+.list {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  list-style: none;
+}
+
+.item {
+  flex: 1 0 auto;
+  min-width: calc(var(--space-12) * 1.5);
+  border-inline-end: var(--border-hairline) solid var(--color-border-subtle);
+}
+
+.item:last-child {
+  border-inline-end: 0;
+}
+
+.step {
+  display: block;
+  min-height: var(--size-target-min);
+  padding: var(--space-2) var(--space-2) var(--space-1);
+  border-block-end: var(--focus-ring-width) solid transparent;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.step:hover {
+  background: var(--color-surface-tint);
+  text-decoration: none;
+}
+
+/* The current step is shown by fill AND a thick underline, so colour is never the only cue. */
+.active {
+  background: var(--color-surface-structure);
+  border-block-end-color: var(--ink);
+}
+
+.active:hover {
+  background: var(--color-surface-structure);
+}
+
+/* Inside the scroll area the default offset ring would be clipped; draw it inside the step instead. */
+.step:focus-visible {
+  outline-offset: calc(var(--focus-ring-width) * -1);
+}
+
+.number {
+  display: block;
+  font-size: var(--font-size-label);
+  font-weight: var(--weight-heavy);
+  letter-spacing: var(--tracking-label);
+}
+
+.name {
+  display: block;
+  margin-top: calc(var(--space-1) / 4);
+  font-size: var(--font-size-small);
+  font-weight: var(--weight-bold);
+  line-height: var(--line-height-tight);
+}

@@ -1,0 +1,29 @@
+.root {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 var(--border-strong);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+}
+
+.row {
+  background: var(--color-surface-structure);
+}
+
+.key,
+.value {
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  vertical-align: top;
+  line-height: var(--line-height-tight);
+}
+
+.key {
+  width: 26%;
+  font-weight: var(--weight-semibold);
+}
+
+.value {
+  font-weight: var(--weight-regular);
+}

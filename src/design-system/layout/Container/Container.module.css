@@ -1,0 +1,10 @@
+.root {
+  width: 100%;
+  padding-inline: var(--grid-margin);
+}
+
+/* Capped width. The cap includes the margins, so content never gets narrower than the page rule says. */
+.content {
+  max-width: calc(var(--grid-max) + 2 * var(--grid-margin));
+  margin-inline: auto;
+}

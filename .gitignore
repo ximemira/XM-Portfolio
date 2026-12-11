@@ -1,0 +1,31 @@
+# Build + tooling output
+node_modules/
+dist/
+.astro/
+storybook-static/
+coverage/
+.env*
+!.env.example
+.DS_Store
+
+# Tier 3: private. Never leaves this machine.
+# (Comments must sit on their own line in .gitignore.)
+
+# Old backups
+*.zip
+# NDA plaintext, client material
+_private/
+# Old exports, reference only
+_archive/
+# Raw screenshots you paste in
+src/content/case-studies/*/inbox/
+# Working answers (may contain NDA detail); the template stays tracked
+src/content/case-studies/*/brief.md
+# Approved outlines may also carry NDA detail
+src/content/case-studies/*/outline.md
+!src/content/case-studies/_template/brief.md
+# Source PDFs, portfolio-context drafts
+docs/source-material/
+# review-page feedback logs
+docs/reviews/
+.claude/settings.local.json

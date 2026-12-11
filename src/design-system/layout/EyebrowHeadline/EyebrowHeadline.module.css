@@ -1,0 +1,20 @@
+.root {
+  font-family: var(--font-sans);
+}
+
+/* Ink on every surface: muted grey would fail on mint and yellow. Weight carries the hierarchy. */
+.eyebrow {
+  margin: 0 0 var(--space-1);
+  color: var(--color-text);
+  font-size: var(--font-size-small);
+  font-weight: var(--weight-bold);
+  line-height: var(--line-height-tight);
+}
+
+.label {
+  font-weight: var(--weight-medium);
+}
+
+.headline {
+  max-width: 22ch;
+}

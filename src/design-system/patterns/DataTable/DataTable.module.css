@@ -1,0 +1,51 @@
+.scroll {
+  overflow-x: auto;
+}
+
+.root {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-tight);
+}
+
+.caption {
+  padding-block-end: var(--space-1);
+  font-size: var(--font-size-label);
+  font-weight: var(--weight-heavy);
+  letter-spacing: var(--tracking-label);
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.columnHeader {
+  padding: var(--space-1) var(--space-2);
+  border-block-end: var(--border-strong) solid var(--color-text);
+  background: var(--color-surface-mint);
+  font-size: var(--font-size-label);
+  font-weight: var(--weight-heavy);
+  letter-spacing: var(--tracking-label);
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.row {
+  border-block-end: var(--border-hairline) solid var(--color-border-subtle);
+}
+
+.cell {
+  padding: var(--space-2);
+  font-weight: var(--weight-regular);
+  text-align: left;
+  vertical-align: top;
+}
+
+.rowHeader {
+  font-weight: var(--weight-semibold);
+}
+
+.strong {
+  font-weight: var(--weight-bold);
+}

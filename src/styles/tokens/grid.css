@@ -1,0 +1,17 @@
+/* Grid tokens: Swiss / International Typographic Style. See docs/rules/grid.md.
+   12 columns, one margin, one gutter, 8px unit. Layout lives in the Grid and
+   Container components; this file is values only. */
+:root {
+  --grid-cols: 12;
+  --grid-margin: clamp(40px, 7vw, 120px); /* page margin; type and rules align to it */
+  --grid-gutter: 24px;
+  --grid-max: 1200px; /* content max on vertical (case-study) pages */
+  --grid-unit: 8px;
+}
+
+@media (width < 720px) {
+  :root {
+    --grid-cols: 4;
+    --grid-gutter: 16px;
+  }
+}

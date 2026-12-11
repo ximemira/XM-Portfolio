@@ -1,0 +1,47 @@
+.root {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--badge-size);
+  height: var(--badge-size);
+  border-radius: 50%; /* stylelint-disable-line declaration-property-value-disallowed-list -- icon badges are the one allowed circle */
+  color: var(--color-text);
+}
+
+.badge > svg {
+  width: 44%;
+  height: 44%;
+}
+
+.md {
+  --badge-size: var(--space-8);
+}
+
+.sm {
+  --badge-size: var(--space-6);
+}
+
+.mint {
+  background: var(--color-surface-mint);
+}
+
+.yellow {
+  background: var(--color-surface-structure);
+}
+
+.label {
+  max-width: calc(var(--badge-size) + var(--space-3));
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-small);
+  font-weight: var(--weight-semibold);
+  line-height: var(--line-height-tight);
+  text-align: center;
+}

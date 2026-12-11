@@ -1,0 +1,37 @@
+.root {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-tight);
+}
+
+.item {
+  position: relative;
+  max-width: var(--measure);
+  padding-inline-start: var(--space-4);
+}
+
+.item::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 0.2em;
+  inset-inline-start: calc(var(--space-1) / 2);
+  width: var(--marker-size);
+  height: var(--marker-size);
+}
+
+/* Pro points up, con points down: the shape differs, not only the colour. */
+.pro::before {
+  background: var(--color-positive);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.con::before {
+  background: var(--color-negative);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}

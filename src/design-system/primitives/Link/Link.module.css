@@ -1,0 +1,6 @@
+/* The global `a` rule already gives ink + underline + thicker hover. This class exists so the
+   component owns its look if base styles change, and so a story can show the states. */
+.root {
+  color: var(--color-text);
+  font-weight: var(--weight-semibold);
+}

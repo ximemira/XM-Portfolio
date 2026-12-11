@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [rebuild]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install Chromium for the story tests
+        run: npx playwright install --with-deps chromium
+      - name: Validate library, lint, typecheck, test
+        run: npm run check
+      - name: Library index is up to date
+        run: git diff --exit-code src/design-system/INDEX.md src/design-system/manifest.json
+      - name: Build site
+        run: npm run build
+      - name: Build Storybook
+        run: npm run build-storybook

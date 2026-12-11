@@ -1,0 +1,125 @@
+/* 12 columns on the page grid, 4 under 720px (the tokens switch --grid-cols). */
+.root {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr));
+  gap: var(--space-4) var(--grid-gutter);
+}
+
+.start {
+  align-items: start;
+}
+
+.center {
+  align-items: center;
+}
+
+.end {
+  align-items: end;
+}
+
+.item {
+  min-width: 0; /* lets long words and wide tables shrink instead of widening the page */
+}
+
+.span1 {
+  grid-column-end: span 1;
+}
+
+.span2 {
+  grid-column-end: span 2;
+}
+
+.span3 {
+  grid-column-end: span 3;
+}
+
+.span4 {
+  grid-column-end: span 4;
+}
+
+.span5 {
+  grid-column-end: span 5;
+}
+
+.span6 {
+  grid-column-end: span 6;
+}
+
+.span7 {
+  grid-column-end: span 7;
+}
+
+.span8 {
+  grid-column-end: span 8;
+}
+
+.span9 {
+  grid-column-end: span 9;
+}
+
+.span10 {
+  grid-column-end: span 10;
+}
+
+.span11 {
+  grid-column-end: span 11;
+}
+
+.span12 {
+  grid-column-end: span 12;
+}
+
+.start1 {
+  grid-column-start: 1;
+}
+
+.start2 {
+  grid-column-start: 2;
+}
+
+.start3 {
+  grid-column-start: 3;
+}
+
+.start4 {
+  grid-column-start: 4;
+}
+
+.start5 {
+  grid-column-start: 5;
+}
+
+.start6 {
+  grid-column-start: 6;
+}
+
+.start7 {
+  grid-column-start: 7;
+}
+
+.start8 {
+  grid-column-start: 8;
+}
+
+.start9 {
+  grid-column-start: 9;
+}
+
+.start10 {
+  grid-column-start: 10;
+}
+
+.start11 {
+  grid-column-start: 11;
+}
+
+.start12 {
+  grid-column-start: 12;
+}
+
+/* Small screens: one column of content. Spans and starts are for the 12-column grid only. */
+@media (width < 720px) {
+  .item {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,23 @@
+/* Shape tokens. See docs/rules/style.md §3.
+   Chamfer, not radius: 45-degree cut corners on cards, chips and nodes.
+   No pills, no shadows. Buttons and tags may keep the 2px radius. */
+:root {
+  --chamfer-sm: 8px;
+  --chamfer-md: 12px;
+  --chamfer-lg: 20px;
+
+  --radius-none: 0;
+  --radius-sm: 2px; /* buttons, tags */
+
+  --border-hairline: 1px; /* gray-200 rules on white */
+  --border-strong: 2px; /* ink borders, connectors in diagrams */
+  --stroke-illustration: 2px;
+
+  --rail-width: 72px; /* vertical section rail */
+  --marker-size: 12px; /* diamonds, triangles and arrow bullets */
+  --diamond-size: var(--marker-size);
+  --arrow-tag-tip: 12px;
+
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+}

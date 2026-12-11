@@ -1,0 +1,40 @@
+/* Hatching utilities. The ONLY file (with WaveField) allowed to use gradients.
+   Decorative, non-text areas only: never under real text, in buttons or inputs,
+   or as a full-section background. One decorative hatch block per illustration. */
+.hatch {
+  background-image: repeating-linear-gradient(
+    45deg,
+    var(--hatch-color) 0 var(--hatch-weight),
+    transparent var(--hatch-weight) var(--hatch-pitch)
+  );
+}
+
+/* Depth / thickness edge of a stacked layer */
+.hatch-dense {
+  background-image: repeating-linear-gradient(
+    45deg,
+    var(--hatch-color) 0 1px,
+    transparent 1px 2px
+  );
+}
+
+/* Paragraph placeholder in wireframes: 2px lines, 4px gap */
+.hatch-text {
+  background-image: repeating-linear-gradient(
+    0deg,
+    var(--hatch-color) 0 2px,
+    transparent 2px 6px
+  );
+}
+
+.hatch-deep {
+  --hatch-color: var(--hatch-deep);
+}
+
+.hatch-yellow {
+  --hatch-color: var(--hatch-yellow);
+}
+
+.hatch-white {
+  --hatch-color: var(--hatch-white);
+}

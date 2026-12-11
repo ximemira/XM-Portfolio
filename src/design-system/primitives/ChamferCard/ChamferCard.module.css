@@ -1,0 +1,56 @@
+.root {
+  --cut: var(--chamfer-md);
+
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  clip-path: polygon(
+    var(--cut) 0,
+    calc(100% - var(--cut)) 0,
+    100% var(--cut),
+    100% calc(100% - var(--cut)),
+    calc(100% - var(--cut)) 100%,
+    var(--cut) 100%,
+    0 calc(100% - var(--cut)),
+    0 var(--cut)
+  );
+}
+
+.tint {
+  background: var(--color-surface-tint);
+}
+
+.mint {
+  background: var(--color-surface-mint);
+}
+
+.white {
+  background: var(--color-surface-page);
+}
+
+.yellow {
+  background: var(--color-surface-structure);
+}
+
+.cut-sm {
+  --cut: var(--chamfer-sm);
+}
+
+.cut-md {
+  --cut: var(--chamfer-md);
+}
+
+.cut-lg {
+  --cut: var(--chamfer-lg);
+}
+
+.pad-sm {
+  padding: var(--space-2);
+}
+
+.pad-md {
+  padding: var(--space-3);
+}
+
+.pad-lg {
+  padding: var(--space-4);
+}

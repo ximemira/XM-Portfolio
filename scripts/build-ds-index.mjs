@@ -1,0 +1,123 @@
+#!/usr/bin/env node
+// Validates the component library and generates its index.
+//   npm run ds:index                 validate + write INDEX.md and manifest.json
+//   npm run ds:usages -- Button      list every file that uses <Button>
+// Fails (exit 1) if a component folder is incomplete, its RULES.md frontmatter is invalid or lists
+// an undefined token, or it is not exported from the public entry `@ds`.
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { join, relative } from 'node:path';
+
+const ROOT = process.cwd();
+const DS = join(ROOT, 'src', 'design-system');
+const LAYERS = ['primitives', 'patterns', 'layout', 'navigation', 'media', 'motion', 'security'];
+const STATUSES = ['stable', 'beta', 'deprecated'];
+const REQUIRED_FRONTMATTER = ['name', 'layer', 'status', 'element', 'tokens', 'a11y'];
+
+const walk = (dir, test) =>
+  readdirSync(dir).flatMap((n) => {
+    const full = join(dir, n);
+    if (statSync(full).isDirectory()) return walk(full, test);
+    return test(n) ? [full] : [];
+  });
+
+/** Minimal frontmatter parser: `key: value` and `key: [a, b, c]`. */
+function parseFrontmatter(text) {
+  const m = text.match(/^---\n([\s\S]*?)\n---/);
+  if (!m) return null;
+  const data = {};
+  for (const line of m[1].split('\n')) {
+    const kv = line.match(/^([a-zA-Z0-9_]+):\s*(.*)$/);
+    if (!kv) continue;
+    const [, key, raw] = kv;
+    data[key] = raw.startsWith('[') && raw.endsWith(']')
+      ? raw.slice(1, -1).split(',').map((s) => s.trim()).filter(Boolean)
+      : raw.trim();
+  }
+  return data;
+}
+
+function definedTokens() {
+  const set = new Set();
+  for (const f of walk(join(ROOT, 'src', 'styles', 'tokens'), (n) => n.endsWith('.css'))) {
+    for (const m of readFileSync(f, 'utf8').matchAll(/(--[a-zA-Z0-9_-]+)\s*:/g)) set.add(m[1]);
+  }
+  return set;
+}
+
+function listComponents() {
+  const found = [];
+  for (const layer of LAYERS) {
+    const layerDir = join(DS, layer);
+    if (!existsSync(layerDir)) continue;
+    for (const name of readdirSync(layerDir)) {
+      if (statSync(join(layerDir, name)).isDirectory()) found.push({ layer, name, dir: join(layerDir, name) });
+    }
+  }
+  return found;
+}
+
+// ---- usages mode ----
+const argv = process.argv.slice(2);
+if (argv.includes('--usages')) {
+  const target = argv.find((a) => !a.startsWith('--'));
+  const components = listComponents();
+  const consumers = walk(join(ROOT, 'src'), (n) => /\.(astro|tsx|mdx|ts)$/.test(n));
+  const names = target ? [target] : components.map((c) => c.name);
+  for (const n of names) {
+    const own = components.find((c) => c.name === n)?.dir;
+    const re = new RegExp(`<${n}[\\s/>]`);
+    const hits = consumers.filter((f) => !(own && f.startsWith(own)) && re.test(readFileSync(f, 'utf8')));
+    console.log(`${n}: ${hits.length} usage(s)`);
+    for (const h of hits) console.log(`  ${relative(ROOT, h)}`);
+  }
+  process.exit(0);
+}
+
+// ---- validate + index ----
+const tokens = definedTokens();
+const publicEntry = existsSync(join(DS, 'index.ts')) ? readFileSync(join(DS, 'index.ts'), 'utf8') : '';
+const components = listComponents();
+const errors = [];
+const manifest = [];
+
+for (const c of components) {
+  const need = [`${c.name}.tsx`, `${c.name}.module.css`, `${c.name}.stories.tsx`, `${c.name}.test.tsx`, 'RULES.md', 'index.ts'];
+  for (const f of need) if (!existsSync(join(c.dir, f))) errors.push(`${c.layer}/${c.name}: missing ${f}`);
+
+  const rulesPath = join(c.dir, 'RULES.md');
+  if (existsSync(rulesPath)) {
+    const fm = parseFrontmatter(readFileSync(rulesPath, 'utf8'));
+    if (!fm) errors.push(`${c.layer}/${c.name}: RULES.md has no frontmatter`);
+    else {
+      for (const k of REQUIRED_FRONTMATTER) if (!(k in fm)) errors.push(`${c.layer}/${c.name}: RULES.md frontmatter missing "${k}"`);
+      if (fm.name !== c.name) errors.push(`${c.layer}/${c.name}: RULES.md name is "${fm.name}"`);
+      if (fm.layer !== c.layer) errors.push(`${c.layer}/${c.name}: RULES.md layer is "${fm.layer}"`);
+      if (!STATUSES.includes(fm.status)) errors.push(`${c.layer}/${c.name}: status must be ${STATUSES.join(' | ')}`);
+      for (const t of Array.isArray(fm.tokens) ? fm.tokens : []) {
+        if (!tokens.has(t)) errors.push(`${c.layer}/${c.name}: RULES.md lists token ${t}, which is not defined`);
+      }
+      manifest.push({ ...fm, path: relative(ROOT, c.dir) });
+    }
+  }
+  if (!publicEntry.includes(`'./${c.layer}/${c.name}'`)) errors.push(`${c.layer}/${c.name}: not exported from src/design-system/index.ts`);
+}
+
+if (errors.length) {
+  console.error(`ds:index: ${errors.length} problem(s)\n` + errors.map((e) => '  ' + e).join('\n'));
+  process.exit(1);
+}
+
+manifest.sort((a, b) => a.layer.localeCompare(b.layer) || a.name.localeCompare(b.name));
+const rows = manifest.map((m) => `| ${m.name} | ${m.layer} | ${m.status} | \`${m.element}\` | ${m.tokens.join(', ')} | [RULES](${m.path.replace(/^src\/design-system\//, '')}/RULES.md) |`);
+const index = `<!-- GENERATED by scripts/build-ds-index.mjs. Do not edit by hand. -->
+# Design system index
+
+Import every component from \`@ds\`. Read a component's RULES.md before using or changing it.
+
+| Component | Layer | Status | Element | Tokens | Rules |
+|---|---|---|---|---|---|
+${rows.join('\n')}
+`;
+writeFileSync(join(DS, 'INDEX.md'), index);
+writeFileSync(join(DS, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+console.log(`ds:index: ok (${manifest.length} component(s)) -> src/design-system/INDEX.md, manifest.json`);

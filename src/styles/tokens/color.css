@@ -1,0 +1,43 @@
+/* Colour tokens. See docs/rules/style.md §1.
+   Raw hex values live ONLY in this folder (enforced by scripts/check-tokens.mjs).
+   Components use the semantic tokens (--color-*), not the palette. */
+:root {
+  /* Palette (sampled from the Canva deck) */
+  --mint: #40ffc0; /* dominant ground: bands, covers, impact blocks */
+  --mint-tint: #d5fff0; /* cards, alternating columns, chips on mint */
+  --mint-bar: #33ffb8; /* swimlane bars, secondary mint fill */
+  --yellow: #ffde03; /* structure: rail, arrow-tags, key/value rows, highlight frames */
+  --crimson: #e0245e; /* the ONLY negative/stop signal: cons, start/end nodes, errors */
+  --dark-accent: #14342b; /* line/hatch colour on mint ONLY. Not a ground: no dark sections */
+  --ink: #101010;
+  --white: #fff;
+
+  --green-700: #0b8a62; /* mint darkened so shapes read on white (3:1 for graphics) */
+
+  --gray-700: #3a3a3a;
+  --gray-500: #6b6b6b;
+  --gray-400: #999;
+  --gray-200: #e6e6e6;
+  --gray-100: #f2f2f2;
+
+  /* Semantic: what components should reference */
+  --color-surface-page: var(--white);
+  --color-surface-mint: var(--mint);
+  --color-surface-tint: var(--mint-tint);
+  --color-surface-structure: var(--yellow);
+  --color-surface-inverse: var(--ink); /* filled ink (primary button), not a page section */
+
+  --color-text: var(--ink); /* the only text colour on mint, yellow and white */
+  --color-text-muted: var(--gray-500); /* white surfaces only (5.3:1); never on mint/yellow */
+  --color-text-inverse: var(--white); /* only on --color-surface-inverse */
+  --color-text-negative: #b3123f; /* crimson darkened for text on white/tint (>= 4.5:1) */
+
+  --color-accent-primary: var(--mint);
+  --color-accent-secondary: var(--yellow);
+  --color-negative: var(--crimson); /* fills and shapes, not text */
+  --color-positive: var(--green-700); /* pro / finding markers: shape + words, never colour alone */
+
+  --color-border-subtle: var(--gray-200);
+  --color-line-on-mint: var(--dark-accent);
+  --color-focus-ring: var(--ink); /* a mint ring is invisible on mint; ink works on every surface */
+}

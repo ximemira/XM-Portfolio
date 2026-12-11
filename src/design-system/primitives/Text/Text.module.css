@@ -1,0 +1,35 @@
+.root {
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  text-align: left;
+  hyphens: manual;
+}
+
+.body {
+  max-width: var(--measure);
+  font-size: var(--font-size-body);
+  font-weight: var(--weight-regular);
+  line-height: var(--line-height-body);
+}
+
+.lead {
+  max-width: var(--measure);
+  font-size: var(--font-size-lead);
+  font-style: italic;
+  font-weight: var(--weight-medium);
+  line-height: 1.5;
+}
+
+.small {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-tight);
+}
+
+/* Muted gray passes on white only; do not place eyebrows on mint or yellow. */
+.eyebrow {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+  font-weight: var(--weight-bold);
+  line-height: var(--line-height-tight);
+}

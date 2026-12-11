@@ -1,0 +1,38 @@
+.root {
+  padding-block: var(--space-6);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
+
+.mint {
+  background: var(--color-surface-mint);
+}
+
+.white {
+  background: var(--color-surface-page);
+  border-block-start: var(--border-hairline) solid var(--color-border-subtle);
+}
+
+.name {
+  margin: 0 0 var(--space-1);
+  font-size: var(--font-size-h3);
+  font-weight: var(--weight-heavy);
+  letter-spacing: var(--tracking-tight);
+  line-height: var(--line-height-tight);
+}
+
+.list {
+  display: grid;
+  margin: var(--space-1) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A strong ink rule separates the small print. Ink on mint keeps the contrast. */
+.note {
+  margin: var(--space-4) 0 0;
+  padding-top: var(--space-2);
+  border-block-start: var(--border-strong) solid var(--ink);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-tight);
+}

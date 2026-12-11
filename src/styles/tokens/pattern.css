@@ -1,0 +1,12 @@
+/* Hatching tokens. See docs/rules/style.md §3b. Hatching replaces shadows and gradients.
+   Decorative, non-text areas only: never under real text, in buttons, or as a full-section ground.
+   The hatch utility classes live in src/styles/hatch.css. */
+:root {
+  --hatch-ink: var(--ink); /* on mint-tint, white, mint */
+  --hatch-deep: var(--dark-accent); /* on mint grounds (edges, corner blocks) */
+  --hatch-yellow: var(--yellow); /* on white */
+  --hatch-white: var(--white); /* on crimson */
+  --hatch-color: var(--hatch-ink);
+  --hatch-pitch: 4px;
+  --hatch-weight: 1px;
+}

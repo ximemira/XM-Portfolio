@@ -1,0 +1,79 @@
+.root {
+  display: flex;
+  font-family: var(--font-sans);
+}
+
+.ground-white {
+  background: var(--color-surface-page);
+}
+
+.ground-mint {
+  background: var(--color-surface-mint);
+}
+
+.rail {
+  display: flex;
+  flex: 0 0 var(--rail-width);
+  align-items: center;
+  justify-content: center;
+  padding-block: var(--space-4);
+}
+
+.tone-yellow {
+  background: var(--color-surface-structure);
+}
+
+.tone-mint {
+  background: var(--color-surface-mint);
+}
+
+/* Rotated 90 degrees, reading bottom to top. */
+.label {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  white-space: nowrap;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.name {
+  color: var(--color-text);
+  font-size: var(--font-size-h2);
+  font-weight: var(--weight-heavy);
+  letter-spacing: var(--tracking-tight);
+  line-height: 1;
+}
+
+/* White outlined type: decorative, so it carries no information (the rail is hidden from assistive tech). */
+.sub {
+  color: var(--white);
+  font-size: var(--font-size-lead);
+  font-weight: var(--weight-heavy);
+  line-height: 1;
+  -webkit-text-stroke: var(--outline-stroke) var(--ink);
+  paint-order: stroke fill;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Small screens: the rail is a bar on top, the name reads left to right. */
+@media (width < 720px) {
+  .root {
+    flex-direction: column;
+  }
+
+  .rail {
+    flex: none;
+    justify-content: flex-start;
+    padding: var(--space-2) var(--grid-margin);
+  }
+
+  .label {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+}

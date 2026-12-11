@@ -1,0 +1,60 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--size-target-min);
+  padding: var(--space-1) var(--space-4);
+  border: var(--border-strong) solid var(--button-border);
+  border-radius: var(--radius-sm);
+  background: var(--button-bg);
+  color: var(--button-fg);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-small);
+  font-weight: var(--weight-bold);
+  line-height: var(--line-height-tight);
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+/* Hover inverts. Every pairing below is ink-on-light or white-on-ink (>= 4.5:1). */
+.root:hover {
+  background: var(--button-bg-hover);
+  color: var(--button-fg-hover);
+}
+
+.root:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.root:disabled:hover {
+  background: var(--button-bg);
+  color: var(--button-fg);
+}
+
+.primary {
+  --button-bg: var(--color-surface-inverse);
+  --button-fg: var(--color-text-inverse);
+  --button-border: var(--color-surface-inverse);
+  --button-bg-hover: var(--color-surface-page);
+  --button-fg-hover: var(--color-text);
+}
+
+.accent {
+  --button-bg: var(--color-surface-mint);
+  --button-fg: var(--color-text);
+  --button-border: var(--color-surface-mint);
+  --button-bg-hover: var(--color-surface-inverse);
+  --button-fg-hover: var(--color-text-inverse);
+}
+
+.secondary {
+  --button-bg: transparent;
+  --button-fg: var(--color-text);
+  --button-border: var(--color-text);
+  --button-bg-hover: var(--color-surface-inverse);
+  --button-fg-hover: var(--color-text-inverse);
+}

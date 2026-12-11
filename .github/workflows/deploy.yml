@@ -1,0 +1,50 @@
+name: Deploy
+
+# The site is published from the `gh-pages` branch (Settings > Pages > Deploy from a branch).
+# Each run replaces the whole branch with ONE new commit, so nothing old stays online and the
+# branch never grows. Storybook is published at /design-system/ behind a soft password gate
+# (secret STORYBOOK_PASSWORD; the deploy fails without it, so it is never published ungated).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install Chromium for the story tests
+        run: npx playwright install --with-deps chromium
+      - run: npm run check
+      - run: npm run build
+      - run: npm run build-storybook
+      - name: Password-gate Storybook (fails if the secret is missing)
+        run: npm run gate-storybook
+        env:
+          STORYBOOK_PASSWORD: ${{ secrets.STORYBOOK_PASSWORD }}
+      - name: Add Storybook to the site at /design-system/
+        run: cp -R storybook-static dist/design-system
+      - name: Publish the site to gh-pages (replaces everything)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: dist
+          publish_branch: gh-pages
+          force_orphan: true
+          enable_jekyll: false
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_message: 'Deploy ${{ github.sha }}'

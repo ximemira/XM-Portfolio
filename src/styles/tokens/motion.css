@@ -1,0 +1,11 @@
+/* Motion tokens. See docs/rules/motion.md.
+   Hover and focus feedback is 150ms. No bounce. base.css zeroes these under
+   prefers-reduced-motion, so components never need their own media query for them. */
+:root {
+  --duration-fast: 150ms;
+  --duration-medium: 300ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Parallax (landing page only): depth <= 0.15, background layers only */
+  --parallax-depth-max: 0.15;
+}

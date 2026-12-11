@@ -1,0 +1,567 @@
+[
+  {
+    "name": "Container",
+    "layer": "layout",
+    "status": "beta",
+    "element": "<div>",
+    "tokens": [
+      "--grid-margin",
+      "--grid-max"
+    ],
+    "a11y": [
+      "no semantics of its own",
+      "text stays flush-left",
+      "margins scale with the viewport so reflow at 400% zoom works"
+    ],
+    "path": "src/design-system/layout/Container"
+  },
+  {
+    "name": "EyebrowHeadline",
+    "layer": "layout",
+    "status": "beta",
+    "element": "<header>",
+    "tokens": [
+      "--font-size-small",
+      "--weight-bold",
+      "--weight-medium",
+      "--space-1",
+      "--color-text"
+    ],
+    "a11y": [
+      "one real heading",
+      "h1 only for the page opener",
+      "lang for French and Spanish",
+      "ink text on every surface"
+    ],
+    "path": "src/design-system/layout/EyebrowHeadline"
+  },
+  {
+    "name": "Grid",
+    "layer": "layout",
+    "status": "beta",
+    "element": "<div>",
+    "tokens": [
+      "--grid-cols",
+      "--grid-gutter",
+      "--space-4"
+    ],
+    "a11y": [
+      "source order equals reading order",
+      "items stack in one column under 720px",
+      "no content depends on column position"
+    ],
+    "path": "src/design-system/layout/Grid"
+  },
+  {
+    "name": "ImpactBand",
+    "layer": "layout",
+    "status": "beta",
+    "element": "<section>",
+    "tokens": [
+      "--color-surface-mint",
+      "--marker-size",
+      "--border-strong",
+      "--space-3",
+      "--space-4",
+      "--space-6",
+      "--font-size-body",
+      "--white"
+    ],
+    "a11y": [
+      "named region",
+      "ordered list with list role kept for Safari",
+      "nodes and line are decorative",
+      "ink text on mint",
+      "stacks under 720px"
+    ],
+    "path": "src/design-system/layout/ImpactBand"
+  },
+  {
+    "name": "RailSection",
+    "layer": "layout",
+    "status": "beta",
+    "element": "<section>",
+    "tokens": [
+      "--rail-width",
+      "--color-surface-structure",
+      "--color-surface-mint",
+      "--font-size-h2",
+      "--font-size-lead",
+      "--outline-stroke",
+      "--grid-margin"
+    ],
+    "a11y": [
+      "section is a region named by the rail",
+      "rail is decorative and aria-hidden",
+      "rail collapses to a top bar under 720px",
+      "ink text on yellow and mint"
+    ],
+    "path": "src/design-system/layout/RailSection"
+  },
+  {
+    "name": "TakeawayBand",
+    "layer": "layout",
+    "status": "beta",
+    "element": "<section>",
+    "tokens": [
+      "--color-surface-mint",
+      "--border-strong",
+      "--space-4",
+      "--space-6",
+      "--space-8",
+      "--font-size-lead",
+      "--font-size-body",
+      "--weight-heavy"
+    ],
+    "a11y": [
+      "named region",
+      "list semantics kept",
+      "ink on mint",
+      "columns reflow with the viewport"
+    ],
+    "path": "src/design-system/layout/TakeawayBand"
+  },
+  {
+    "name": "Footer",
+    "layer": "navigation",
+    "status": "beta",
+    "element": "<footer>",
+    "tokens": [
+      "--color-surface-mint",
+      "--color-surface-page",
+      "--space-6",
+      "--font-size-h3",
+      "--font-size-small",
+      "--border-strong",
+      "--border-hairline"
+    ],
+    "a11y": [
+      "contentinfo landmark",
+      "each column is a named nav",
+      "column titles are h2 so the outline stays ordered",
+      "ink on mint",
+      "44px link targets via NavLink"
+    ],
+    "path": "src/design-system/navigation/Footer"
+  },
+  {
+    "name": "NavBar",
+    "layer": "navigation",
+    "status": "beta",
+    "element": "<header> with <nav>",
+    "tokens": [
+      "--grid-margin",
+      "--space-8",
+      "--size-target-min",
+      "--border-hairline",
+      "--color-border-subtle",
+      "--font-size-lead",
+      "--weight-black"
+    ],
+    "a11y": [
+      "banner and nav landmarks",
+      "aria-current=\"page\" via NavLink",
+      "44px targets",
+      "no hidden menu",
+      "links wrap instead of collapsing"
+    ],
+    "path": "src/design-system/navigation/NavBar"
+  },
+  {
+    "name": "NavLink",
+    "layer": "navigation",
+    "status": "stable",
+    "element": "<a>",
+    "tokens": [
+      "--size-target-min",
+      "--space-1",
+      "--color-text",
+      "--font-size-body",
+      "--weight-semibold",
+      "--border-strong",
+      "--focus-ring-width",
+      "--duration-fast",
+      "--ease-standard"
+    ],
+    "a11y": [
+      "aria-current on the current page",
+      "44px target",
+      "current shown by thickness not colour",
+      "visible focus"
+    ],
+    "path": "src/design-system/navigation/NavLink"
+  },
+  {
+    "name": "SkipLink",
+    "layer": "navigation",
+    "status": "stable",
+    "element": "<a>",
+    "tokens": [
+      "--space-1",
+      "--space-2",
+      "--color-surface-structure",
+      "--color-text",
+      "--weight-bold"
+    ],
+    "a11y": [
+      "first focusable element on the page",
+      "visible on keyboard focus",
+      "targets the main landmark"
+    ],
+    "path": "src/design-system/navigation/SkipLink"
+  },
+  {
+    "name": "Stepper",
+    "layer": "navigation",
+    "status": "beta",
+    "element": "<nav> with <ol> of <a>",
+    "tokens": [
+      "--color-surface-structure",
+      "--color-surface-tint",
+      "--color-border-subtle",
+      "--border-hairline",
+      "--focus-ring-width",
+      "--size-target-min",
+      "--font-size-small",
+      "--font-size-label",
+      "--duration-fast"
+    ],
+    "a11y": [
+      "nav landmark with a name",
+      "aria-current=\"step\"",
+      "arrow keys Home End move focus",
+      "44px targets",
+      "current step shown by fill and thick underline",
+      "ink on yellow"
+    ],
+    "path": "src/design-system/navigation/Stepper"
+  },
+  {
+    "name": "DataTable",
+    "layer": "patterns",
+    "status": "stable",
+    "element": "<table> in a focusable region",
+    "tokens": [
+      "--space-1",
+      "--space-2",
+      "--border-strong",
+      "--border-hairline",
+      "--font-size-small",
+      "--font-size-label",
+      "--weight-heavy",
+      "--weight-semibold",
+      "--weight-bold",
+      "--tracking-label",
+      "--line-height-tight",
+      "--color-surface-mint",
+      "--color-text",
+      "--color-border-subtle"
+    ],
+    "a11y": [
+      "caption names the table",
+      "th scope col and row",
+      "scrollable region is keyboard focusable",
+      "ink on mint header"
+    ],
+    "path": "src/design-system/patterns/DataTable"
+  },
+  {
+    "name": "DiamondList",
+    "layer": "patterns",
+    "status": "stable",
+    "element": "<ul> or <ol> with role=\"list\"",
+    "tokens": [
+      "--space-1",
+      "--space-4",
+      "--marker-size",
+      "--font-size-body",
+      "--line-height-body",
+      "--measure",
+      "--weight-heavy",
+      "--color-text"
+    ],
+    "a11y": [
+      "real list semantics kept with role=list",
+      "bullet is decorative CSS",
+      "ink text on white mint and yellow"
+    ],
+    "path": "src/design-system/patterns/DiamondList"
+  },
+  {
+    "name": "InsightList",
+    "layer": "patterns",
+    "status": "stable",
+    "element": "<section> with a heading and <ul>",
+    "tokens": [
+      "--space-1",
+      "--space-2",
+      "--marker-size",
+      "--font-size-body",
+      "--line-height-body",
+      "--measure",
+      "--color-text"
+    ],
+    "a11y": [
+      "labelled region named by its heading",
+      "arrow is decorative",
+      "hidden colon separates concept and lesson",
+      "ink text"
+    ],
+    "path": "src/design-system/patterns/InsightList"
+  },
+  {
+    "name": "ProCon",
+    "layer": "patterns",
+    "status": "stable",
+    "element": "<ul> with role=\"list\"",
+    "tokens": [
+      "--space-1",
+      "--space-4",
+      "--marker-size",
+      "--color-positive",
+      "--color-negative",
+      "--font-size-body",
+      "--line-height-tight",
+      "--measure",
+      "--color-text"
+    ],
+    "a11y": [
+      "shape differs (up and down triangles)",
+      "hidden \"Pro:\" and \"Con:\" text",
+      "markers pass 3:1 on white and tint"
+    ],
+    "path": "src/design-system/patterns/ProCon"
+  },
+  {
+    "name": "StatTile",
+    "layer": "patterns",
+    "status": "stable",
+    "element": "<div> with two <p>",
+    "tokens": [
+      "--space-1",
+      "--space-3",
+      "--space-12",
+      "--font-size-stat",
+      "--font-size-small",
+      "--weight-black",
+      "--weight-bold",
+      "--tracking-tight",
+      "--color-text",
+      "--color-surface-structure",
+      "--color-surface-mint",
+      "--color-surface-tint"
+    ],
+    "a11y": [
+      "ink on yellow mint and tint",
+      "tabular numerals",
+      "number then label in reading order"
+    ],
+    "path": "src/design-system/patterns/StatTile"
+  },
+  {
+    "name": "SummaryTable",
+    "layer": "patterns",
+    "status": "stable",
+    "element": "<table> with <th scope=\"row\">",
+    "tokens": [
+      "--space-3",
+      "--space-4",
+      "--border-strong",
+      "--font-size-body",
+      "--line-height-tight",
+      "--weight-semibold",
+      "--weight-regular",
+      "--color-surface-structure",
+      "--color-text"
+    ],
+    "a11y": [
+      "real table with caption and row headers",
+      "ink on yellow",
+      "no layout tables"
+    ],
+    "path": "src/design-system/patterns/SummaryTable"
+  },
+  {
+    "name": "ArrowTag",
+    "layer": "primitives",
+    "status": "stable",
+    "element": "<span>",
+    "tokens": [
+      "--space-1",
+      "--space-2",
+      "--space-3",
+      "--arrow-tag-tip",
+      "--color-text",
+      "--color-surface-structure",
+      "--color-surface-mint",
+      "--font-size-small",
+      "--weight-bold"
+    ],
+    "a11y": [
+      "non-interactive text label",
+      "ink on yellow or mint",
+      "meaning carried by the words"
+    ],
+    "path": "src/design-system/primitives/ArrowTag"
+  },
+  {
+    "name": "Button",
+    "layer": "primitives",
+    "status": "stable",
+    "element": "<button>, or <a> when `href` is given",
+    "tokens": [
+      "--size-target-min",
+      "--space-1",
+      "--space-4",
+      "--border-strong",
+      "--radius-sm",
+      "--color-surface-inverse",
+      "--color-text-inverse",
+      "--color-surface-mint",
+      "--color-surface-page",
+      "--color-text",
+      "--font-size-small",
+      "--weight-bold",
+      "--duration-fast",
+      "--ease-standard"
+    ],
+    "a11y": [
+      "44px minimum target",
+      "visible 3px ink focus ring on mint and white",
+      "real button or link element",
+      "external links announced"
+    ],
+    "path": "src/design-system/primitives/Button"
+  },
+  {
+    "name": "ChamferCard",
+    "layer": "primitives",
+    "status": "stable",
+    "element": "<div>, <article> or <li>",
+    "tokens": [
+      "--chamfer-sm",
+      "--chamfer-md",
+      "--chamfer-lg",
+      "--space-2",
+      "--space-3",
+      "--space-4",
+      "--color-surface-tint",
+      "--color-surface-mint",
+      "--color-surface-page",
+      "--color-surface-structure",
+      "--color-text"
+    ],
+    "a11y": [
+      "non-interactive container",
+      "ink text on every tone",
+      "padding keeps child focus rings inside the clip"
+    ],
+    "path": "src/design-system/primitives/ChamferCard"
+  },
+  {
+    "name": "Heading",
+    "layer": "primitives",
+    "status": "stable",
+    "element": "<h1> to <h6>",
+    "tokens": [
+      "--font-size-hero",
+      "--font-size-display",
+      "--font-size-h2",
+      "--font-size-h3",
+      "--weight-heavy",
+      "--weight-bold",
+      "--line-height-hero",
+      "--line-height-display",
+      "--line-height-tight",
+      "--tracking-tight",
+      "--color-text"
+    ],
+    "a11y": [
+      "real heading elements in order",
+      "level separate from visual size",
+      "lang for French and Spanish titles"
+    ],
+    "path": "src/design-system/primitives/Heading"
+  },
+  {
+    "name": "IconBadge",
+    "layer": "primitives",
+    "status": "stable",
+    "element": "<div> with a decorative icon",
+    "tokens": [
+      "--space-1",
+      "--space-6",
+      "--space-8",
+      "--color-surface-mint",
+      "--color-surface-structure",
+      "--color-text",
+      "--font-size-small",
+      "--weight-semibold"
+    ],
+    "a11y": [
+      "icon is aria-hidden",
+      "meaning carried by the caption or adjacent text",
+      "ink on mint and yellow"
+    ],
+    "path": "src/design-system/primitives/IconBadge"
+  },
+  {
+    "name": "Label",
+    "layer": "primitives",
+    "status": "stable",
+    "element": "<span>, <p> or <div>",
+    "tokens": [
+      "--font-size-label",
+      "--weight-heavy",
+      "--tracking-label",
+      "--color-text"
+    ],
+    "a11y": [
+      "ink text",
+      "caps by CSS so screen readers read words not letters"
+    ],
+    "path": "src/design-system/primitives/Label"
+  },
+  {
+    "name": "Link",
+    "layer": "primitives",
+    "status": "stable",
+    "element": "<a>",
+    "tokens": [
+      "--color-text",
+      "--weight-semibold"
+    ],
+    "a11y": [
+      "ink and underlined so it is not identified by colour alone",
+      "external links announced",
+      "visible focus"
+    ],
+    "path": "src/design-system/primitives/Link"
+  },
+  {
+    "name": "Text",
+    "layer": "primitives",
+    "status": "stable",
+    "element": "<p>, <span> or <div>",
+    "tokens": [
+      "--font-size-body",
+      "--font-size-lead",
+      "--font-size-small",
+      "--weight-regular",
+      "--weight-medium",
+      "--weight-bold",
+      "--line-height-body",
+      "--line-height-tight",
+      "--measure",
+      "--color-text",
+      "--color-text-muted"
+    ],
+    "a11y": [
+      "body text never below 16px",
+      "max 65 characters per line",
+      "flush-left",
+      "muted gray only on white"
+    ],
+    "path": "src/design-system/primitives/Text"
+  }
+]

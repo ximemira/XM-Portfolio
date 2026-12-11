@@ -1,0 +1,30 @@
+.root {
+  display: grid;
+  gap: var(--space-2);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
+
+.list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  max-width: var(--measure);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+}
+
+/* ▶ drawn as a shape so it cannot fall back to another font; decorative. */
+.arrow {
+  display: inline-block;
+  width: var(--marker-size);
+  height: var(--marker-size);
+  margin-inline: var(--space-1);
+  background: currentcolor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
