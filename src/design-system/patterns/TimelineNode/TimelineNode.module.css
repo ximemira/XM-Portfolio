@@ -1,0 +1,97 @@
+/* A node is a column: a diamond marker on the line, content under it.
+   The line is drawn by the node itself, so a start, middle and end node join into one continuous line.
+   Markers and line are decorative; the list order carries the sequence. */
+.root {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  padding-top: var(--space-4);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
+
+/* The line: white on mint. It reaches half a gap past the node so neighbours meet. */
+.root::before {
+  content: '';
+  position: absolute;
+  inset-block-start: calc(var(--marker-size) / 2 - var(--border-strong) / 2);
+  height: var(--border-strong);
+  background: var(--white);
+}
+
+/* The diamond: a rotated square, solid ink. */
+.root::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 0;
+  width: var(--marker-size);
+  height: var(--marker-size);
+  background: var(--ink);
+  transform: rotate(45deg);
+}
+
+.start::before {
+  inset-inline: calc(var(--marker-size) / 2) calc(var(--space-3) / -2);
+}
+
+.middle::before {
+  inset-inline: calc(var(--space-3) / -2);
+}
+
+.end::before {
+  inset-inline: calc(var(--space-3) / -2) calc(var(--marker-size) / 2);
+}
+
+.start::after,
+.middle::after {
+  inset-inline-start: 0;
+}
+
+/* The end node's diamond closes the line at the node's far edge. */
+.end::after {
+  inset-inline-end: 0;
+}
+
+/* Just the diamond: a terminator, as wide as its marker. */
+.empty {
+  flex: 0 0 auto;
+  width: var(--marker-size);
+  padding-top: var(--marker-size);
+}
+
+/* Small screens: nodes stack and the line runs down the left. */
+@media (width < 720px) {
+  .root {
+    flex: none;
+    padding-top: 0;
+    padding-inline-start: var(--space-4);
+  }
+
+  .empty {
+    width: auto;
+    min-height: var(--marker-size);
+    padding-top: 0;
+  }
+
+  .root::before {
+    inset-block: calc(var(--space-3) / -2);
+    inset-inline: calc(var(--marker-size) / 2 - var(--border-strong) / 2) auto;
+    width: var(--border-strong);
+    height: auto;
+  }
+
+  .start::before {
+    inset-block-start: calc(var(--marker-size) / 2);
+  }
+
+  .end::before {
+    inset-block-end: auto;
+    height: calc(var(--space-3) / 2 + var(--marker-size) / 2);
+  }
+
+  .start::after,
+  .middle::after,
+  .end::after {
+    inset-inline: 0 auto;
+  }
+}

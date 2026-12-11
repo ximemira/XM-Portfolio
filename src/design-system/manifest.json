@@ -59,13 +59,10 @@
     "element": "<section>",
     "tokens": [
       "--color-surface-mint",
-      "--marker-size",
-      "--border-strong",
       "--space-3",
       "--space-4",
       "--space-6",
-      "--font-size-body",
-      "--white"
+      "--grid-margin"
     ],
     "a11y": [
       "named region",
@@ -460,6 +457,29 @@
       "no layout tables"
     ],
     "path": "src/design-system/patterns/SummaryTable"
+  },
+  {
+    "name": "TimelineNode",
+    "layer": "patterns",
+    "status": "beta",
+    "element": "<li>",
+    "tokens": [
+      "--marker-size",
+      "--border-strong",
+      "--space-3",
+      "--space-4",
+      "--white",
+      "--ink",
+      "--color-text"
+    ],
+    "a11y": [
+      "list item inside an ordered list",
+      "diamond and line are decorative",
+      "ink text on mint",
+      "stacks under 720px",
+      "order is the sequence"
+    ],
+    "path": "src/design-system/patterns/TimelineNode"
   },
   {
     "name": "ArrowTag",

@@ -17,6 +17,8 @@ export const NoBox: Story = { args: { tone: 'none', value: '40%', label: 'Faster
 /** Label beside the number in small caps: the form used inside a ProjectCard. */
 export const Inline: Story = { args: { tone: 'none', layout: 'inline', value: '<24 hrs', label: 'Research to shipped tool' } };
 export const InlineOnMint: Story = { args: { tone: 'none', layout: 'inline', value: '80%', label: 'Unassisted completion' }, globals: { backgrounds: { value: 'mint' } } };
+/** A key value on its own, no label. */
+export const ValueOnly: Story = { args: { tone: 'none', label: undefined, value: '300+' } };
 export const Row: Story = {
   render: () => (
     <div style={{ display: 'flex', gap: 24 }}>

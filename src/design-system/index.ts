@@ -27,3 +27,4 @@ export * from './patterns/ProjectCard';
 export * from './media/Figure';
 export * from './media/HighlightFrame';
 export * from './layout/Stack';
+export * from './patterns/TimelineNode';

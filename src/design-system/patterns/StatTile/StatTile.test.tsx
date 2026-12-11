@@ -14,4 +14,10 @@ describe('StatTile', () => {
     expect(container.firstChild).toHaveClass('none');
     expect(container).toHaveTextContent('40%Faster onboarding');
   });
+
+  it('can show the number alone', () => {
+    const { container } = render(<StatTile value="300+" tone="none" />);
+    expect(container).toHaveTextContent('300+');
+    expect(container.querySelectorAll('p')).toHaveLength(1);
+  });
 });
