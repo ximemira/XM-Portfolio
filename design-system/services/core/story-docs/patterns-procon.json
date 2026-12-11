@@ -1,0 +1,142 @@
+{
+  "components": {
+    "patterns-procon": {
+      "id": "patterns-procon",
+      "name": "ProCon",
+      "path": "./src/design-system/patterns/ProCon/ProCon.stories.tsx",
+      "import": "import { ProCon } from './ProCon';",
+      "stories": {
+        "patterns-procon--default": {
+          "id": "patterns-procon--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ProCon\n    pros={['Shows the full flow on one screen', 'Works offline']}\n    cons={['No export to CSV', 'Search ignores accents']}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ProCon",
+            {
+              "kind": "attr",
+              "arg": "pros",
+              "text": "\n    pros={['Shows the full flow on one screen', 'Works offline']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cons",
+              "text": "\n    cons={['No export to CSV', 'Search ignores accents']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pros",
+                "cons"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-procon--only-pros": {
+          "id": "patterns-procon--only-pros",
+          "name": "Only Pros",
+          "snippet": "const OnlyPros = () => (\n  <ProCon\n    pros={['Shows the full flow on one screen', 'Works offline']}\n    cons={[]}\n  />\n);",
+          "template": [
+            "const OnlyPros = () => (\n  <ProCon",
+            {
+              "kind": "attr",
+              "arg": "pros",
+              "text": "\n    pros={['Shows the full flow on one screen', 'Works offline']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cons",
+              "text": "\n    cons={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pros",
+                "cons"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-procon--only-cons": {
+          "id": "patterns-procon--only-cons",
+          "name": "Only Cons",
+          "snippet": "const OnlyCons = () => (\n  <ProCon pros={[]} cons={['No export to CSV', 'Search ignores accents']} />\n);",
+          "template": [
+            "const OnlyCons = () => (\n  <ProCon",
+            {
+              "kind": "attr",
+              "arg": "pros",
+              "text": " pros={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "cons",
+              "text": " cons={['No export to CSV', 'Search ignores accents']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pros",
+                "cons"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-procon--on-tint": {
+          "id": "patterns-procon--on-tint",
+          "name": "On Tint",
+          "snippet": "const OnTint = () => (\n  <ProCon\n    pros={['Shows the full flow on one screen', 'Works offline']}\n    cons={['No export to CSV', 'Search ignores accents']}\n  />\n);",
+          "template": [
+            "const OnTint = () => (\n  <ProCon",
+            {
+              "kind": "attr",
+              "arg": "pros",
+              "text": "\n    pros={['Shows the full flow on one screen', 'Works offline']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cons",
+              "text": "\n    cons={['No export to CSV', 'Search ignores accents']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pros",
+                "cons"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "On tint, the surface a comparison panel sits on."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,30 @@
+{
+  "components": {
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "Typography",
+      "path": "./src/design-system/foundations/Typography.stories.tsx",
+      "import": "import { Heading } from '../primitives/Heading';\nimport { Label } from '../primitives/Label';\nimport { Text } from '../primitives/Text';",
+      "stories": {
+        "foundations-typography--scale": {
+          "id": "foundations-typography--scale",
+          "name": "Scale",
+          "snippet": "const Scale = () => <Typography />;",
+          "template": [
+            "const Scale = () => <Typography",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

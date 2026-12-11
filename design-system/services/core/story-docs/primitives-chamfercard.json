@@ -1,0 +1,268 @@
+{
+  "components": {
+    "primitives-chamfercard": {
+      "id": "primitives-chamfercard",
+      "name": "ChamferCard",
+      "path": "./src/design-system/primitives/ChamferCard/ChamferCard.stories.tsx",
+      "import": "import { ChamferCard } from './ChamferCard';\nimport { IconBadge } from '../IconBadge';\nimport { Stack } from '../../layout/Stack';\nimport { Text } from '../Text';",
+      "stories": {
+        "primitives-chamfercard--tint": {
+          "id": "primitives-chamfercard--tint",
+          "name": "Tint",
+          "snippet": "const Tint = () => (\n  <ChamferCard>\n    Five of six participants finished the task without help.\n  </ChamferCard>\n);",
+          "template": [
+            "const Tint = () => (\n  <ChamferCard",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Five of six participants finished the task without help.",
+              "space": "\n    "
+            },
+            "\n  </ChamferCard>\n);"
+          ]
+        },
+        "primitives-chamfercard--mint": {
+          "id": "primitives-chamfercard--mint",
+          "name": "Mint",
+          "snippet": "const Mint = () => (\n  <ChamferCard tone=\"mint\">\n    Five of six participants finished the task without help.\n  </ChamferCard>\n);",
+          "template": [
+            "const Mint = () => (\n  <ChamferCard",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"mint\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Five of six participants finished the task without help.",
+              "space": "\n    "
+            },
+            "\n  </ChamferCard>\n);"
+          ]
+        },
+        "primitives-chamfercard--yellow": {
+          "id": "primitives-chamfercard--yellow",
+          "name": "Yellow",
+          "snippet": "const Yellow = () => (\n  <ChamferCard tone=\"yellow\">\n    Five of six participants finished the task without help.\n  </ChamferCard>\n);",
+          "template": [
+            "const Yellow = () => (\n  <ChamferCard",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"yellow\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Five of six participants finished the task without help.",
+              "space": "\n    "
+            },
+            "\n  </ChamferCard>\n);"
+          ]
+        },
+        "primitives-chamfercard--white-on-mint": {
+          "id": "primitives-chamfercard--white-on-mint",
+          "name": "White On Mint",
+          "snippet": "const WhiteOnMint = () => (\n  <ChamferCard tone=\"white\">\n    Five of six participants finished the task without help.\n  </ChamferCard>\n);",
+          "template": [
+            "const WhiteOnMint = () => (\n  <ChamferCard",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"white\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Five of six participants finished the task without help.",
+              "space": "\n    "
+            },
+            "\n  </ChamferCard>\n);"
+          ]
+        },
+        "primitives-chamfercard--large-cut": {
+          "id": "primitives-chamfercard--large-cut",
+          "name": "Large Cut",
+          "snippet": "const LargeCut = () => (\n  <ChamferCard cut=\"lg\" padding=\"lg\">\n    Five of six participants finished the task without help.\n  </ChamferCard>\n);",
+          "template": [
+            "const LargeCut = () => (\n  <ChamferCard",
+            {
+              "kind": "attr",
+              "arg": "cut",
+              "text": " cut=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cut",
+                "padding",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Five of six participants finished the task without help.",
+              "space": "\n    "
+            },
+            "\n  </ChamferCard>\n);"
+          ]
+        },
+        "primitives-chamfercard--small-cut": {
+          "id": "primitives-chamfercard--small-cut",
+          "name": "Small Cut",
+          "snippet": "const SmallCut = () => (\n  <ChamferCard cut=\"sm\" padding=\"sm\">\n    Five of six participants finished the task without help.\n  </ChamferCard>\n);",
+          "template": [
+            "const SmallCut = () => (\n  <ChamferCard",
+            {
+              "kind": "attr",
+              "arg": "cut",
+              "text": " cut=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "padding",
+              "text": " padding=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cut",
+                "padding",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Five of six participants finished the task without help.",
+              "space": "\n    "
+            },
+            "\n  </ChamferCard>\n);"
+          ]
+        },
+        "primitives-chamfercard--hover-yellow": {
+          "id": "primitives-chamfercard--hover-yellow",
+          "name": "Hover Yellow",
+          "snippet": "const HoverYellow = () => (\n  <ChamferCard hover=\"yellow\">\n    Five of six participants finished the task without help.\n  </ChamferCard>\n);",
+          "template": [
+            "const HoverYellow = () => (\n  <ChamferCard",
+            {
+              "kind": "attr",
+              "arg": "hover",
+              "text": " hover=\"yellow\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hover",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Five of six participants finished the task without help.",
+              "space": "\n    "
+            },
+            "\n  </ChamferCard>\n);"
+          ],
+          "description": "Colour feedback on hover. Decorative: the card is not interactive and nothing depends on it."
+        },
+        "primitives-chamfercard--tool-tile-recipe": {
+          "id": "primitives-chamfercard--tool-tile-recipe",
+          "name": "Tool Tile Recipe",
+          "snippet": "const ToolTileRecipe = () => (\n  <Stack as=\"ul\" gap={1}>\n    <ToolTile logo={xmind} name=\"XMind\" category=\"Mind mapping\" />\n    <ToolTile logo={mural} name=\"Mural\" category=\"Workshops\" />\n    <ToolTile logo={adobe} name=\"Adobe\" category=\"Visual design\" />\n  </Stack>\n);",
+          "template": [
+            "const ToolTileRecipe = () => (\n  <Stack as=\"ul\" gap={1}>\n    <ToolTile logo={xmind} name=\"XMind\" category=\"Mind mapping\" />\n    <ToolTile logo={mural} name=\"Mural\" category=\"Workshops\" />\n    <ToolTile logo={adobe} name=\"Adobe\" category=\"Visual design\" />\n  </Stack>\n);"
+          ]
+        },
+        "primitives-chamfercard--tool-tile-recipe-on-mint": {
+          "id": "primitives-chamfercard--tool-tile-recipe-on-mint",
+          "name": "Tool Tile Recipe On Mint",
+          "snippet": "const ToolTileRecipeOnMint = () => (\n  <Stack as=\"ul\" gap={1}>\n    <ToolTile logo={xmind} name=\"XMind\" category=\"Mind mapping\" />\n    <ToolTile logo={mural} name=\"Mural\" category=\"Workshops\" />\n    <ToolTile logo={adobe} name=\"Adobe\" category=\"Visual design\" />\n  </Stack>\n);",
+          "template": [
+            "const ToolTileRecipeOnMint = () => (\n  <Stack as=\"ul\" gap={1}>\n    <ToolTile logo={xmind} name=\"XMind\" category=\"Mind mapping\" />\n    <ToolTile logo={mural} name=\"Mural\" category=\"Workshops\" />\n    <ToolTile logo={adobe} name=\"Adobe\" category=\"Visual design\" />\n  </Stack>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

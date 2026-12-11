@@ -1,0 +1,249 @@
+{
+  "components": {
+    "layout-impactband": {
+      "id": "layout-impactband",
+      "name": "ImpactBand",
+      "path": "./src/design-system/layout/ImpactBand/ImpactBand.stories.tsx",
+      "import": "import { ImpactBand } from './ImpactBand';",
+      "stories": {
+        "layout-impactband--text-only": {
+          "id": "layout-impactband--text-only",
+          "name": "Text Only",
+          "snippet": "const TextOnly = () => (\n  <ImpactBand\n    items={[\n      'Completion rate up to 85% (N=25)',\n      'Time on task down 50%',\n      'Support tickets down 30% in 3 months',\n      'Design system adopted by 4 teams',\n    ]}\n  />\n);",
+          "template": [
+            "const TextOnly = () => (\n  <ImpactBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      'Completion rate up to 85% (N=25)',\n      'Time on task down 50%',\n      'Support tickets down 30% in 3 months',\n      'Design system adopted by 4 teams',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Text only: the Overview section's \"My impact\" band."
+        },
+        "layout-impactband--numbers-with-text": {
+          "id": "layout-impactband--numbers-with-text",
+          "name": "Numbers With Text",
+          "snippet": "const NumbersWithText = () => (\n  <ImpactBand\n    items={[\n      { value: '40%', text: 'Faster client onboarding (Peak Financial Group)' },\n      { value: '80+', text: 'Component design system owned and maintained' },\n      { value: '300+', text: 'Financial forms redesigned into one scalable system' },\n      { value: '10+ yrs', text: 'Across design, research and creative fields, in 3 languages' },\n    ]}\n    title=\"By the numbers\"\n    titleSize=\"label\"\n    level={2}\n    terminator\n  />\n);",
+          "template": [
+            "const NumbersWithText = () => (\n  <ImpactBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { value: '40%', text: 'Faster client onboarding (Peak Financial Group)' },\n      { value: '80+', text: 'Component design system owned and maintained' },\n      { value: '300+', text: 'Financial forms redesigned into one scalable system' },\n      { value: '10+ yrs', text: 'Across design, research and creative fields, in 3 languages' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"By the numbers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "titleSize",
+              "text": "\n    titleSize=\"label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "terminator",
+              "text": "\n    terminator",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "title",
+                "titleSize",
+                "level",
+                "terminator"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Key value and text: the landing page's \"By the numbers\" band, closed by a bare diamond."
+        },
+        "layout-impactband--values-only": {
+          "id": "layout-impactband--values-only",
+          "name": "Values Only",
+          "snippet": "const ValuesOnly = () => (\n  <ImpactBand items={[{ value: '40%' }, { value: '80+' }, { value: '300+' }, { value: '10+ yrs' }]} />\n);",
+          "template": [
+            "const ValuesOnly = () => (\n  <ImpactBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ value: '40%' }, { value: '80+' }, { value: '300+' }, { value: '10+ yrs' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Key values alone."
+        },
+        "layout-impactband--mixed": {
+          "id": "layout-impactband--mixed",
+          "name": "Mixed",
+          "snippet": "const Mixed = () => (\n  <ImpactBand items={[{ value: '85%', text: 'Completion rate (N=25)' }, { value: '−50%' }, 'Design system adopted by 4 teams', { value: '3', text: 'Languages' }]} />\n);",
+          "template": [
+            "const Mixed = () => (\n  <ImpactBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ value: '85%', text: 'Completion rate (N=25)' }, { value: '−50%' }, 'Design system adopted by 4 teams', { value: '3', text: 'Languages' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Any mix of the three is allowed in one band."
+        },
+        "layout-impactband--ink-line": {
+          "id": "layout-impactband--ink-line",
+          "name": "Ink Line",
+          "snippet": "const InkLine = () => (\n  <ImpactBand\n    items={[\n      'Completion rate up to 85% (N=25)',\n      'Time on task down 50%',\n      'Support tickets down 30% in 3 months',\n      'Design system adopted by 4 teams',\n    ]}\n    tone=\"ink\"\n  />\n);",
+          "template": [
+            "const InkLine = () => (\n  <ImpactBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      'Completion rate up to 85% (N=25)',\n      'Time on task down 50%',\n      'Support tickets down 30% in 3 months',\n      'Design system adopted by 4 teams',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"ink\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "tone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Ink (black) line and diamonds."
+        },
+        "layout-impactband--without-title": {
+          "id": "layout-impactband--without-title",
+          "name": "Without Title",
+          "snippet": "const WithoutTitle = () => (\n  <ImpactBand\n    items={[\n      'Completion rate up to 85% (N=25)',\n      'Time on task down 50%',\n      'Support tickets down 30% in 3 months',\n      'Design system adopted by 4 teams',\n    ]}\n    showTitle={false}\n  />\n);",
+          "template": [
+            "const WithoutTitle = () => (\n  <ImpactBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      'Completion rate up to 85% (N=25)',\n      'Time on task down 50%',\n      'Support tickets down 30% in 3 months',\n      'Design system adopted by 4 teams',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTitle",
+              "text": "\n    showTitle={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "showTitle"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-impactband--custom-title": {
+          "id": "layout-impactband--custom-title",
+          "name": "Custom Title",
+          "snippet": "const CustomTitle = () => (\n  <ImpactBand\n    items={[\n      'Completion rate up to 85% (N=25)',\n      'Time on task down 50%',\n      'Support tickets down 30% in 3 months',\n      'Design system adopted by 4 teams',\n    ]}\n    title=\"Outcomes\"\n    level={2}\n  />\n);",
+          "template": [
+            "const CustomTitle = () => (\n  <ImpactBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      'Completion rate up to 85% (N=25)',\n      'Time on task down 50%',\n      'Support tickets down 30% in 3 months',\n      'Design system adopted by 4 teams',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Outcomes\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "title",
+                "level"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

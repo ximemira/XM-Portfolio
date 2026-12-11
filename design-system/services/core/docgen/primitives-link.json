@@ -1,0 +1,122 @@
+{
+  "components": {
+    "primitives-link": {
+      "id": "primitives-link",
+      "path": "./src/design-system/primitives/Link/Link.stories.tsx",
+      "name": "Link",
+      "description": "An inline text link: ink, underlined, thicker underline on hover. For calls to action use Button.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Link",
+        "exportName": "Link",
+        "filePath": "src/design-system/primitives/Link/Link.tsx",
+        "props": {
+          "href": {
+            "name": "href",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/design-system/primitives/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/design-system/primitives/Link/Link.tsx"
+              }
+            ]
+          },
+          "external": {
+            "name": "external",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Opens in a new tab and announces it to screen readers.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/design-system/primitives/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/design-system/primitives/Link/Link.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/design-system/primitives/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/design-system/primitives/Link/Link.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "external": {
+          "name": "external",
+          "description": "Opens in a new tab and announces it to screen readers.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

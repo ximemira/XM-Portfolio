@@ -1,0 +1,244 @@
+{
+  "components": {
+    "patterns-nodeline": {
+      "id": "patterns-nodeline",
+      "name": "NodeLine",
+      "path": "./src/design-system/patterns/NodeLine/NodeLine.stories.tsx",
+      "import": "import { NodeLine } from './NodeLine';",
+      "stories": {
+        "patterns-nodeline--white-on-mint": {
+          "id": "patterns-nodeline--white-on-mint",
+          "name": "White On Mint",
+          "snippet": "const WhiteOnMint = () => (\n  <NodeLine\n    items={[\n      { value: '40%', text: 'Faster client onboarding' },\n      { value: '80+', text: 'Components owned and maintained' },\n      { value: '300+', text: 'Forms redesigned into one system' },\n      { value: '10+ yrs', text: 'Across design and research' },\n    ]}\n  />\n);",
+          "template": [
+            "const WhiteOnMint = () => (\n  <NodeLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { value: '40%', text: 'Faster client onboarding' },\n      { value: '80+', text: 'Components owned and maintained' },\n      { value: '300+', text: 'Forms redesigned into one system' },\n      { value: '10+ yrs', text: 'Across design and research' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "White line and diamonds on mint."
+        },
+        "patterns-nodeline--ink-on-mint": {
+          "id": "patterns-nodeline--ink-on-mint",
+          "name": "Ink On Mint",
+          "snippet": "const InkOnMint = () => (\n  <NodeLine\n    items={[\n      { value: '40%', text: 'Faster client onboarding' },\n      { value: '80+', text: 'Components owned and maintained' },\n      { value: '300+', text: 'Forms redesigned into one system' },\n      { value: '10+ yrs', text: 'Across design and research' },\n    ]}\n    tone=\"ink\"\n  />\n);",
+          "template": [
+            "const InkOnMint = () => (\n  <NodeLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { value: '40%', text: 'Faster client onboarding' },\n      { value: '80+', text: 'Components owned and maintained' },\n      { value: '300+', text: 'Forms redesigned into one system' },\n      { value: '10+ yrs', text: 'Across design and research' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"ink\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "tone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Ink (black) line and diamonds: on mint, white or yellow."
+        },
+        "patterns-nodeline--ink-on-white": {
+          "id": "patterns-nodeline--ink-on-white",
+          "name": "Ink On White",
+          "snippet": "const InkOnWhite = () => (\n  <NodeLine\n    items={[\n      { value: '40%', text: 'Faster client onboarding' },\n      { value: '80+', text: 'Components owned and maintained' },\n      { value: '300+', text: 'Forms redesigned into one system' },\n      { value: '10+ yrs', text: 'Across design and research' },\n    ]}\n    tone=\"ink\"\n  />\n);",
+          "template": [
+            "const InkOnWhite = () => (\n  <NodeLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { value: '40%', text: 'Faster client onboarding' },\n      { value: '80+', text: 'Components owned and maintained' },\n      { value: '300+', text: 'Forms redesigned into one system' },\n      { value: '10+ yrs', text: 'Across design and research' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"ink\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "tone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-nodeline--ink-on-yellow": {
+          "id": "patterns-nodeline--ink-on-yellow",
+          "name": "Ink On Yellow",
+          "snippet": "const InkOnYellow = () => (\n  <NodeLine\n    items={[\n      { value: '40%', text: 'Faster client onboarding' },\n      { value: '80+', text: 'Components owned and maintained' },\n      { value: '300+', text: 'Forms redesigned into one system' },\n      { value: '10+ yrs', text: 'Across design and research' },\n    ]}\n    tone=\"ink\"\n  />\n);",
+          "template": [
+            "const InkOnYellow = () => (\n  <NodeLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { value: '40%', text: 'Faster client onboarding' },\n      { value: '80+', text: 'Components owned and maintained' },\n      { value: '300+', text: 'Forms redesigned into one system' },\n      { value: '10+ yrs', text: 'Across design and research' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"ink\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "tone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-nodeline--with-terminator": {
+          "id": "patterns-nodeline--with-terminator",
+          "name": "With Terminator",
+          "snippet": "const WithTerminator = () => (\n  <NodeLine\n    items={[{ value: '40%', text: 'Faster onboarding' }, { value: '80+', text: 'Components' }, { value: '300+', text: 'Forms' }]}\n    terminator\n  />\n);",
+          "template": [
+            "const WithTerminator = () => (\n  <NodeLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[{ value: '40%', text: 'Faster onboarding' }, { value: '80+', text: 'Components' }, { value: '300+', text: 'Forms' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "terminator",
+              "text": "\n    terminator",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "terminator"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Closed by a bare diamond."
+        },
+        "patterns-nodeline--values-only": {
+          "id": "patterns-nodeline--values-only",
+          "name": "Values Only",
+          "snippet": "const ValuesOnly = () => (\n  <NodeLine items={[{ value: '40%' }, { value: '80+' }, { value: '300+' }, { value: '10+ yrs' }]} />\n);",
+          "template": [
+            "const ValuesOnly = () => (\n  <NodeLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ value: '40%' }, { value: '80+' }, { value: '300+' }, { value: '10+ yrs' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-nodeline--text-only": {
+          "id": "patterns-nodeline--text-only",
+          "name": "Text Only",
+          "snippet": "const TextOnly = () => (\n  <NodeLine items={['Completion up to 85% (N=25)', 'Time on task down 50%', 'Tickets down 30% in 3 months', 'Adopted by 4 teams']} />\n);",
+          "template": [
+            "const TextOnly = () => (\n  <NodeLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={['Completion up to 85% (N=25)', 'Time on task down 50%', 'Tickets down 30% in 3 months', 'Adopted by 4 teams']}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-nodeline--mixed": {
+          "id": "patterns-nodeline--mixed",
+          "name": "Mixed",
+          "snippet": "const Mixed = () => (\n  <NodeLine items={[{ value: '85%', text: 'Completion (N=25)' }, { value: '−50%' }, 'Adopted by 4 teams', { value: '3', text: 'Languages' }]} />\n);",
+          "template": [
+            "const Mixed = () => (\n  <NodeLine",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[{ value: '85%', text: 'Completion (N=25)' }, { value: '−50%' }, 'Adopted by 4 teams', { value: '3', text: 'Languages' }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

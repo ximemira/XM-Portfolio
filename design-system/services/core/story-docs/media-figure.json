@@ -1,0 +1,225 @@
+{
+  "components": {
+    "media-figure": {
+      "id": "media-figure",
+      "name": "Figure",
+      "path": "./src/design-system/media/Figure/Figure.stories.tsx",
+      "import": "import { Figure } from './Figure';\nimport paperToWeb from '../../../assets/projects/paper-to-web.png?url';\nimport scrivenStill from '../../../assets/projects/scriven-still.png?url';\nimport scrivenMotion from '../../../assets/projects/scriven.gif?url';",
+      "stories": {
+        "media-figure--true-colour": {
+          "id": "media-figure--true-colour",
+          "name": "True Colour",
+          "snippet": "const TrueColour = () => (\n  <Figure\n    src={paperToWeb}\n    alt=\"Chapter covers of the editorial site\"\n    caption=\"Final chapter covers, responsive.\"\n  />\n);",
+          "template": [
+            "const TrueColour = () => (\n  <Figure",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src={paperToWeb}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Chapter covers of the editorial site\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Final chapter covers, responsive.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt",
+                "caption"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "True colour: final UI screens and photos."
+        },
+        "media-figure--duotone": {
+          "id": "media-figure--duotone",
+          "name": "Duotone",
+          "snippet": "const Duotone = () => (\n  <Figure\n    src={paperToWeb}\n    alt=\"Chapter covers laid out as a paper prototype\"\n    treatment=\"duotone\"\n    caption=\"Paper prototype, tested with 5 readers.\"\n  />\n);",
+          "template": [
+            "const Duotone = () => (\n  <Figure",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src={paperToWeb}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Chapter covers laid out as a paper prototype\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "treatment",
+              "text": "\n    treatment=\"duotone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Paper prototype, tested with 5 readers.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt",
+                "treatment",
+                "caption"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Mint duotone: sketches, wireframes, paper prototypes, research boards."
+        },
+        "media-figure--square": {
+          "id": "media-figure--square",
+          "name": "Square",
+          "snippet": "const Square = () => (\n  <Figure\n    src={paperToWeb}\n    alt=\"Chapter covers of the editorial site\"\n    ratio=\"1/1\"\n  />\n);",
+          "template": [
+            "const Square = () => (\n  <Figure",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src={paperToWeb}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Chapter covers of the editorial site\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ratio",
+              "text": "\n    ratio=\"1/1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt",
+                "ratio"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "media-figure--wide": {
+          "id": "media-figure--wide",
+          "name": "Wide",
+          "snippet": "const Wide = () => (\n  <Figure\n    src={paperToWeb}\n    alt=\"Chapter covers of the editorial site\"\n    ratio=\"16/9\"\n    treatment=\"duotone\"\n  />\n);",
+          "template": [
+            "const Wide = () => (\n  <Figure",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src={paperToWeb}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Chapter covers of the editorial site\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ratio",
+              "text": "\n    ratio=\"16/9\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "treatment",
+              "text": "\n    treatment=\"duotone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt",
+                "ratio",
+                "treatment"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "media-figure--in-hover-group": {
+          "id": "media-figure--in-hover-group",
+          "name": "In Hover Group",
+          "snippet": "const InHoverGroup = () => (\n  <Figure\n    src={scrivenStill}\n    alt=\"Scriven 2026 vendor floor plan app\"\n    motion={scrivenMotion}\n  />\n);",
+          "template": [
+            "const InHoverGroup = () => (\n  <Figure",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src={scrivenStill}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Scriven 2026 vendor floor plan app\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={scrivenMotion}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt",
+                "motion"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Inside a hover group the image zooms 4% and the GIF fades in. Hover or tab to the box."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

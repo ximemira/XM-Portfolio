@@ -1,0 +1,98 @@
+{
+  "components": {
+    "layout-container": {
+      "id": "layout-container",
+      "name": "Container",
+      "path": "./src/design-system/layout/Container/Container.stories.tsx",
+      "import": "import { Container } from './Container';\nimport { Text } from '../../primitives/Text';",
+      "stories": {
+        "layout-container--page": {
+          "id": "layout-container--page",
+          "name": "Page",
+          "snippet": "const Page = () => (\n  <Container>\n    <Text>Text starts exactly on the page margin, flush-left, on both sizes.</Text>\n  </Container>\n);",
+          "template": [
+            "const Page = () => (\n  <Container",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Text>Text starts exactly on the page margin, flush-left, on both sizes.</Text>",
+              "space": "\n    "
+            },
+            "\n  </Container>\n);"
+          ]
+        },
+        "layout-container--content": {
+          "id": "layout-container--content",
+          "name": "Content",
+          "snippet": "const Content = () => (\n  <Container size=\"content\">\n    <Text>Text starts exactly on the page margin, flush-left, on both sizes.</Text>\n  </Container>\n);",
+          "template": [
+            "const Content = () => (\n  <Container",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"content\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Text>Text starts exactly on the page margin, flush-left, on both sizes.</Text>",
+              "space": "\n    "
+            },
+            "\n  </Container>\n);"
+          ]
+        },
+        "layout-container--on-mint": {
+          "id": "layout-container--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <Container>\n    <Text>Text starts exactly on the page margin, flush-left, on both sizes.</Text>\n  </Container>\n);",
+          "template": [
+            "const OnMint = () => (\n  <Container",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Text>Text starts exactly on the page margin, flush-left, on both sizes.</Text>",
+              "space": "\n    "
+            },
+            "\n  </Container>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

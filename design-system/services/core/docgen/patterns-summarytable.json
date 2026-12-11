@@ -1,0 +1,92 @@
+{
+  "components": {
+    "patterns-summarytable": {
+      "id": "patterns-summarytable",
+      "path": "./src/design-system/patterns/SummaryTable/SummaryTable.stories.tsx",
+      "name": "SummaryTable",
+      "description": "At-a-glance key/value project summary on yellow rows: Project, My role, Methods, Tools.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SummaryTable",
+        "exportName": "SummaryTable",
+        "filePath": "src/design-system/patterns/SummaryTable/SummaryTable.tsx",
+        "props": {
+          "caption": {
+            "name": "caption",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Names the table for assistive tech (not shown), e.g. \"Project summary\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "SummaryTableProps",
+              "fileName": "src/design-system/patterns/SummaryTable/SummaryTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SummaryTableProps",
+                "fileName": "src/design-system/patterns/SummaryTable/SummaryTable.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "readonly SummaryRow[]",
+              "element": {
+                "name": "SummaryRow"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SummaryTableProps",
+              "fileName": "src/design-system/patterns/SummaryTable/SummaryTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SummaryTableProps",
+                "fileName": "src/design-system/patterns/SummaryTable/SummaryTable.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "caption": {
+          "name": "caption",
+          "description": "Names the table for assistive tech (not shown), e.g. \"Project summary\".",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly SummaryRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SummaryRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly SummaryRow[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

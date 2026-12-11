@@ -1,0 +1,249 @@
+{
+  "components": {
+    "patterns-datatable": {
+      "id": "patterns-datatable",
+      "path": "./src/design-system/patterns/DataTable/DataTable.stories.tsx",
+      "name": "DataTable",
+      "description": "A comparison or scoring table (heuristic scores, benchmark matrix, test method table).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DataTable",
+        "exportName": "DataTable",
+        "filePath": "src/design-system/patterns/DataTable/DataTable.tsx",
+        "props": {
+          "caption": {
+            "name": "caption",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Names the table. Shown above it when `captionVisible`, otherwise only for assistive tech.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataTableProps",
+              "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataTableProps",
+                "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+              }
+            ]
+          },
+          "captionVisible": {
+            "name": "captionVisible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DataTableProps",
+              "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataTableProps",
+                "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+              }
+            ]
+          },
+          "headers": {
+            "name": "headers",
+            "required": true,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataTableProps",
+              "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataTableProps",
+                "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "readonly (readonly ReactNode[])[]",
+              "element": {
+                "name": "readonly ReactNode[]",
+                "element": {
+                  "name": "ReactNode"
+                }
+              }
+            },
+            "description": "Each row has one cell per header.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataTableProps",
+              "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataTableProps",
+                "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+              }
+            ]
+          },
+          "rowHeaders": {
+            "name": "rowHeaders",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Treat the first cell of every row as that row's header (recommended when it names the row).",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "DataTableProps",
+              "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataTableProps",
+                "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+              }
+            ]
+          },
+          "emphasizeLastColumn": {
+            "name": "emphasizeLastColumn",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Bold the last column, e.g. the result or score.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DataTableProps",
+              "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataTableProps",
+                "fileName": "src/design-system/patterns/DataTable/DataTable.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "caption": {
+          "name": "caption",
+          "description": "Names the table. Shown above it when `captionVisible`, otherwise only for assistive tech.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "captionVisible": {
+          "name": "captionVisible",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "headers": {
+          "name": "headers",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Each row has one cell per header.",
+          "type": {
+            "required": true,
+            "raw": "readonly (readonly ReactNode[])[]",
+            "name": "array",
+            "value": {
+              "raw": "readonly ReactNode[]",
+              "name": "array",
+              "value": {
+                "name": "other",
+                "value": "ReactNode"
+              }
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly (readonly ReactNode[])[]"
+            }
+          }
+        },
+        "rowHeaders": {
+          "name": "rowHeaders",
+          "description": "Treat the first cell of every row as that row's header (recommended when it names the row).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "emphasizeLastColumn": {
+          "name": "emphasizeLastColumn",
+          "description": "Bold the last column, e.g. the result or score.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

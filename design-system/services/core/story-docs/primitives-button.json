@@ -1,0 +1,358 @@
+{
+  "components": {
+    "primitives-button": {
+      "id": "primitives-button",
+      "name": "Button",
+      "path": "./src/design-system/primitives/Button/Button.stories.tsx",
+      "import": "import { Button } from './Button';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "primitives-button--primary": {
+          "id": "primitives-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Button variant=\"primary\">View my work</Button>;",
+          "template": [
+            "const Primary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "View my work"
+            },
+            "</Button>;"
+          ]
+        },
+        "primitives-button--accent": {
+          "id": "primitives-button--accent",
+          "name": "Accent",
+          "snippet": "const Accent = () => <Button variant=\"accent\">View my work</Button>;",
+          "template": [
+            "const Accent = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"accent\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "View my work"
+            },
+            "</Button>;"
+          ]
+        },
+        "primitives-button--secondary": {
+          "id": "primitives-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Button variant=\"secondary\">View my work</Button>;",
+          "template": [
+            "const Secondary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "View my work"
+            },
+            "</Button>;"
+          ]
+        },
+        "primitives-button--disabled": {
+          "id": "primitives-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Button disabled>View my work</Button>;",
+          "template": [
+            "const Disabled = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "View my work"
+            },
+            "</Button>;"
+          ]
+        },
+        "primitives-button--as-link": {
+          "id": "primitives-button--as-link",
+          "name": "As Link",
+          "snippet": "const AsLink = () => <Button href=\"/work/\">Selected work</Button>;",
+          "template": [
+            "const AsLink = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/work/\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Selected work"
+            },
+            "</Button>;"
+          ]
+        },
+        "primitives-button--external-link": {
+          "id": "primitives-button--external-link",
+          "name": "External Link",
+          "snippet": "const ExternalLink = () => (\n  <Button href=\"https://www.linkedin.com/\" external variant=\"secondary\">\n    LinkedIn\n  </Button>\n);",
+          "template": [
+            "const ExternalLink = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"https://www.linkedin.com/\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "external",
+              "text": " external",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "external",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    LinkedIn",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "primitives-button--on-mint": {
+          "id": "primitives-button--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => <Button variant=\"secondary\">View my work</Button>;",
+          "template": [
+            "const OnMint = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "View my work"
+            },
+            "</Button>;"
+          ],
+          "description": "Accent and secondary sit on the surfaces they are designed for: check contrast and focus on each."
+        },
+        "primitives-button--on-yellow": {
+          "id": "primitives-button--on-yellow",
+          "name": "On Yellow",
+          "snippet": "const OnYellow = () => <Button variant=\"primary\">View my work</Button>;",
+          "template": [
+            "const OnYellow = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "View my work"
+            },
+            "</Button>;"
+          ]
+        },
+        "primitives-button--click-and-keyboard": {
+          "id": "primitives-button--click-and-keyboard",
+          "name": "Click And Keyboard",
+          "snippet": "const ClickAndKeyboard = () => <Button onClick={fn()}>Unlock</Button>;",
+          "template": [
+            "const ClickAndKeyboard = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Unlock"
+            },
+            "</Button>;"
+          ],
+          "description": "Interaction test: runs in the browser as part of `npm run test:stories`."
+        },
+        "primitives-button--disabled-does-nothing": {
+          "id": "primitives-button--disabled-does-nothing",
+          "name": "Disabled Does Nothing",
+          "snippet": "const DisabledDoesNothing = () => (\n  <Button onClick={fn()} disabled>\n    Unlock\n  </Button>\n);",
+          "template": [
+            "const DisabledDoesNothing = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Unlock",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

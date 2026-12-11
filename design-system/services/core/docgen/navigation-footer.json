@@ -1,0 +1,207 @@
+{
+  "components": {
+    "navigation-footer": {
+      "id": "navigation-footer",
+      "path": "./src/design-system/navigation/Footer/Footer.stories.tsx",
+      "name": "Footer",
+      "description": "The site footer. Repeats the 12-column grid; links sit in columns, never centred.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Footer",
+        "exportName": "Footer",
+        "filePath": "src/design-system/navigation/Footer/Footer.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name at the left.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "tagline": {
+            "name": "tagline",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "One line under the name: role and place.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "FooterColumn[]",
+              "element": {
+                "name": "FooterColumn"
+              }
+            },
+            "description": "One to three link columns.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "note": {
+            "name": "note",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Small print: copyright, accessibility note.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"mint\" | \"white\"",
+              "value": [
+                {
+                  "value": "\"mint\""
+                },
+                {
+                  "value": "\"white\""
+                }
+              ]
+            },
+            "description": "mint = flat mint (default). white = white with a hairline above.",
+            "defaultValue": {
+              "value": "'mint'"
+            },
+            "parent": {
+              "name": "FooterProps",
+              "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FooterProps",
+                "fileName": "src/design-system/navigation/Footer/Footer.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "Name at the left.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tagline": {
+          "name": "tagline",
+          "description": "One line under the name: role and place.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "One to three link columns.",
+          "type": {
+            "required": true,
+            "raw": "FooterColumn[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FooterColumn"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "FooterColumn[]"
+            }
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "Small print: copyright, accessibility note.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "mint = flat mint (default). white = white with a hairline above.",
+          "type": {
+            "required": false,
+            "raw": "\"mint\" | \"white\"",
+            "name": "enum",
+            "value": [
+              "mint",
+              "white"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"mint\" | \"white\""
+            },
+            "defaultValue": {
+              "summary": "'mint'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

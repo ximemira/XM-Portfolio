@@ -1,0 +1,171 @@
+{
+  "components": {
+    "navigation-stepper": {
+      "id": "navigation-stepper",
+      "path": "./src/design-system/navigation/Stepper/Stepper.stories.tsx",
+      "name": "Stepper",
+      "description": "Numbered case-study navigation that mirrors the rail names. Links jump to sections; arrow keys move between steps.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Stepper",
+        "exportName": "Stepper",
+        "filePath": "src/design-system/navigation/Stepper/Stepper.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name of the navigation landmark.",
+            "defaultValue": {
+              "value": "'Case study sections'"
+            },
+            "parent": {
+              "name": "StepperProps",
+              "fileName": "src/design-system/navigation/Stepper/Stepper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StepperProps",
+                "fileName": "src/design-system/navigation/Stepper/Stepper.tsx"
+              }
+            ]
+          },
+          "steps": {
+            "name": "steps",
+            "required": true,
+            "type": {
+              "name": "StepperStep[]",
+              "element": {
+                "name": "StepperStep"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StepperProps",
+              "fileName": "src/design-system/navigation/Stepper/Stepper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StepperProps",
+                "fileName": "src/design-system/navigation/Stepper/Stepper.tsx"
+              }
+            ]
+          },
+          "activeIndex": {
+            "name": "activeIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Index of the section the reader is in. Set it from scroll position or the URL hash.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "StepperProps",
+              "fileName": "src/design-system/navigation/Stepper/Stepper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StepperProps",
+                "fileName": "src/design-system/navigation/Stepper/Stepper.tsx"
+              }
+            ]
+          },
+          "sticky": {
+            "name": "sticky",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Stays at the top of the viewport while the page scrolls.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "StepperProps",
+              "fileName": "src/design-system/navigation/Stepper/Stepper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StepperProps",
+                "fileName": "src/design-system/navigation/Stepper/Stepper.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Accessible name of the navigation landmark.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Case study sections'"
+            }
+          }
+        },
+        "steps": {
+          "name": "steps",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "StepperStep[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "StepperStep"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "StepperStep[]"
+            }
+          }
+        },
+        "activeIndex": {
+          "name": "activeIndex",
+          "description": "Index of the section the reader is in. Set it from scroll position or the URL hash.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "sticky": {
+          "name": "sticky",
+          "description": "Stays at the top of the viewport while the page scrolls.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

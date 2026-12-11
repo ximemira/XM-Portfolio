@@ -1,0 +1,109 @@
+{
+  "components": {
+    "patterns-insightlist": {
+      "id": "patterns-insightlist",
+      "name": "InsightList",
+      "path": "./src/design-system/patterns/InsightList/InsightList.stories.tsx",
+      "import": "import { InsightList } from './InsightList';",
+      "stories": {
+        "patterns-insightlist--default": {
+          "id": "patterns-insightlist--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <InsightList\n    title=\"Critical insights\"\n    items={[\n      { lead: 'Context before features', text: 'I overestimated visual relationships and underestimated the need for verbal contextualisation.' },\n      { lead: 'Measure the miss', text: 'I reported the two tasks participants failed, not only the 85% who finished.' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <InsightList",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Critical insights\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { lead: 'Context before features', text: 'I overestimated visual relationships and underestimated the need for verbal contextualisation.' },\n      { lead: 'Measure the miss', text: 'I reported the two tasks participants failed, not only the 85% who finished.' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-insightlist--on-mint": {
+          "id": "patterns-insightlist--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <InsightList\n    title=\"Critical insights\"\n    items={[\n      { lead: 'Context before features', text: 'I overestimated visual relationships and underestimated the need for verbal contextualisation.' },\n      { lead: 'Measure the miss', text: 'I reported the two tasks participants failed, not only the 85% who finished.' },\n    ]}\n  />\n);",
+          "template": [
+            "const OnMint = () => (\n  <InsightList",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Critical insights\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { lead: 'Context before features', text: 'I overestimated visual relationships and underestimated the need for verbal contextualisation.' },\n      { lead: 'Measure the miss', text: 'I reported the two tasks participants failed, not only the 85% who finished.' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-insightlist--on-yellow": {
+          "id": "patterns-insightlist--on-yellow",
+          "name": "On Yellow",
+          "snippet": "const OnYellow = () => (\n  <InsightList\n    title=\"Critical insights\"\n    items={[\n      { lead: 'Context before features', text: 'I overestimated visual relationships and underestimated the need for verbal contextualisation.' },\n      { lead: 'Measure the miss', text: 'I reported the two tasks participants failed, not only the 85% who finished.' },\n    ]}\n  />\n);",
+          "template": [
+            "const OnYellow = () => (\n  <InsightList",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Critical insights\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { lead: 'Context before features', text: 'I overestimated visual relationships and underestimated the need for verbal contextualisation.' },\n      { lead: 'Measure the miss', text: 'I reported the two tasks participants failed, not only the 85% who finished.' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

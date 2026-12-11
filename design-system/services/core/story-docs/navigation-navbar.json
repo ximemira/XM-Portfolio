@@ -1,0 +1,123 @@
+{
+  "components": {
+    "navigation-navbar": {
+      "id": "navigation-navbar",
+      "name": "NavBar",
+      "path": "./src/design-system/navigation/NavBar/NavBar.stories.tsx",
+      "import": "import { NavBar } from './NavBar';",
+      "stories": {
+        "navigation-navbar--default": {
+          "id": "navigation-navbar--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <NavBar\n    brand={{ label: 'Ximena Miranda', href: '/' }}\n    links={[\n      { label: 'Work', href: '/work/' },\n      { label: 'About', href: '/about/' },\n      { label: 'Contact', href: '/contact/' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <NavBar",
+            {
+              "kind": "attr",
+              "arg": "brand",
+              "text": "\n    brand={{ label: 'Ximena Miranda', href: '/' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[\n      { label: 'Work', href: '/work/' },\n      { label: 'About', href: '/about/' },\n      { label: 'Contact', href: '/contact/' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "brand",
+                "links"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-navbar--current-page": {
+          "id": "navigation-navbar--current-page",
+          "name": "Current Page",
+          "snippet": "const CurrentPage = () => (\n  <NavBar\n    brand={{ label: 'Ximena Miranda', href: '/' }}\n    links={[\n      { label: 'Work', href: '/work/' },\n      { label: 'About', href: '/about/' },\n      { label: 'Contact', href: '/contact/' },\n    ]}\n    currentHref=\"/work/\"\n  />\n);",
+          "template": [
+            "const CurrentPage = () => (\n  <NavBar",
+            {
+              "kind": "attr",
+              "arg": "brand",
+              "text": "\n    brand={{ label: 'Ximena Miranda', href: '/' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[\n      { label: 'Work', href: '/work/' },\n      { label: 'About', href: '/about/' },\n      { label: 'Contact', href: '/contact/' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentHref",
+              "text": "\n    currentHref=\"/work/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "brand",
+                "links",
+                "currentHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-navbar--on-mint": {
+          "id": "navigation-navbar--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <NavBar\n    brand={{ label: 'Ximena Miranda', href: '/' }}\n    links={[\n      { label: 'Work', href: '/work/' },\n      { label: 'About', href: '/about/' },\n      { label: 'Contact', href: '/contact/' },\n    ]}\n    currentHref=\"/about/\"\n  />\n);",
+          "template": [
+            "const OnMint = () => (\n  <NavBar",
+            {
+              "kind": "attr",
+              "arg": "brand",
+              "text": "\n    brand={{ label: 'Ximena Miranda', href: '/' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[\n      { label: 'Work', href: '/work/' },\n      { label: 'About', href: '/about/' },\n      { label: 'Contact', href: '/contact/' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentHref",
+              "text": "\n    currentHref=\"/about/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "brand",
+                "links",
+                "currentHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,266 @@
+{
+  "components": {
+    "media-figure": {
+      "id": "media-figure",
+      "path": "./src/design-system/media/Figure/Figure.stories.tsx",
+      "name": "Figure",
+      "description": "An image with a frame, an optional caption and an optional hover animation. One component for screenshots, photos and mint duotone working documents.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Figure",
+        "exportName": "Figure",
+        "filePath": "src/design-system/media/Figure/Figure.tsx",
+        "props": {
+          "src": {
+            "name": "src",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FigureProps",
+              "fileName": "src/design-system/media/Figure/Figure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FigureProps",
+                "fileName": "src/design-system/media/Figure/Figure.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Describes the image. Say what it shows and what it proved, not \"screenshot\". Use \"\" only when the image is decoration.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FigureProps",
+              "fileName": "src/design-system/media/Figure/Figure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FigureProps",
+                "fileName": "src/design-system/media/Figure/Figure.tsx"
+              }
+            ]
+          },
+          "ratio": {
+            "name": "ratio",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"16/10\" | \"16/9\" | \"3/2\" | \"4/3\" | \"1/1\" | \"fill\"",
+              "value": [
+                {
+                  "value": "\"16/10\""
+                },
+                {
+                  "value": "\"16/9\""
+                },
+                {
+                  "value": "\"3/2\""
+                },
+                {
+                  "value": "\"4/3\""
+                },
+                {
+                  "value": "\"1/1\""
+                },
+                {
+                  "value": "\"fill\""
+                }
+              ]
+            },
+            "description": "Shape of the frame; the image is cropped to fit. `fill` covers the nearest positioned parent (cards).",
+            "defaultValue": {
+              "value": "'16/10'"
+            },
+            "parent": {
+              "name": "FigureProps",
+              "fileName": "src/design-system/media/Figure/Figure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FigureProps",
+                "fileName": "src/design-system/media/Figure/Figure.tsx"
+              }
+            ]
+          },
+          "treatment": {
+            "name": "treatment",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"duotone\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"duotone\""
+                }
+              ]
+            },
+            "description": "none = true colour (final UI screens, photos). duotone = mint two-colour print for working documents.",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "FigureProps",
+              "fileName": "src/design-system/media/Figure/Figure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FigureProps",
+                "fileName": "src/design-system/media/Figure/Figure.tsx"
+              }
+            ]
+          },
+          "motion": {
+            "name": "motion",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Animated version (GIF) that fades in over the still on hover or focus of its hover group. Hidden under reduced motion.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FigureProps",
+              "fileName": "src/design-system/media/Figure/Figure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FigureProps",
+                "fileName": "src/design-system/media/Figure/Figure.tsx"
+              }
+            ]
+          },
+          "caption": {
+            "name": "caption",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "One line under the image.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FigureProps",
+              "fileName": "src/design-system/media/Figure/Figure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FigureProps",
+                "fileName": "src/design-system/media/Figure/Figure.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "src": {
+          "name": "src",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "Describes the image. Say what it shows and what it proved, not \"screenshot\". Use \"\" only when the image is decoration.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ratio": {
+          "name": "ratio",
+          "description": "Shape of the frame; the image is cropped to fit. `fill` covers the nearest positioned parent (cards).",
+          "type": {
+            "required": false,
+            "raw": "\"16/10\" | \"16/9\" | \"3/2\" | \"4/3\" | \"1/1\" | \"fill\"",
+            "name": "enum",
+            "value": [
+              "16/10",
+              "16/9",
+              "3/2",
+              "4/3",
+              "1/1",
+              "fill"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"16/10\" | \"16/9\" | \"3/2\" | \"4/3\" | \"1/1\" | \"fill\""
+            },
+            "defaultValue": {
+              "summary": "'16/10'"
+            }
+          }
+        },
+        "treatment": {
+          "name": "treatment",
+          "description": "none = true colour (final UI screens, photos). duotone = mint two-colour print for working documents.",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"duotone\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "duotone"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"duotone\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "motion": {
+          "name": "motion",
+          "description": "Animated version (GIF) that fades in over the still on hover or focus of its hover group. Hidden under reduced motion.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "caption": {
+          "name": "caption",
+          "description": "One line under the image.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "components": {
+    "primitives-link": {
+      "id": "primitives-link",
+      "name": "Link",
+      "path": "./src/design-system/primitives/Link/Link.stories.tsx",
+      "import": "import { Link } from './Link';",
+      "stories": {
+        "primitives-link--default": {
+          "id": "primitives-link--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Link href=\"/work/\">Read the case study</Link>;",
+          "template": [
+            "const Default = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/work/\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Read the case study"
+            },
+            "</Link>;"
+          ]
+        },
+        "primitives-link--external": {
+          "id": "primitives-link--external",
+          "name": "External",
+          "snippet": "const External = () => (\n  <Link href=\"https://www.linkedin.com/\" external>\n    LinkedIn\n  </Link>\n);",
+          "template": [
+            "const External = () => (\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"https://www.linkedin.com/\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "external",
+              "text": " external",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "external",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    LinkedIn",
+              "space": "\n    "
+            },
+            "\n  </Link>\n);"
+          ]
+        },
+        "primitives-link--on-mint": {
+          "id": "primitives-link--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => <Link href=\"/work/\">Read the case study</Link>;",
+          "template": [
+            "const OnMint = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/work/\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Read the case study"
+            },
+            "</Link>;"
+          ]
+        },
+        "primitives-link--on-yellow": {
+          "id": "primitives-link--on-yellow",
+          "name": "On Yellow",
+          "snippet": "const OnYellow = () => <Link href=\"/work/\">Read the case study</Link>;",
+          "template": [
+            "const OnYellow = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/work/\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Read the case study"
+            },
+            "</Link>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

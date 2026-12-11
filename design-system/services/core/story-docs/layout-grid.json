@@ -1,0 +1,91 @@
+{
+  "components": {
+    "layout-grid": {
+      "id": "layout-grid",
+      "name": "Grid",
+      "path": "./src/design-system/layout/Grid/Grid.stories.tsx",
+      "import": "import { Container } from '../Container';\nimport { Grid, GridItem } from './Grid';\nimport { Heading } from '../../primitives/Heading';\nimport { Text } from '../../primitives/Text';",
+      "stories": {
+        "layout-grid--seven-five": {
+          "id": "layout-grid--seven-five",
+          "name": "Seven Five",
+          "snippet": "const SevenFive = () => <Container>\n  <Grid>\n    <GridItem span={7}>\n      <Heading level={2}>Findings state conclusions, not topics.</Heading>\n    </GridItem>\n    <GridItem span={5}>\n      <Text>Supporting text sits on the right five columns and stays flush-left.</Text>\n    </GridItem>\n  </Grid>\n</Container>;",
+          "template": [
+            "const SevenFive = () => <Container>\n  <Grid",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <GridItem span={7}>\n      <Heading level={2}>Findings state conclusions, not topics.</Heading>\n    </GridItem>\n    <GridItem span={5}>\n      <Text>Supporting text sits on the right five columns and stays flush-left.</Text>\n    </GridItem>\n  </Grid>\n</Container>;"
+          ],
+          "description": "Unequal split: the heavy element (type) takes 7 columns, the supporting text 5."
+        },
+        "layout-grid--empty-column-left": {
+          "id": "layout-grid--empty-column-left",
+          "name": "Empty Column Left",
+          "snippet": "const EmptyColumnLeft = () => <Container>\n  <Grid>\n    <GridItem span={8} start={3}>\n      <Text>This block starts on column 3, so two columns stay empty on the left.</Text>\n    </GridItem>\n  </Grid>\n</Container>;",
+          "template": [
+            "const EmptyColumnLeft = () => <Container>\n  <Grid",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <GridItem span={8} start={3}>\n      <Text>This block starts on column 3, so two columns stay empty on the left.</Text>\n    </GridItem>\n  </Grid>\n</Container>;"
+          ],
+          "description": "`start` leaves an empty column: white space is structure."
+        },
+        "layout-grid--three-columns": {
+          "id": "layout-grid--three-columns",
+          "name": "Three Columns",
+          "snippet": "const ThreeColumns = () => <Container>\n  <Grid>\n    {['Background', 'Problem', 'Aim'].map((t) => (\n      <GridItem key={t} span={4}>\n        <Heading level={3}>{t}</Heading>\n        <Text>One short paragraph.</Text>\n      </GridItem>\n    ))}\n  </Grid>\n</Container>;",
+          "template": [
+            "const ThreeColumns = () => <Container>\n  <Grid",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    {['Background', 'Problem', 'Aim'].map((t) => (\n      <GridItem key={t} span={4}>\n        <Heading level={3}>{t}</Heading>\n        <Text>One short paragraph.</Text>\n      </GridItem>\n    ))}\n  </Grid>\n</Container>;"
+          ]
+        },
+        "layout-grid--on-mint": {
+          "id": "layout-grid--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => <Container>\n  <Grid>\n    <GridItem span={7}>\n      <Heading level={2}>Findings state conclusions, not topics.</Heading>\n    </GridItem>\n    <GridItem span={5}>\n      <Text>Supporting text sits on the right five columns and stays flush-left.</Text>\n    </GridItem>\n  </Grid>\n</Container>;",
+          "template": [
+            "const OnMint = () => <Container>\n  <Grid",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <GridItem span={7}>\n      <Heading level={2}>Findings state conclusions, not topics.</Heading>\n    </GridItem>\n    <GridItem span={5}>\n      <Text>Supporting text sits on the right five columns and stays flush-left.</Text>\n    </GridItem>\n  </Grid>\n</Container>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

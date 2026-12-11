@@ -1,0 +1,128 @@
+{
+  "components": {
+    "primitives-arrowtag": {
+      "id": "primitives-arrowtag",
+      "name": "ArrowTag",
+      "path": "./src/design-system/primitives/ArrowTag/ArrowTag.stories.tsx",
+      "import": "import { ArrowTag } from './ArrowTag';",
+      "stories": {
+        "primitives-arrowtag--yellow": {
+          "id": "primitives-arrowtag--yellow",
+          "name": "Yellow",
+          "snippet": "const Yellow = () => <ArrowTag>Case study 1/3</ArrowTag>;",
+          "template": [
+            "const Yellow = () => <ArrowTag",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Case study 1/3"
+            },
+            "</ArrowTag>;"
+          ]
+        },
+        "primitives-arrowtag--mint": {
+          "id": "primitives-arrowtag--mint",
+          "name": "Mint",
+          "snippet": "const Mint = () => <ArrowTag tone=\"mint\">Figma</ArrowTag>;",
+          "template": [
+            "const Mint = () => <ArrowTag",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"mint\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Figma"
+            },
+            "</ArrowTag>;"
+          ]
+        },
+        "primitives-arrowtag--yellow-on-mint": {
+          "id": "primitives-arrowtag--yellow-on-mint",
+          "name": "Yellow On Mint",
+          "snippet": "const YellowOnMint = () => <ArrowTag>Case study 1/3</ArrowTag>;",
+          "template": [
+            "const YellowOnMint = () => <ArrowTag",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Case study 1/3"
+            },
+            "</ArrowTag>;"
+          ]
+        },
+        "primitives-arrowtag--with-arrow": {
+          "id": "primitives-arrowtag--with-arrow",
+          "name": "With Arrow",
+          "snippet": "const WithArrow = () => <ArrowTag arrow>View case study</ArrowTag>;",
+          "template": [
+            "const WithArrow = () => <ArrowTag",
+            {
+              "kind": "attr",
+              "arg": "arrow",
+              "text": " arrow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "arrow",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "View case study"
+            },
+            "</ArrowTag>;"
+          ],
+          "description": "The → nudges while a linked card (hover group) is hovered or focused. Hover the box."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

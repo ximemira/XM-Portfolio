@@ -1,0 +1,30 @@
+{
+  "components": {
+    "foundations-shape-and-focus": {
+      "id": "foundations-shape-and-focus",
+      "name": "Shape",
+      "path": "./src/design-system/foundations/Shape.stories.tsx",
+      "import": "import { ArrowTag } from '../primitives/ArrowTag';\nimport { ChamferCard } from '../primitives/ChamferCard';",
+      "stories": {
+        "foundations-shape-and-focus--shapes": {
+          "id": "foundations-shape-and-focus--shapes",
+          "name": "Shapes",
+          "snippet": "const Shapes = () => <Shape />;",
+          "template": [
+            "const Shapes = () => <Shape",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

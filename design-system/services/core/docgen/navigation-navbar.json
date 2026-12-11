@@ -1,0 +1,162 @@
+{
+  "components": {
+    "navigation-navbar": {
+      "id": "navigation-navbar",
+      "path": "./src/design-system/navigation/NavBar/NavBar.stories.tsx",
+      "name": "NavBar",
+      "description": "The site header: name at the left, page links at the right, on the page margins. Always visible, no menu to open.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NavBar",
+        "exportName": "NavBar",
+        "filePath": "src/design-system/navigation/NavBar/NavBar.tsx",
+        "props": {
+          "brand": {
+            "name": "brand",
+            "required": true,
+            "type": {
+              "name": "NavBarLink"
+            },
+            "description": "The name or logo link, at the left.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavBarProps",
+              "fileName": "src/design-system/navigation/NavBar/NavBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavBarProps",
+                "fileName": "src/design-system/navigation/NavBar/NavBar.tsx"
+              }
+            ]
+          },
+          "links": {
+            "name": "links",
+            "required": true,
+            "type": {
+              "name": "NavBarLink[]",
+              "element": {
+                "name": "NavBarLink"
+              }
+            },
+            "description": "Three to five page links.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavBarProps",
+              "fileName": "src/design-system/navigation/NavBar/NavBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavBarProps",
+                "fileName": "src/design-system/navigation/NavBar/NavBar.tsx"
+              }
+            ]
+          },
+          "currentHref": {
+            "name": "currentHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The href of the page the reader is on. The matching link gets aria-current=\"page\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavBarProps",
+              "fileName": "src/design-system/navigation/NavBar/NavBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavBarProps",
+                "fileName": "src/design-system/navigation/NavBar/NavBar.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name of the navigation landmark.",
+            "defaultValue": {
+              "value": "'Main'"
+            },
+            "parent": {
+              "name": "NavBarProps",
+              "fileName": "src/design-system/navigation/NavBar/NavBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavBarProps",
+                "fileName": "src/design-system/navigation/NavBar/NavBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "brand": {
+          "name": "brand",
+          "description": "The name or logo link, at the left.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "NavBarLink"
+          },
+          "table": {
+            "type": {
+              "summary": "NavBarLink"
+            }
+          }
+        },
+        "links": {
+          "name": "links",
+          "description": "Three to five page links.",
+          "type": {
+            "required": true,
+            "raw": "NavBarLink[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NavBarLink"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "NavBarLink[]"
+            }
+          }
+        },
+        "currentHref": {
+          "name": "currentHref",
+          "description": "The href of the page the reader is on. The matching link gets aria-current=\"page\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Accessible name of the navigation landmark.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Main'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

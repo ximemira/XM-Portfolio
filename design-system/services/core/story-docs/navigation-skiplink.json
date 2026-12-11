@@ -1,0 +1,73 @@
+{
+  "components": {
+    "navigation-skiplink": {
+      "id": "navigation-skiplink",
+      "name": "SkipLink",
+      "path": "./src/design-system/navigation/SkipLink/SkipLink.stories.tsx",
+      "import": "import { SkipLink } from './SkipLink';",
+      "stories": {
+        "navigation-skiplink--default": {
+          "id": "navigation-skiplink--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SkipLink />;",
+          "template": [
+            "const Default = () => <SkipLink",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "navigation-skiplink--custom-label": {
+          "id": "navigation-skiplink--custom-label",
+          "name": "Custom Label",
+          "snippet": "const CustomLabel = () => <SkipLink>Skip to case study</SkipLink>;",
+          "template": [
+            "const CustomLabel = () => <SkipLink",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Skip to case study"
+            },
+            "</SkipLink>;"
+          ]
+        },
+        "navigation-skiplink--focus-reveals-it": {
+          "id": "navigation-skiplink--focus-reveals-it",
+          "name": "Focus Reveals It",
+          "snippet": "const FocusRevealsIt = () => <SkipLink />;",
+          "template": [
+            "const FocusRevealsIt = () => <SkipLink",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "First Tab stop on the page: it must receive focus, and focus must reveal it."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

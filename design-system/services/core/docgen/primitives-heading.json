@@ -1,0 +1,210 @@
+{
+  "components": {
+    "primitives-heading": {
+      "id": "primitives-heading",
+      "path": "./src/design-system/primitives/Heading/Heading.stories.tsx",
+      "name": "Heading",
+      "description": "A heading whose semantic level and visual size are chosen separately.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Heading",
+        "exportName": "Heading",
+        "filePath": "src/design-system/primitives/Heading/Heading.tsx",
+        "props": {
+          "level": {
+            "name": "level",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Semantic level (document outline). Pick it from the page structure, not from how big it should look.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadingProps",
+              "fileName": "src/design-system/primitives/Heading/Heading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeadingProps",
+                "fileName": "src/design-system/primitives/Heading/Heading.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"hero\" | \"display\" | \"h2\" | \"h3\" | \"label\"",
+              "value": [
+                {
+                  "value": "\"hero\""
+                },
+                {
+                  "value": "\"display\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"label\""
+                }
+              ]
+            },
+            "description": "Visual size, independent of `level`. Defaults from the level: 1 = display, 2 = h2, 3 to 6 = h3. `label` is the small bold caps style, for headings that name a block (CRITICAL INSIGHTS).",
+            "defaultValue": {
+              "value": "DEFAULT_SIZE[level]"
+            },
+            "parent": {
+              "name": "HeadingProps",
+              "fileName": "src/design-system/primitives/Heading/Heading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeadingProps",
+                "fileName": "src/design-system/primitives/Heading/Heading.tsx"
+              }
+            ]
+          },
+          "lang": {
+            "name": "lang",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Set for French or Spanish titles, e.g. \"fr\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadingProps",
+              "fileName": "src/design-system/primitives/Heading/Heading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeadingProps",
+                "fileName": "src/design-system/primitives/Heading/Heading.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadingProps",
+              "fileName": "src/design-system/primitives/Heading/Heading.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeadingProps",
+                "fileName": "src/design-system/primitives/Heading/Heading.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "level": {
+          "name": "level",
+          "description": "Semantic level (document outline). Pick it from the page structure, not from how big it should look.",
+          "type": {
+            "required": true,
+            "raw": "1 | 2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5 | 6"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Visual size, independent of `level`. Defaults from the level: 1 = display, 2 = h2, 3 to 6 = h3. `label` is the small bold caps style, for headings that name a block (CRITICAL INSIGHTS).",
+          "type": {
+            "required": false,
+            "raw": "\"hero\" | \"display\" | \"h2\" | \"h3\" | \"label\"",
+            "name": "enum",
+            "value": [
+              "hero",
+              "display",
+              "h2",
+              "h3",
+              "label"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"hero\" | \"display\" | \"h2\" | \"h3\" | \"label\""
+            },
+            "defaultValue": {
+              "summary": "DEFAULT_SIZE[level]"
+            }
+          }
+        },
+        "lang": {
+          "name": "lang",
+          "description": "Set for French or Spanish titles, e.g. \"fr\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "components": {
+    "patterns-insightlist": {
+      "id": "patterns-insightlist",
+      "path": "./src/design-system/patterns/InsightList/InsightList.stories.tsx",
+      "name": "InsightList",
+      "description": "\"Bold concept ▶ one-sentence lesson\" list for CRITICAL INSIGHTS and BUILD INSIGHTS.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InsightList",
+        "exportName": "InsightList",
+        "filePath": "src/design-system/patterns/InsightList/InsightList.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name of the block, e.g. \"Critical insights\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "InsightListProps",
+              "fileName": "src/design-system/patterns/InsightList/InsightList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InsightListProps",
+                "fileName": "src/design-system/patterns/InsightList/InsightList.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "2 | 3 | 4",
+              "value": [
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                }
+              ]
+            },
+            "description": "Semantic level of the title; choose it from the page outline.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "InsightListProps",
+              "fileName": "src/design-system/patterns/InsightList/InsightList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InsightListProps",
+                "fileName": "src/design-system/patterns/InsightList/InsightList.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "readonly Insight[]",
+              "element": {
+                "name": "Insight"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InsightListProps",
+              "fileName": "src/design-system/patterns/InsightList/InsightList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InsightListProps",
+                "fileName": "src/design-system/patterns/InsightList/InsightList.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Name of the block, e.g. \"Critical insights\".",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "Semantic level of the title; choose it from the page outline.",
+          "type": {
+            "required": false,
+            "raw": "2 | 3 | 4",
+            "name": "enum",
+            "value": [
+              2,
+              3,
+              4
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "2 | 3 | 4"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly Insight[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Insight"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly Insight[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

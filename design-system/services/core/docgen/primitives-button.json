@@ -1,0 +1,293 @@
+{
+  "components": {
+    "primitives-button": {
+      "id": "primitives-button",
+      "path": "./src/design-system/primitives/Button/Button.stories.tsx",
+      "name": "Button",
+      "description": "The one call-to-action control. Renders a <button> for actions and an <a> for navigation.\nNo className/style: variation is by `variant` only. See RULES.md.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "src/design-system/primitives/Button/Button.tsx",
+        "props": {
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "Navigates somewhere: renders an <a>, because a link is not a button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonAsLinkProps",
+              "fileName": "src/design-system/primitives/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonAsLinkProps",
+                "fileName": "src/design-system/primitives/Button/Button.tsx"
+              }
+            ]
+          },
+          "external": {
+            "name": "external",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Opens in a new tab and announces it to screen readers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonAsLinkProps",
+              "fileName": "src/design-system/primitives/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonAsLinkProps",
+                "fileName": "src/design-system/primitives/Button/Button.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"button\" | \"submit\" | \"reset\"",
+              "value": [
+                {
+                  "value": "\"button\""
+                },
+                {
+                  "value": "\"submit\""
+                },
+                {
+                  "value": "\"reset\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'button'"
+            },
+            "parent": {
+              "name": "ButtonAsButtonProps",
+              "fileName": "src/design-system/primitives/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonAsButtonProps",
+                "fileName": "src/design-system/primitives/Button/Button.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonAsButtonProps",
+              "fileName": "src/design-system/primitives/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonAsButtonProps",
+                "fileName": "src/design-system/primitives/Button/Button.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLButtonElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonAsButtonProps",
+              "fileName": "src/design-system/primitives/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonAsButtonProps",
+                "fileName": "src/design-system/primitives/Button/Button.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"accent\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"accent\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "primary = ink fill (default action), accent = mint fill, secondary = ink outline.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonBaseProps",
+              "fileName": "src/design-system/primitives/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonBaseProps",
+                "fileName": "src/design-system/primitives/Button/Button.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonBaseProps",
+              "fileName": "src/design-system/primitives/Button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonBaseProps",
+                "fileName": "src/design-system/primitives/Button/Button.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "href": {
+          "name": "href",
+          "description": "Navigates somewhere: renders an <a>, because a link is not a button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "external": {
+          "name": "external",
+          "description": "Opens in a new tab and announces it to screen readers.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"button\" | \"submit\" | \"reset\"",
+            "name": "enum",
+            "value": [
+              "button",
+              "submit",
+              "reset"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"button\" | \"submit\" | \"reset\""
+            },
+            "defaultValue": {
+              "summary": "'button'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLButtonElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLButtonElement>"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "primary = ink fill (default action), accent = mint fill, secondary = ink outline.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"accent\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "accent",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"accent\" | \"secondary\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

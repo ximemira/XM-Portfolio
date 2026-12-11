@@ -1,0 +1,324 @@
+{
+  "components": {
+    "layout-impactband": {
+      "id": "layout-impactband",
+      "path": "./src/design-system/layout/ImpactBand/ImpactBand.stories.tsx",
+      "name": "ImpactBand",
+      "description": "Full-bleed mint band with a title above a NodeLine. Only the band lives here; the nodes are a NodeLine.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ImpactBand",
+        "exportName": "ImpactBand",
+        "filePath": "src/design-system/layout/ImpactBand/ImpactBand.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Band title.",
+            "defaultValue": {
+              "value": "'My impact'"
+            },
+            "parent": {
+              "name": "ImpactBandProps",
+              "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImpactBandProps",
+                "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+              }
+            ]
+          },
+          "showTitle": {
+            "name": "showTitle",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the title. Turn off when the page already has a heading right above the band. The band keeps its accessible name.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ImpactBandProps",
+              "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImpactBandProps",
+                "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+              }
+            ]
+          },
+          "titleSize": {
+            "name": "titleSize",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h3\" | \"label\"",
+              "value": [
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"label\""
+                }
+              ]
+            },
+            "description": "h3 = \"My impact\" style. label = small bold caps (\"By the numbers\").",
+            "defaultValue": {
+              "value": "'h3'"
+            },
+            "parent": {
+              "name": "ImpactBandProps",
+              "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImpactBandProps",
+                "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "2 | 3",
+              "value": [
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                }
+              ]
+            },
+            "description": "Semantic level of the title. 3 inside the Overview section (default), 2 when the band stands alone.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "ImpactBandProps",
+              "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImpactBandProps",
+                "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ink\" | \"white\"",
+              "value": [
+                {
+                  "value": "\"ink\""
+                },
+                {
+                  "value": "\"white\""
+                }
+              ]
+            },
+            "description": "Colour of the line and diamonds. white (default) or ink; both show on the mint ground.",
+            "defaultValue": {
+              "value": "'white'"
+            },
+            "parent": {
+              "name": "ImpactBandProps",
+              "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ImpactBandProps",
+                "fileName": "src/design-system/layout/ImpactBand/ImpactBand.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "(string | NodeLineItem)[]",
+              "element": {
+                "name": "string | NodeLineItem"
+              }
+            },
+            "description": "Three to five nodes. A plain string is text only. The first is the start node and the last the end node.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NodeLineProps",
+              "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NodeLineProps",
+                "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+              }
+            ]
+          },
+          "terminator": {
+            "name": "terminator",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Close the line with a bare diamond after the last item (every item is then a start or middle node).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "NodeLineProps",
+              "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NodeLineProps",
+                "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Band title.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'My impact'"
+            }
+          }
+        },
+        "showTitle": {
+          "name": "showTitle",
+          "description": "Show the title. Turn off when the page already has a heading right above the band. The band keeps its accessible name.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "titleSize": {
+          "name": "titleSize",
+          "description": "h3 = \"My impact\" style. label = small bold caps (\"By the numbers\").",
+          "type": {
+            "required": false,
+            "raw": "\"h3\" | \"label\"",
+            "name": "enum",
+            "value": [
+              "h3",
+              "label"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h3\" | \"label\""
+            },
+            "defaultValue": {
+              "summary": "'h3'"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "Semantic level of the title. 3 inside the Overview section (default), 2 when the band stands alone.",
+          "type": {
+            "required": false,
+            "raw": "2 | 3",
+            "name": "enum",
+            "value": [
+              2,
+              3
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "2 | 3"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Colour of the line and diamonds. white (default) or ink; both show on the mint ground.",
+          "type": {
+            "required": false,
+            "raw": "\"ink\" | \"white\"",
+            "name": "enum",
+            "value": [
+              "ink",
+              "white"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ink\" | \"white\""
+            },
+            "defaultValue": {
+              "summary": "'white'"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "Three to five nodes. A plain string is text only. The first is the start node and the last the end node.",
+          "type": {
+            "required": true,
+            "raw": "(string | NodeLineItem)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "string | NodeLineItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(string | NodeLineItem)[]"
+            }
+          }
+        },
+        "terminator": {
+          "name": "terminator",
+          "description": "Close the line with a bare diamond after the last item (every item is then a start or middle node).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

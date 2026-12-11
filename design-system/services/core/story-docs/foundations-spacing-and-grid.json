@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-spacing-and-grid": {
+      "id": "foundations-spacing-and-grid",
+      "name": "SpacingAndGrid",
+      "path": "./src/design-system/foundations/Spacing.stories.tsx",
+      "stories": {
+        "foundations-spacing-and-grid--scale": {
+          "id": "foundations-spacing-and-grid--scale",
+          "name": "Scale",
+          "snippet": "const Scale = () => <SpacingAndGrid />;",
+          "template": [
+            "const Scale = () => <SpacingAndGrid",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

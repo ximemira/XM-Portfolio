@@ -1,0 +1,104 @@
+{
+  "components": {
+    "layout-container": {
+      "id": "layout-container",
+      "path": "./src/design-system/layout/Container/Container.stories.tsx",
+      "name": "Container",
+      "description": "Sets the page margin so every edge lands on the same column line. Holds a Grid, or sits around plain content.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Container",
+        "exportName": "Container",
+        "filePath": "src/design-system/layout/Container/Container.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"page\" | \"content\"",
+              "value": [
+                {
+                  "value": "\"page\""
+                },
+                {
+                  "value": "\"content\""
+                }
+              ]
+            },
+            "description": "page = full width between the page margins (landing screens, bands, nav). content = also capped at --grid-max and centred (case-study pages). Text stays flush-left either way.",
+            "defaultValue": {
+              "value": "'page'"
+            },
+            "parent": {
+              "name": "ContainerProps",
+              "fileName": "src/design-system/layout/Container/Container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContainerProps",
+                "fileName": "src/design-system/layout/Container/Container.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContainerProps",
+              "fileName": "src/design-system/layout/Container/Container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContainerProps",
+                "fileName": "src/design-system/layout/Container/Container.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "page = full width between the page margins (landing screens, bands, nav). content = also capped at --grid-max and centred (case-study pages). Text stays flush-left either way.",
+          "type": {
+            "required": false,
+            "raw": "\"page\" | \"content\"",
+            "name": "enum",
+            "value": [
+              "page",
+              "content"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"page\" | \"content\""
+            },
+            "defaultValue": {
+              "summary": "'page'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

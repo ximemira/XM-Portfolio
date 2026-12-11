@@ -1,0 +1,222 @@
+{
+  "components": {
+    "primitives-text": {
+      "id": "primitives-text",
+      "name": "Text",
+      "path": "./src/design-system/primitives/Text/Text.stories.tsx",
+      "import": "import { Text } from './Text';",
+      "stories": {
+        "primitives-text--body": {
+          "id": "primitives-text--body",
+          "name": "Body",
+          "snippet": "const Body = () => (\n  <Text>\n    I built a triangular testing method that compared the redesigned flow against the benchmark with 25 participants, then reported what the numbers did and did not show.\n  </Text>\n);",
+          "template": [
+            "const Body = () => (\n  <Text",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    I built a triangular testing method that compared the redesigned flow against the benchmark with 25 participants, then reported what the numbers did and did not show.",
+              "space": "\n    "
+            },
+            "\n  </Text>\n);"
+          ]
+        },
+        "primitives-text--lead": {
+          "id": "primitives-text--lead",
+          "name": "Lead",
+          "snippet": "const Lead = () => (\n  <Text variant=\"lead\">\n    This method combines expert review with task-based testing.\n  </Text>\n);",
+          "template": [
+            "const Lead = () => (\n  <Text",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"lead\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This method combines expert review with task-based testing.",
+              "space": "\n    "
+            },
+            "\n  </Text>\n);"
+          ]
+        },
+        "primitives-text--small": {
+          "id": "primitives-text--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Text variant=\"small\">\n    Figure 2. Value by effort grid, sprint 3.\n  </Text>\n);",
+          "template": [
+            "const Small = () => (\n  <Text",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"small\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Figure 2. Value by effort grid, sprint 3.",
+              "space": "\n    "
+            },
+            "\n  </Text>\n);"
+          ]
+        },
+        "primitives-text--eyebrow": {
+          "id": "primitives-text--eyebrow",
+          "name": "Eyebrow",
+          "snippet": "const Eyebrow = () => (\n  <Text variant=\"eyebrow\">\n    Case study 1: Feature prioritization\n  </Text>\n);",
+          "template": [
+            "const Eyebrow = () => (\n  <Text",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"eyebrow\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Case study 1: Feature prioritization",
+              "space": "\n    "
+            },
+            "\n  </Text>\n);"
+          ]
+        },
+        "primitives-text--on-mint": {
+          "id": "primitives-text--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <Text>\n    I built a triangular testing method that compared the redesigned flow against the benchmark with 25 participants, then reported what the numbers did and did not show.\n  </Text>\n);",
+          "template": [
+            "const OnMint = () => (\n  <Text",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    I built a triangular testing method that compared the redesigned flow against the benchmark with 25 participants, then reported what the numbers did and did not show.",
+              "space": "\n    "
+            },
+            "\n  </Text>\n);"
+          ]
+        },
+        "primitives-text--on-yellow": {
+          "id": "primitives-text--on-yellow",
+          "name": "On Yellow",
+          "snippet": "const OnYellow = () => (\n  <Text>\n    I built a triangular testing method that compared the redesigned flow against the benchmark with 25 participants, then reported what the numbers did and did not show.\n  </Text>\n);",
+          "template": [
+            "const OnYellow = () => (\n  <Text",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    I built a triangular testing method that compared the redesigned flow against the benchmark with 25 participants, then reported what the numbers did and did not show.",
+              "space": "\n    "
+            },
+            "\n  </Text>\n);"
+          ]
+        },
+        "primitives-text--strong": {
+          "id": "primitives-text--strong",
+          "name": "Strong",
+          "snippet": "const Strong = () => <Text strong>Figma</Text>;",
+          "template": [
+            "const Strong = () => <Text",
+            {
+              "kind": "attr",
+              "arg": "strong",
+              "text": " strong",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "strong",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Figma"
+            },
+            "</Text>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

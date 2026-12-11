@@ -1,0 +1,1394 @@
+{
+  "components": {
+    "patterns-projectcard": {
+      "id": "patterns-projectcard",
+      "name": "ProjectCard",
+      "path": "./src/design-system/patterns/ProjectCard/ProjectCard.stories.tsx",
+      "import": "import { ProjectCard } from './ProjectCard';\nimport scrivenStill from '../../../assets/projects/scriven-still.png?url';\nimport scrivenMotion from '../../../assets/projects/scriven.gif?url';\nimport peak from '../../../assets/projects/peak.png?url';\nimport paperToWeb from '../../../assets/projects/paper-to-web.png?url';",
+      "stories": {
+        "patterns-projectcard--full": {
+          "id": "patterns-projectcard--full",
+          "name": "Full",
+          "snippet": "const Full = () => (\n  <ProjectCard\n    href=\"/work/scriven/\"\n    index=\"03\"\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"\n    impact=\"<24 hrs\"\n    impactLabel=\"Research to shipped tool\"\n    cta=\"View case study\"\n    image={scrivenStill}\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"\n    motion={scrivenMotion}\n    showImage\n    showMotion\n    showIndex\n    showProblem\n    showImpact\n    showCta\n    layout=\"overlay\"\n  />\n);",
+          "template": [
+            "const Full = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/scriven/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"03\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"<24 hrs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Research to shipped tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={scrivenStill}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={scrivenMotion}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"overlay\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The landing page card: everything on. Hover or tab to it to see the zoom, the GIF and the arrow nudge."
+        },
+        "patterns-projectcard--title-only": {
+          "id": "patterns-projectcard--title-only",
+          "name": "Title Only",
+          "snippet": "const TitleOnly = () => (\n  <ProjectCard\n    href=\"/work/scriven/\"\n    index=\"03\"\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"\n    impact=\"<24 hrs\"\n    impactLabel=\"Research to shipped tool\"\n    cta=\"View case study\"\n    image={scrivenStill}\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"\n    motion={scrivenMotion}\n    showImage\n    showMotion\n    showIndex={false}\n    showProblem={false}\n    showImpact={false}\n    showCta={false}\n    layout=\"overlay\"\n  />\n);",
+          "template": [
+            "const TitleOnly = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/scriven/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"03\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"<24 hrs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Research to shipped tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={scrivenStill}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={scrivenMotion}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"overlay\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Title only: for a dense list."
+        },
+        "patterns-projectcard--without-problem": {
+          "id": "patterns-projectcard--without-problem",
+          "name": "Without Problem",
+          "snippet": "const WithoutProblem = () => (\n  <ProjectCard\n    href=\"/work/scriven/\"\n    index=\"03\"\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"\n    impact=\"<24 hrs\"\n    impactLabel=\"Research to shipped tool\"\n    cta=\"View case study\"\n    image={scrivenStill}\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"\n    motion={scrivenMotion}\n    showImage\n    showMotion\n    showIndex\n    showProblem={false}\n    showImpact\n    showCta\n    layout=\"overlay\"\n  />\n);",
+          "template": [
+            "const WithoutProblem = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/scriven/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"03\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"<24 hrs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Research to shipped tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={scrivenStill}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={scrivenMotion}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"overlay\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-projectcard--without-impact": {
+          "id": "patterns-projectcard--without-impact",
+          "name": "Without Impact",
+          "snippet": "const WithoutImpact = () => (\n  <ProjectCard\n    href=\"/work/scriven/\"\n    index=\"03\"\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"\n    impact=\"<24 hrs\"\n    impactLabel=\"Research to shipped tool\"\n    cta=\"View case study\"\n    image={scrivenStill}\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"\n    motion={scrivenMotion}\n    showImage\n    showMotion\n    showIndex\n    showProblem\n    showImpact={false}\n    showCta\n    layout=\"overlay\"\n  />\n);",
+          "template": [
+            "const WithoutImpact = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/scriven/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"03\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"<24 hrs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Research to shipped tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={scrivenStill}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={scrivenMotion}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"overlay\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-projectcard--without-cta": {
+          "id": "patterns-projectcard--without-cta",
+          "name": "Without Cta",
+          "snippet": "const WithoutCta = () => (\n  <ProjectCard\n    href=\"/work/scriven/\"\n    index=\"03\"\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"\n    impact=\"<24 hrs\"\n    impactLabel=\"Research to shipped tool\"\n    cta=\"View case study\"\n    image={scrivenStill}\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"\n    motion={scrivenMotion}\n    showImage\n    showMotion\n    showIndex\n    showProblem\n    showImpact\n    showCta={false}\n    layout=\"overlay\"\n  />\n);",
+          "template": [
+            "const WithoutCta = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/scriven/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"03\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"<24 hrs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Research to shipped tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={scrivenStill}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={scrivenMotion}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"overlay\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-projectcard--still-image-only": {
+          "id": "patterns-projectcard--still-image-only",
+          "name": "Still Image Only",
+          "snippet": "const StillImageOnly = () => (\n  <ProjectCard\n    href=\"/work/scriven/\"\n    index=\"03\"\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"\n    impact=\"<24 hrs\"\n    impactLabel=\"Research to shipped tool\"\n    cta=\"View case study\"\n    image={scrivenStill}\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"\n    motion={scrivenMotion}\n    showImage\n    showMotion={false}\n    showIndex\n    showProblem\n    showImpact\n    showCta\n    layout=\"overlay\"\n  />\n);",
+          "template": [
+            "const StillImageOnly = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/scriven/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"03\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"<24 hrs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Research to shipped tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={scrivenStill}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={scrivenMotion}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"overlay\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-projectcard--no-image": {
+          "id": "patterns-projectcard--no-image",
+          "name": "No Image",
+          "snippet": "const NoImage = () => (\n  <ProjectCard\n    href=\"/work/scriven/\"\n    index=\"03\"\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"\n    impact=\"<24 hrs\"\n    impactLabel=\"Research to shipped tool\"\n    cta=\"View case study\"\n    image={scrivenStill}\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"\n    motion={scrivenMotion}\n    showImage={false}\n    showMotion\n    showIndex\n    showProblem\n    showImpact\n    showCta\n    layout=\"overlay\"\n  />\n);",
+          "template": [
+            "const NoImage = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/scriven/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"03\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Scriven 2026 — Event Vendor Discovery Tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"<24 hrs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Research to shipped tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={scrivenStill}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Scriven 2026 vendor floor plan progressive web app\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={scrivenMotion}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"overlay\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "No image: the caption card alone, for text-only entries."
+        },
+        "patterns-projectcard--stacked": {
+          "id": "patterns-projectcard--stacked",
+          "name": "Stacked",
+          "snippet": "const Stacked = () => (\n  <ProjectCard\n    href=\"/work/peak/\"\n    index=\"01\"\n    title=\"Peak Financial Group — KYC Forms Redesign\"\n    problem=\"300+ forms drove errors, support calls, and compliance friction across a $13B asset management business.\"\n    impact=\"40%\"\n    impactLabel=\"Faster client onboarding\"\n    cta=\"View case study\"\n    image={peak}\n    alt=\"Peak Financial Group KYC form redesign screens\"\n    motion={undefined}\n    showImage\n    showMotion\n    showIndex\n    showProblem\n    showImpact\n    showCta\n    layout=\"stacked\"\n  />\n);",
+          "template": [
+            "const Stacked = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/peak/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Peak Financial Group — KYC Forms Redesign\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"300+ forms drove errors, support calls, and compliance friction across a $13B asset management business.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"40%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Faster client onboarding\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={peak}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Peak Financial Group KYC form redesign screens\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"stacked\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Image above, caption below: for lists and \"related work\"."
+        },
+        "patterns-projectcard--stacked-title-only": {
+          "id": "patterns-projectcard--stacked-title-only",
+          "name": "Stacked Title Only",
+          "snippet": "const StackedTitleOnly = () => (\n  <ProjectCard\n    href=\"/work/peak/\"\n    index=\"01\"\n    title=\"Peak Financial Group — KYC Forms Redesign\"\n    problem=\"300+ forms drove errors, support calls, and compliance friction across a $13B asset management business.\"\n    impact=\"40%\"\n    impactLabel=\"Faster client onboarding\"\n    cta=\"View case study\"\n    image={peak}\n    alt=\"Peak Financial Group KYC form redesign screens\"\n    motion={undefined}\n    showImage\n    showMotion\n    showIndex={false}\n    showProblem={false}\n    showImpact={false}\n    showCta={false}\n    layout=\"stacked\"\n  />\n);",
+          "template": [
+            "const StackedTitleOnly = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/peak/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Peak Financial Group — KYC Forms Redesign\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"300+ forms drove errors, support calls, and compliance friction across a $13B asset management business.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"40%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Faster client onboarding\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={peak}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Peak Financial Group KYC form redesign screens\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"stacked\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-projectcard--french-title": {
+          "id": "patterns-projectcard--french-title",
+          "name": "French Title",
+          "snippet": "const FrenchTitle = () => (\n  <ProjectCard\n    href=\"/work/from-paper-to-web/\"\n    index=\"04\"\n    title=\"From Paper to Web — Livre défi de design\"\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"\n    impact=\"12\"\n    impactLabel=\"Chapters shipped responsive\"\n    cta=\"View case study\"\n    image={paperToWeb}\n    alt=\"From Paper to Web responsive editorial site chapter covers\"\n    motion={undefined}\n    showImage\n    showMotion\n    showIndex\n    showProblem\n    showImpact\n    showCta\n    layout=\"overlay\"\n    lang=\"fr\"\n  />\n);",
+          "template": [
+            "const FrenchTitle = () => (\n  <ProjectCard",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"/work/from-paper-to-web/\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "index",
+              "text": "\n    index=\"04\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"From Paper to Web — Livre défi de design\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "problem",
+              "text": "\n    problem=\"Event programs show what, when, and where — never help attendees decide what's worth their time or money.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impact",
+              "text": "\n    impact=\"12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "impactLabel",
+              "text": "\n    impactLabel=\"Chapters shipped responsive\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cta",
+              "text": "\n    cta=\"View case study\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={paperToWeb}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"From Paper to Web responsive editorial site chapter covers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "motion",
+              "text": "\n    motion={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImage",
+              "text": "\n    showImage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMotion",
+              "text": "\n    showMotion",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n    showIndex",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showProblem",
+              "text": "\n    showProblem",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showImpact",
+              "text": "\n    showImpact",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCta",
+              "text": "\n    showCta",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"overlay\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lang",
+              "text": "\n    lang=\"fr\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "index",
+                "title",
+                "problem",
+                "impact",
+                "impactLabel",
+                "cta",
+                "image",
+                "alt",
+                "motion",
+                "showImage",
+                "showMotion",
+                "showIndex",
+                "showProblem",
+                "showImpact",
+                "showCta",
+                "layout",
+                "lang"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

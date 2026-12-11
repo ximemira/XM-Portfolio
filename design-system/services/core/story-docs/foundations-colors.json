@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundations-colors": {
+      "id": "foundations-colors",
+      "name": "Colors",
+      "path": "./src/design-system/foundations/Colors.stories.tsx",
+      "stories": {
+        "foundations-colors--palette": {
+          "id": "foundations-colors--palette",
+          "name": "Palette",
+          "snippet": "const Palette = () => <Colors />;",
+          "template": [
+            "const Palette = () => <Colors",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

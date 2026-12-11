@@ -1,0 +1,706 @@
+{
+  "components": {
+    "patterns-projectcard": {
+      "id": "patterns-projectcard",
+      "path": "./src/design-system/patterns/ProjectCard/ProjectCard.stories.tsx",
+      "name": "ProjectCard",
+      "description": "A linked card for a project. It only composes library pieces (Figure, ChamferCard, ArrowTag, Heading, Text, StatTile, Stack); every part is optional.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProjectCard",
+        "exportName": "ProjectCard",
+        "filePath": "src/design-system/patterns/ProjectCard/ProjectCard.tsx",
+        "props": {
+          "href": {
+            "name": "href",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The page this card opens.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Project and what was done, in one line. It is the link's accessible name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "2 | 3",
+              "value": [
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                }
+              ]
+            },
+            "description": "Semantic level of the title. 3 under a section heading.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "lang": {
+            "name": "lang",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Set for a French or Spanish card, e.g. \"fr\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "index": {
+            "name": "index",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Position in the list, \"01\". Generate it from the list order.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "problem": {
+            "name": "problem",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The problem, in one or two sentences.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "impact": {
+            "name": "impact",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The number that came out of it, with its unit: \"40%\", \"<24 hrs\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "impactLabel": {
+            "name": "impactLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "What the number measures, in a few words.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "cta": {
+            "name": "cta",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text of the call to action.",
+            "defaultValue": {
+              "value": "'View case study'"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "image": {
+            "name": "image",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Still image.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Describes the image. Leave empty when the image is decoration.",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "motion": {
+            "name": "motion",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Animated version (GIF) shown on hover and keyboard focus, never under reduced motion.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "showImage": {
+            "name": "showImage",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Each part can be switched off without removing its content. All default to on.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "showMotion": {
+            "name": "showMotion",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "showIndex": {
+            "name": "showIndex",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "showProblem": {
+            "name": "showProblem",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "showImpact": {
+            "name": "showImpact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "showCta": {
+            "name": "showCta",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"overlay\" | \"stacked\"",
+              "value": [
+                {
+                  "value": "\"overlay\""
+                },
+                {
+                  "value": "\"stacked\""
+                }
+              ]
+            },
+            "description": "overlay = the caption sits on top of a full-bleed image (landing page). stacked = image above, caption below (lists, related work).",
+            "defaultValue": {
+              "value": "'overlay'"
+            },
+            "parent": {
+              "name": "ProjectCardProps",
+              "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProjectCardProps",
+                "fileName": "src/design-system/patterns/ProjectCard/ProjectCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "href": {
+          "name": "href",
+          "description": "The page this card opens.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Project and what was done, in one line. It is the link's accessible name.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "Semantic level of the title. 3 under a section heading.",
+          "type": {
+            "required": false,
+            "raw": "2 | 3",
+            "name": "enum",
+            "value": [
+              2,
+              3
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "2 | 3"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "lang": {
+          "name": "lang",
+          "description": "Set for a French or Spanish card, e.g. \"fr\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "index": {
+          "name": "index",
+          "description": "Position in the list, \"01\". Generate it from the list order.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "problem": {
+          "name": "problem",
+          "description": "The problem, in one or two sentences.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "impact": {
+          "name": "impact",
+          "description": "The number that came out of it, with its unit: \"40%\", \"<24 hrs\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "impactLabel": {
+          "name": "impactLabel",
+          "description": "What the number measures, in a few words.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cta": {
+          "name": "cta",
+          "description": "Text of the call to action.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'View case study'"
+            }
+          }
+        },
+        "image": {
+          "name": "image",
+          "description": "Still image.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "Describes the image. Leave empty when the image is decoration.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "motion": {
+          "name": "motion",
+          "description": "Animated version (GIF) shown on hover and keyboard focus, never under reduced motion.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "showImage": {
+          "name": "showImage",
+          "description": "Each part can be switched off without removing its content. All default to on.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showMotion": {
+          "name": "showMotion",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showIndex": {
+          "name": "showIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showProblem": {
+          "name": "showProblem",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showImpact": {
+          "name": "showImpact",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showCta": {
+          "name": "showCta",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "overlay = the caption sits on top of a full-bleed image (landing page). stacked = image above, caption below (lists, related work).",
+          "type": {
+            "required": false,
+            "raw": "\"overlay\" | \"stacked\"",
+            "name": "enum",
+            "value": [
+              "overlay",
+              "stacked"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"overlay\" | \"stacked\""
+            },
+            "defaultValue": {
+              "summary": "'overlay'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "components": {
+    "layout-takeawayband": {
+      "id": "layout-takeawayband",
+      "path": "./src/design-system/layout/TakeawayBand/TakeawayBand.stories.tsx",
+      "name": "TakeawayBand",
+      "description": "The closing \"Key takeaways\" band: 3 or 4 columns, a bold lead and one sentence each. Ink on mint.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TakeawayBand",
+        "exportName": "TakeawayBand",
+        "filePath": "src/design-system/layout/TakeawayBand/TakeawayBand.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Key takeaways'"
+            },
+            "parent": {
+              "name": "TakeawayBandProps",
+              "fileName": "src/design-system/layout/TakeawayBand/TakeawayBand.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TakeawayBandProps",
+                "fileName": "src/design-system/layout/TakeawayBand/TakeawayBand.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "TakeawayItem[]",
+              "element": {
+                "name": "TakeawayItem"
+              }
+            },
+            "description": "Three or four takeaways.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TakeawayBandProps",
+              "fileName": "src/design-system/layout/TakeawayBand/TakeawayBand.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TakeawayBandProps",
+                "fileName": "src/design-system/layout/TakeawayBand/TakeawayBand.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "2 | 3",
+              "value": [
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                }
+              ]
+            },
+            "description": "Semantic level of the title.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "TakeawayBandProps",
+              "fileName": "src/design-system/layout/TakeawayBand/TakeawayBand.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TakeawayBandProps",
+                "fileName": "src/design-system/layout/TakeawayBand/TakeawayBand.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Key takeaways'"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "Three or four takeaways.",
+          "type": {
+            "required": true,
+            "raw": "TakeawayItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TakeawayItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TakeawayItem[]"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "Semantic level of the title.",
+          "type": {
+            "required": false,
+            "raw": "2 | 3",
+            "name": "enum",
+            "value": [
+              2,
+              3
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "2 | 3"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "components": {
+    "patterns-linenode": {
+      "id": "patterns-linenode",
+      "path": "./src/design-system/patterns/LineNode/LineNode.stories.tsx",
+      "name": "LineNode",
+      "description": "One diamond on a line, with a key value and/or text under it. The parts of a `NodeLine`:\na start node, middle nodes and an end node. With no value and no text it is just the diamond (a line terminator).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LineNode",
+        "exportName": "LineNode",
+        "filePath": "src/design-system/patterns/LineNode/LineNode.tsx",
+        "props": {
+          "position": {
+            "name": "position",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"middle\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"middle\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "start = the line begins at this node. middle = the line passes through. end = the line runs across the node and stops on a second diamond at its far edge.",
+            "defaultValue": {
+              "value": "'middle'"
+            },
+            "parent": {
+              "name": "LineNodeProps",
+              "fileName": "src/design-system/patterns/LineNode/LineNode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineNodeProps",
+                "fileName": "src/design-system/patterns/LineNode/LineNode.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"white\" | \"ink\"",
+              "value": [
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"ink\""
+                }
+              ]
+            },
+            "description": "Colour of the line and of its diamonds, which are always the same. white on mint or ink grounds; ink on white, mint or yellow.",
+            "defaultValue": {
+              "value": "'white'"
+            },
+            "parent": {
+              "name": "LineNodeProps",
+              "fileName": "src/design-system/patterns/LineNode/LineNode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineNodeProps",
+                "fileName": "src/design-system/patterns/LineNode/LineNode.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The key value, with its unit: \"40%\", \"300+\", \"10+ yrs\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineNodeProps",
+              "fileName": "src/design-system/patterns/LineNode/LineNode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineNodeProps",
+                "fileName": "src/design-system/patterns/LineNode/LineNode.tsx"
+              }
+            ]
+          },
+          "text": {
+            "name": "text",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "What the value means, or, with no value, a short phrase on its own.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineNodeProps",
+              "fileName": "src/design-system/patterns/LineNode/LineNode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineNodeProps",
+                "fileName": "src/design-system/patterns/LineNode/LineNode.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "position": {
+          "name": "position",
+          "description": "start = the line begins at this node. middle = the line passes through. end = the line runs across the node and stops on a second diamond at its far edge.",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"middle\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "middle",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"middle\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "'middle'"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Colour of the line and of its diamonds, which are always the same. white on mint or ink grounds; ink on white, mint or yellow.",
+          "type": {
+            "required": false,
+            "raw": "\"white\" | \"ink\"",
+            "name": "enum",
+            "value": [
+              "white",
+              "ink"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"white\" | \"ink\""
+            },
+            "defaultValue": {
+              "summary": "'white'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The key value, with its unit: \"40%\", \"300+\", \"10+ yrs\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "What the value means, or, with no value, a short phrase on its own.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

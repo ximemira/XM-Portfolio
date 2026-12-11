@@ -1,0 +1,88 @@
+{
+  "components": {
+    "primitives-label": {
+      "id": "primitives-label",
+      "name": "Label",
+      "path": "./src/design-system/primitives/Label/Label.stories.tsx",
+      "import": "import { Label } from './Label';",
+      "stories": {
+        "primitives-label--default": {
+          "id": "primitives-label--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Label>Impact</Label>;",
+          "template": [
+            "const Default = () => <Label",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Impact"
+            },
+            "</Label>;"
+          ]
+        },
+        "primitives-label--on-mint": {
+          "id": "primitives-label--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => <Label>Impact</Label>;",
+          "template": [
+            "const OnMint = () => <Label",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Impact"
+            },
+            "</Label>;"
+          ]
+        },
+        "primitives-label--on-yellow": {
+          "id": "primitives-label--on-yellow",
+          "name": "On Yellow",
+          "snippet": "const OnYellow = () => <Label>Impact</Label>;",
+          "template": [
+            "const OnYellow = () => <Label",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Impact"
+            },
+            "</Label>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,194 @@
+{
+  "components": {
+    "patterns-stattile": {
+      "id": "patterns-stattile",
+      "path": "./src/design-system/patterns/StatTile/StatTile.stories.tsx",
+      "name": "StatTile",
+      "description": "A big number with a short label. Group tiles in a row (\"A: vs benchmark\", \"B: learning effect\").",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatTile",
+        "exportName": "StatTile",
+        "filePath": "src/design-system/patterns/StatTile/StatTile.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The number, with its unit: \"85%\", \"+0.8\", \"3.2/5\", \"N=25\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatTileProps",
+              "fileName": "src/design-system/patterns/StatTile/StatTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StatTileProps",
+                "fileName": "src/design-system/patterns/StatTile/StatTile.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Three words or fewer. Leave it out for a key value on its own.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatTileProps",
+              "fileName": "src/design-system/patterns/StatTile/StatTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StatTileProps",
+                "fileName": "src/design-system/patterns/StatTile/StatTile.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"yellow\" | \"mint\" | \"tint\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"yellow\""
+                },
+                {
+                  "value": "\"mint\""
+                },
+                {
+                  "value": "\"tint\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "A coloured tile, or `none`: the number and label alone, with no box (inside a card, on a band).",
+            "defaultValue": {
+              "value": "'yellow'"
+            },
+            "parent": {
+              "name": "StatTileProps",
+              "fileName": "src/design-system/patterns/StatTile/StatTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StatTileProps",
+                "fileName": "src/design-system/patterns/StatTile/StatTile.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"stacked\" | \"inline\"",
+              "value": [
+                {
+                  "value": "\"stacked\""
+                },
+                {
+                  "value": "\"inline\""
+                }
+              ]
+            },
+            "description": "stacked = label under the number. inline = label beside it, in small caps, lined up on the baseline.",
+            "defaultValue": {
+              "value": "'stacked'"
+            },
+            "parent": {
+              "name": "StatTileProps",
+              "fileName": "src/design-system/patterns/StatTile/StatTile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StatTileProps",
+                "fileName": "src/design-system/patterns/StatTile/StatTile.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "The number, with its unit: \"85%\", \"+0.8\", \"3.2/5\", \"N=25\".",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Three words or fewer. Leave it out for a key value on its own.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "A coloured tile, or `none`: the number and label alone, with no box (inside a card, on a band).",
+          "type": {
+            "required": false,
+            "raw": "\"yellow\" | \"mint\" | \"tint\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "yellow",
+              "mint",
+              "tint",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"yellow\" | \"mint\" | \"tint\" | \"none\""
+            },
+            "defaultValue": {
+              "summary": "'yellow'"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "stacked = label under the number. inline = label beside it, in small caps, lined up on the baseline.",
+          "type": {
+            "required": false,
+            "raw": "\"stacked\" | \"inline\"",
+            "name": "enum",
+            "value": [
+              "stacked",
+              "inline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"stacked\" | \"inline\""
+            },
+            "defaultValue": {
+              "summary": "'stacked'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "components": {
+    "patterns-procon": {
+      "id": "patterns-procon",
+      "path": "./src/design-system/patterns/ProCon/ProCon.stories.tsx",
+      "name": "ProCon",
+      "description": "▲ pro and ▼ con markers. Each is a shape plus hidden text (\"Pro:\" / \"Con:\"), never colour alone.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProCon",
+        "exportName": "ProCon",
+        "filePath": "src/design-system/patterns/ProCon/ProCon.tsx",
+        "props": {
+          "pros": {
+            "name": "pros",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "ProConProps",
+              "fileName": "src/design-system/patterns/ProCon/ProCon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProConProps",
+                "fileName": "src/design-system/patterns/ProCon/ProCon.tsx"
+              }
+            ]
+          },
+          "cons": {
+            "name": "cons",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "ProConProps",
+              "fileName": "src/design-system/patterns/ProCon/ProCon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProConProps",
+                "fileName": "src/design-system/patterns/ProCon/ProCon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "pros": {
+          "name": "pros",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "cons": {
+          "name": "cons",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

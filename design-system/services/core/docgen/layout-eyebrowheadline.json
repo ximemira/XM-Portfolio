@@ -1,0 +1,199 @@
+{
+  "components": {
+    "layout-eyebrowheadline": {
+      "id": "layout-eyebrowheadline",
+      "path": "./src/design-system/layout/EyebrowHeadline/EyebrowHeadline.stories.tsx",
+      "name": "EyebrowHeadline",
+      "description": "An eyebrow (\"Case study 1/3 – Topic\") above a headline that states the conclusion.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EyebrowHeadline",
+        "exportName": "EyebrowHeadline",
+        "filePath": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx",
+        "props": {
+          "caseLabel": {
+            "name": "caseLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "\"Case study 1/3\". Generated for this project, never copied from another one.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EyebrowHeadlineProps",
+              "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EyebrowHeadlineProps",
+                "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+              }
+            ]
+          },
+          "topic": {
+            "name": "topic",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "What the project is about, in a few words.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EyebrowHeadlineProps",
+              "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EyebrowHeadlineProps",
+                "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+              }
+            ]
+          },
+          "headline": {
+            "name": "headline",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The headline states the conclusion, not the topic.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EyebrowHeadlineProps",
+              "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EyebrowHeadlineProps",
+                "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+              }
+            ]
+          },
+          "level": {
+            "name": "level",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                }
+              ]
+            },
+            "description": "Semantic level. 1 for the page opener (shown large), 2 inside a page.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "EyebrowHeadlineProps",
+              "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EyebrowHeadlineProps",
+                "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+              }
+            ]
+          },
+          "lang": {
+            "name": "lang",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Set for a French or Spanish headline, e.g. \"fr\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "EyebrowHeadlineProps",
+              "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EyebrowHeadlineProps",
+                "fileName": "src/design-system/layout/EyebrowHeadline/EyebrowHeadline.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "caseLabel": {
+          "name": "caseLabel",
+          "description": "\"Case study 1/3\". Generated for this project, never copied from another one.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "topic": {
+          "name": "topic",
+          "description": "What the project is about, in a few words.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "headline": {
+          "name": "headline",
+          "description": "The headline states the conclusion, not the topic.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "level": {
+          "name": "level",
+          "description": "Semantic level. 1 for the page opener (shown large), 2 inside a page.",
+          "type": {
+            "required": false,
+            "raw": "1 | 2",
+            "name": "enum",
+            "value": [
+              1,
+              2
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "lang": {
+          "name": "lang",
+          "description": "Set for a French or Spanish headline, e.g. \"fr\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

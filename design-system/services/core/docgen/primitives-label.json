@@ -1,0 +1,108 @@
+{
+  "components": {
+    "primitives-label": {
+      "id": "primitives-label",
+      "path": "./src/design-system/primitives/Label/Label.stories.tsx",
+      "name": "Label",
+      "description": "Bold caps data label: BACKGROUND, AIM, IMPACT, FINDINGS. Write the text normally; CSS capitalises it.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Label",
+        "exportName": "Label",
+        "filePath": "src/design-system/primitives/Label/Label.tsx",
+        "props": {
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"span\" | \"p\" | \"div\"",
+              "value": [
+                {
+                  "value": "\"span\""
+                },
+                {
+                  "value": "\"p\""
+                },
+                {
+                  "value": "\"div\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'span'"
+            },
+            "parent": {
+              "name": "LabelProps",
+              "fileName": "src/design-system/primitives/Label/Label.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LabelProps",
+                "fileName": "src/design-system/primitives/Label/Label.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LabelProps",
+              "fileName": "src/design-system/primitives/Label/Label.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LabelProps",
+                "fileName": "src/design-system/primitives/Label/Label.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "as": {
+          "name": "as",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"span\" | \"p\" | \"div\"",
+            "name": "enum",
+            "value": [
+              "span",
+              "p",
+              "div"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"span\" | \"p\" | \"div\""
+            },
+            "defaultValue": {
+              "summary": "'span'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

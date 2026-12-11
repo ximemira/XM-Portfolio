@@ -1,0 +1,213 @@
+{
+  "components": {
+    "layout-railsection": {
+      "id": "layout-railsection",
+      "name": "RailSection",
+      "path": "./src/design-system/layout/RailSection/RailSection.stories.tsx",
+      "import": "import { Container } from '../Container';\nimport { Heading } from '../../primitives/Heading';\nimport { RailSection } from './RailSection';\nimport { Text } from '../../primitives/Text';",
+      "stories": {
+        "layout-railsection--yellow": {
+          "id": "layout-railsection--yellow",
+          "name": "Yellow",
+          "snippet": "const Yellow = () => (\n  <RailSection name=\"Exploration\">\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>\n  </RailSection>\n);",
+          "template": [
+            "const Yellow = () => (\n  <RailSection",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Exploration\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>",
+              "space": "\n    "
+            },
+            "\n  </RailSection>\n);"
+          ]
+        },
+        "layout-railsection--with-sub-label": {
+          "id": "layout-railsection--with-sub-label",
+          "name": "With Sub Label",
+          "snippet": "const WithSubLabel = () => (\n  <RailSection name=\"Overview\" sub=\"01\">\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>\n  </RailSection>\n);",
+          "template": [
+            "const WithSubLabel = () => (\n  <RailSection",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Overview\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": " sub=\"01\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "sub",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>",
+              "space": "\n    "
+            },
+            "\n  </RailSection>\n);"
+          ]
+        },
+        "layout-railsection--mint-rail": {
+          "id": "layout-railsection--mint-rail",
+          "name": "Mint Rail",
+          "snippet": "const MintRail = () => (\n  <RailSection name=\"Brand identity\" tone=\"mint\">\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>\n  </RailSection>\n);",
+          "template": [
+            "const MintRail = () => (\n  <RailSection",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Brand identity\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"mint\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>",
+              "space": "\n    "
+            },
+            "\n  </RailSection>\n);"
+          ]
+        },
+        "layout-railsection--mint-ground": {
+          "id": "layout-railsection--mint-ground",
+          "name": "Mint Ground",
+          "snippet": "const MintGround = () => (\n  <RailSection name=\"Testing\" ground=\"mint\">\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>\n  </RailSection>\n);",
+          "template": [
+            "const MintGround = () => (\n  <RailSection",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Testing\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ground",
+              "text": " ground=\"mint\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "ground",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>",
+              "space": "\n    "
+            },
+            "\n  </RailSection>\n);"
+          ]
+        },
+        "layout-railsection--mint-ground-yellow-rail": {
+          "id": "layout-railsection--mint-ground-yellow-rail",
+          "name": "Mint Ground Yellow Rail",
+          "snippet": "const MintGroundYellowRail = () => (\n  <RailSection name=\"Impact\" ground=\"mint\" sub=\"06\">\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>\n  </RailSection>\n);",
+          "template": [
+            "const MintGroundYellowRail = () => (\n  <RailSection",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Impact\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ground",
+              "text": " ground=\"mint\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sub",
+              "text": " sub=\"06\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "ground",
+                "sub",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Container>\n      <Heading level={3}>Benchmark: nobody scaffolds the first task.</Heading>\n      <Text>Section content sits to the right of the rail, on the page grid.</Text>\n    </Container>",
+              "space": "\n    "
+            },
+            "\n  </RailSection>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

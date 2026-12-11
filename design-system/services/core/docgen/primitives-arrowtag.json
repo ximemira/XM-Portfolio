@@ -1,0 +1,141 @@
+{
+  "components": {
+    "primitives-arrowtag": {
+      "id": "primitives-arrowtag",
+      "path": "./src/design-system/primitives/ArrowTag/ArrowTag.stories.tsx",
+      "name": "ArrowTag",
+      "description": "Arrow-tail tag pointing right: tools, team size, credentials, \"Case study 1/3\", swimlane row labels.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ArrowTag",
+        "exportName": "ArrowTag",
+        "filePath": "src/design-system/primitives/ArrowTag/ArrowTag.tsx",
+        "props": {
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"yellow\" | \"mint\"",
+              "value": [
+                {
+                  "value": "\"yellow\""
+                },
+                {
+                  "value": "\"mint\""
+                }
+              ]
+            },
+            "description": "yellow = structure (default). mint = on white pages where yellow already carries structure.",
+            "defaultValue": {
+              "value": "'yellow'"
+            },
+            "parent": {
+              "name": "ArrowTagProps",
+              "fileName": "src/design-system/primitives/ArrowTag/ArrowTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArrowTagProps",
+                "fileName": "src/design-system/primitives/ArrowTag/ArrowTag.tsx"
+              }
+            ]
+          },
+          "arrow": {
+            "name": "arrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Adds a → that nudges right while a hover group (a linked card) is hovered or focused.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ArrowTagProps",
+              "fileName": "src/design-system/primitives/ArrowTag/ArrowTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArrowTagProps",
+                "fileName": "src/design-system/primitives/ArrowTag/ArrowTag.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArrowTagProps",
+              "fileName": "src/design-system/primitives/ArrowTag/ArrowTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArrowTagProps",
+                "fileName": "src/design-system/primitives/ArrowTag/ArrowTag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "yellow = structure (default). mint = on white pages where yellow already carries structure.",
+          "type": {
+            "required": false,
+            "raw": "\"yellow\" | \"mint\"",
+            "name": "enum",
+            "value": [
+              "yellow",
+              "mint"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"yellow\" | \"mint\""
+            },
+            "defaultValue": {
+              "summary": "'yellow'"
+            }
+          }
+        },
+        "arrow": {
+          "name": "arrow",
+          "description": "Adds a → that nudges right while a hover group (a linked card) is hovered or focused.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

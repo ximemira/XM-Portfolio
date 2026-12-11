@@ -1,0 +1,268 @@
+{
+  "components": {
+    "layout-eyebrowheadline": {
+      "id": "layout-eyebrowheadline",
+      "name": "EyebrowHeadline",
+      "path": "./src/design-system/layout/EyebrowHeadline/EyebrowHeadline.stories.tsx",
+      "import": "import { EyebrowHeadline } from './EyebrowHeadline';",
+      "stories": {
+        "layout-eyebrowheadline--default": {
+          "id": "layout-eyebrowheadline--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <EyebrowHeadline\n    caseLabel=\"Case study 2/3\"\n    topic=\"Onboarding redesign\"\n    headline=\"Scaffolding the form cut completion time by half.\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <EyebrowHeadline",
+            {
+              "kind": "attr",
+              "arg": "caseLabel",
+              "text": "\n    caseLabel=\"Case study 2/3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "topic",
+              "text": "\n    topic=\"Onboarding redesign\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headline",
+              "text": "\n    headline=\"Scaffolding the form cut completion time by half.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caseLabel",
+                "topic",
+                "headline"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-eyebrowheadline--page-opener": {
+          "id": "layout-eyebrowheadline--page-opener",
+          "name": "Page Opener",
+          "snippet": "const PageOpener = () => (\n  <EyebrowHeadline\n    caseLabel=\"Case study 2/3\"\n    topic=\"Onboarding redesign\"\n    headline=\"How might we help new users finish onboarding?\"\n    level={1}\n  />\n);",
+          "template": [
+            "const PageOpener = () => (\n  <EyebrowHeadline",
+            {
+              "kind": "attr",
+              "arg": "caseLabel",
+              "text": "\n    caseLabel=\"Case study 2/3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "topic",
+              "text": "\n    topic=\"Onboarding redesign\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headline",
+              "text": "\n    headline=\"How might we help new users finish onboarding?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caseLabel",
+                "topic",
+                "headline",
+                "level"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-eyebrowheadline--without-case-label": {
+          "id": "layout-eyebrowheadline--without-case-label",
+          "name": "Without Case Label",
+          "snippet": "const WithoutCaseLabel = () => (\n  <EyebrowHeadline\n    caseLabel={undefined}\n    topic=\"Onboarding redesign\"\n    headline=\"Scaffolding the form cut completion time by half.\"\n  />\n);",
+          "template": [
+            "const WithoutCaseLabel = () => (\n  <EyebrowHeadline",
+            {
+              "kind": "attr",
+              "arg": "caseLabel",
+              "text": "\n    caseLabel={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "topic",
+              "text": "\n    topic=\"Onboarding redesign\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headline",
+              "text": "\n    headline=\"Scaffolding the form cut completion time by half.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caseLabel",
+                "topic",
+                "headline"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-eyebrowheadline--french": {
+          "id": "layout-eyebrowheadline--french",
+          "name": "French",
+          "snippet": "const French = () => (\n  <EyebrowHeadline\n    caseLabel=\"Étude de cas 1/3\"\n    topic=\"Entre-Parcelles\"\n    headline=\"Comment partager un jardin sans se connaître ?\"\n    lang=\"fr\"\n    level={1}\n  />\n);",
+          "template": [
+            "const French = () => (\n  <EyebrowHeadline",
+            {
+              "kind": "attr",
+              "arg": "caseLabel",
+              "text": "\n    caseLabel=\"Étude de cas 1/3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "topic",
+              "text": "\n    topic=\"Entre-Parcelles\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headline",
+              "text": "\n    headline=\"Comment partager un jardin sans se connaître ?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lang",
+              "text": "\n    lang=\"fr\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": "\n    level={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caseLabel",
+                "topic",
+                "headline",
+                "lang",
+                "level"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-eyebrowheadline--on-mint": {
+          "id": "layout-eyebrowheadline--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <EyebrowHeadline\n    caseLabel=\"Case study 2/3\"\n    topic=\"Onboarding redesign\"\n    headline=\"Scaffolding the form cut completion time by half.\"\n  />\n);",
+          "template": [
+            "const OnMint = () => (\n  <EyebrowHeadline",
+            {
+              "kind": "attr",
+              "arg": "caseLabel",
+              "text": "\n    caseLabel=\"Case study 2/3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "topic",
+              "text": "\n    topic=\"Onboarding redesign\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headline",
+              "text": "\n    headline=\"Scaffolding the form cut completion time by half.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caseLabel",
+                "topic",
+                "headline"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-eyebrowheadline--on-yellow": {
+          "id": "layout-eyebrowheadline--on-yellow",
+          "name": "On Yellow",
+          "snippet": "const OnYellow = () => (\n  <EyebrowHeadline\n    caseLabel=\"Case study 2/3\"\n    topic=\"Onboarding redesign\"\n    headline=\"Scaffolding the form cut completion time by half.\"\n  />\n);",
+          "template": [
+            "const OnYellow = () => (\n  <EyebrowHeadline",
+            {
+              "kind": "attr",
+              "arg": "caseLabel",
+              "text": "\n    caseLabel=\"Case study 2/3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "topic",
+              "text": "\n    topic=\"Onboarding redesign\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headline",
+              "text": "\n    headline=\"Scaffolding the form cut completion time by half.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caseLabel",
+                "topic",
+                "headline"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

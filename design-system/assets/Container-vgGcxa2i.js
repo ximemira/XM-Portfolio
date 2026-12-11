@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{t}from"./jsx-runtime-DclU3Yl9.js";var n,r,i;function a(){return(a=e((()=>{n=`_root_1apq0_1`,r=`_content_1apq0_7`,i={root:n,content:r}})))()}function o({size:e=`page`,children:t}){return(0,s.jsx)(`div`,{className:`${i.root} ${i[e]}`,children:t})}var s;function c(){return(c=e((()=>{a(),s=t()})))()}export{c as n,o as t};

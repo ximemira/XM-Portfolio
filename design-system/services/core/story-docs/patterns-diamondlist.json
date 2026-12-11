@@ -1,0 +1,145 @@
+{
+  "components": {
+    "patterns-diamondlist": {
+      "id": "patterns-diamondlist",
+      "name": "DiamondList",
+      "path": "./src/design-system/patterns/DiamondList/DiamondList.stories.tsx",
+      "import": "import { DiamondList } from './DiamondList';",
+      "stories": {
+        "patterns-diamondlist--default": {
+          "id": "patterns-diamondlist--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <DiamondList\n    items={[\n      'Mapped the benchmark against four direct competitors',\n      'Scored each flow against the ten Nielsen heuristics',\n      'Prioritised features on a value by effort grid',\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <DiamondList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      'Mapped the benchmark against four direct competitors',\n      'Scored each flow against the ten Nielsen heuristics',\n      'Prioritised features on a value by effort grid',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-diamondlist--ordered": {
+          "id": "patterns-diamondlist--ordered",
+          "name": "Ordered",
+          "snippet": "const Ordered = () => (\n  <DiamondList\n    items={[\n      'Mapped the benchmark against four direct competitors',\n      'Scored each flow against the ten Nielsen heuristics',\n      'Prioritised features on a value by effort grid',\n    ]}\n    ordered\n  />\n);",
+          "template": [
+            "const Ordered = () => (\n  <DiamondList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      'Mapped the benchmark against four direct competitors',\n      'Scored each flow against the ten Nielsen heuristics',\n      'Prioritised features on a value by effort grid',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ordered",
+              "text": "\n    ordered",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "ordered"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-diamondlist--with-lead-ins": {
+          "id": "patterns-diamondlist--with-lead-ins",
+          "name": "With Lead Ins",
+          "snippet": "const WithLeadIns = () => (\n  <DiamondList\n    items={[\n      { lead: 'Research.', text: 'Interviews with 12 participants.' },\n      { lead: 'Design.', text: 'Three rounds of paper prototypes.' },\n    ]}\n  />\n);",
+          "template": [
+            "const WithLeadIns = () => (\n  <DiamondList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { lead: 'Research.', text: 'Interviews with 12 participants.' },\n      { lead: 'Design.', text: 'Three rounds of paper prototypes.' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-diamondlist--on-mint": {
+          "id": "patterns-diamondlist--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <DiamondList\n    items={[\n      'Mapped the benchmark against four direct competitors',\n      'Scored each flow against the ten Nielsen heuristics',\n      'Prioritised features on a value by effort grid',\n    ]}\n  />\n);",
+          "template": [
+            "const OnMint = () => (\n  <DiamondList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      'Mapped the benchmark against four direct competitors',\n      'Scored each flow against the ten Nielsen heuristics',\n      'Prioritised features on a value by effort grid',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-diamondlist--on-yellow": {
+          "id": "patterns-diamondlist--on-yellow",
+          "name": "On Yellow",
+          "snippet": "const OnYellow = () => (\n  <DiamondList\n    items={[\n      'Mapped the benchmark against four direct competitors',\n      'Scored each flow against the ten Nielsen heuristics',\n      'Prioritised features on a value by effort grid',\n    ]}\n  />\n);",
+          "template": [
+            "const OnYellow = () => (\n  <DiamondList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      'Mapped the benchmark against four direct competitors',\n      'Scored each flow against the ten Nielsen heuristics',\n      'Prioritised features on a value by effort grid',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

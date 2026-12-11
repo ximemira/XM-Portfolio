@@ -1,0 +1,204 @@
+{
+  "components": {
+    "navigation-footer": {
+      "id": "navigation-footer",
+      "name": "Footer",
+      "path": "./src/design-system/navigation/Footer/Footer.stories.tsx",
+      "import": "import { Footer } from './Footer';",
+      "stories": {
+        "navigation-footer--mint": {
+          "id": "navigation-footer--mint",
+          "name": "Mint",
+          "snippet": "const Mint = () => (\n  <Footer\n    name=\"Ximena Miranda\"\n    tagline=\"UX designer and researcher.\"\n    columns={[\n      {\n        title: 'Work',\n        links: [\n          { label: 'Peak', href: '/work/peak/' },\n          { label: 'Scriven', href: '/work/scriven/' },\n          { label: 'Entre-Parcelles', href: '/work/entre-parcelles/' },\n        ],\n      },\n      {\n        title: 'Elsewhere',\n        links: [\n          { label: 'LinkedIn', href: 'https://www.linkedin.com/in/xmiranda-phd-ux' },\n          { label: 'Email', href: 'mailto:ximemira@gmail.com' },\n        ],\n      },\n    ]}\n    note=\"Built to WCAG 2.2 AA. Some case-study sections are under NDA and shared on request.\"\n  />\n);",
+          "template": [
+            "const Mint = () => (\n  <Footer",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ximena Miranda\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tagline",
+              "text": "\n    tagline=\"UX designer and researcher.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      {\n        title: 'Work',\n        links: [\n          { label: 'Peak', href: '/work/peak/' },\n          { label: 'Scriven', href: '/work/scriven/' },\n          { label: 'Entre-Parcelles', href: '/work/entre-parcelles/' },\n        ],\n      },\n      {\n        title: 'Elsewhere',\n        links: [\n          { label: 'LinkedIn', href: 'https://www.linkedin.com/in/xmiranda-phd-ux' },\n          { label: 'Email', href: 'mailto:ximemira@gmail.com' },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note=\"Built to WCAG 2.2 AA. Some case-study sections are under NDA and shared on request.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "tagline",
+                "columns",
+                "note"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-footer--white": {
+          "id": "navigation-footer--white",
+          "name": "White",
+          "snippet": "const White = () => (\n  <Footer\n    name=\"Ximena Miranda\"\n    tagline=\"UX designer and researcher.\"\n    columns={[\n      {\n        title: 'Work',\n        links: [\n          { label: 'Peak', href: '/work/peak/' },\n          { label: 'Scriven', href: '/work/scriven/' },\n          { label: 'Entre-Parcelles', href: '/work/entre-parcelles/' },\n        ],\n      },\n      {\n        title: 'Elsewhere',\n        links: [\n          { label: 'LinkedIn', href: 'https://www.linkedin.com/in/xmiranda-phd-ux' },\n          { label: 'Email', href: 'mailto:ximemira@gmail.com' },\n        ],\n      },\n    ]}\n    note=\"Built to WCAG 2.2 AA. Some case-study sections are under NDA and shared on request.\"\n    tone=\"white\"\n  />\n);",
+          "template": [
+            "const White = () => (\n  <Footer",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ximena Miranda\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tagline",
+              "text": "\n    tagline=\"UX designer and researcher.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      {\n        title: 'Work',\n        links: [\n          { label: 'Peak', href: '/work/peak/' },\n          { label: 'Scriven', href: '/work/scriven/' },\n          { label: 'Entre-Parcelles', href: '/work/entre-parcelles/' },\n        ],\n      },\n      {\n        title: 'Elsewhere',\n        links: [\n          { label: 'LinkedIn', href: 'https://www.linkedin.com/in/xmiranda-phd-ux' },\n          { label: 'Email', href: 'mailto:ximemira@gmail.com' },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note=\"Built to WCAG 2.2 AA. Some case-study sections are under NDA and shared on request.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"white\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "tagline",
+                "columns",
+                "note",
+                "tone"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-footer--three-columns": {
+          "id": "navigation-footer--three-columns",
+          "name": "Three Columns",
+          "snippet": "const ThreeColumns = () => (\n  <Footer\n    name=\"Ximena Miranda\"\n    tagline=\"UX designer and researcher.\"\n    columns={[\n      { title: 'Work', links: [{ label: 'Peak', href: '/work/peak/' }] },\n      { title: 'About', links: [{ label: 'Bio', href: '/about/' }] },\n      { title: 'Elsewhere', links: [{ label: 'LinkedIn', href: 'https://www.linkedin.com/' }] },\n    ]}\n    note=\"Built to WCAG 2.2 AA. Some case-study sections are under NDA and shared on request.\"\n  />\n);",
+          "template": [
+            "const ThreeColumns = () => (\n  <Footer",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ximena Miranda\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tagline",
+              "text": "\n    tagline=\"UX designer and researcher.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      { title: 'Work', links: [{ label: 'Peak', href: '/work/peak/' }] },\n      { title: 'About', links: [{ label: 'Bio', href: '/about/' }] },\n      { title: 'Elsewhere', links: [{ label: 'LinkedIn', href: 'https://www.linkedin.com/' }] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note=\"Built to WCAG 2.2 AA. Some case-study sections are under NDA and shared on request.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "tagline",
+                "columns",
+                "note"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-footer--without-note": {
+          "id": "navigation-footer--without-note",
+          "name": "Without Note",
+          "snippet": "const WithoutNote = () => (\n  <Footer\n    name=\"Ximena Miranda\"\n    tagline={undefined}\n    columns={[\n      {\n        title: 'Work',\n        links: [\n          { label: 'Peak', href: '/work/peak/' },\n          { label: 'Scriven', href: '/work/scriven/' },\n          { label: 'Entre-Parcelles', href: '/work/entre-parcelles/' },\n        ],\n      },\n      {\n        title: 'Elsewhere',\n        links: [\n          { label: 'LinkedIn', href: 'https://www.linkedin.com/in/xmiranda-phd-ux' },\n          { label: 'Email', href: 'mailto:ximemira@gmail.com' },\n        ],\n      },\n    ]}\n    note={undefined}\n  />\n);",
+          "template": [
+            "const WithoutNote = () => (\n  <Footer",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Ximena Miranda\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tagline",
+              "text": "\n    tagline={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      {\n        title: 'Work',\n        links: [\n          { label: 'Peak', href: '/work/peak/' },\n          { label: 'Scriven', href: '/work/scriven/' },\n          { label: 'Entre-Parcelles', href: '/work/entre-parcelles/' },\n        ],\n      },\n      {\n        title: 'Elsewhere',\n        links: [\n          { label: 'LinkedIn', href: 'https://www.linkedin.com/in/xmiranda-phd-ux' },\n          { label: 'Email', href: 'mailto:ximemira@gmail.com' },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "tagline",
+                "columns",
+                "note"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

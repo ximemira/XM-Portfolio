@@ -1,0 +1,155 @@
+{
+  "components": {
+    "navigation-navlink": {
+      "id": "navigation-navlink",
+      "name": "NavLink",
+      "path": "./src/design-system/navigation/NavLink/NavLink.stories.tsx",
+      "import": "import { NavLink } from './NavLink';",
+      "stories": {
+        "navigation-navlink--default": {
+          "id": "navigation-navlink--default",
+          "name": "Default",
+          "snippet": "const Default = () => <NavLink href=\"/work/\">Work</NavLink>;",
+          "template": [
+            "const Default = () => <NavLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/work/\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Work"
+            },
+            "</NavLink>;"
+          ]
+        },
+        "navigation-navlink--current": {
+          "id": "navigation-navlink--current",
+          "name": "Current",
+          "snippet": "const Current = () => <NavLink href=\"/work/\" current>Work</NavLink>;",
+          "template": [
+            "const Current = () => <NavLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/work/\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": " current",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "current",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Work"
+            },
+            "</NavLink>;"
+          ]
+        },
+        "navigation-navlink--on-mint": {
+          "id": "navigation-navlink--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => <NavLink href=\"/work/\">Work</NavLink>;",
+          "template": [
+            "const OnMint = () => <NavLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/work/\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Work"
+            },
+            "</NavLink>;"
+          ]
+        },
+        "navigation-navlink--current-on-yellow": {
+          "id": "navigation-navlink--current-on-yellow",
+          "name": "Current On Yellow",
+          "snippet": "const CurrentOnYellow = () => <NavLink href=\"/work/\" current>Work</NavLink>;",
+          "template": [
+            "const CurrentOnYellow = () => <NavLink",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"/work/\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "current",
+              "text": " current",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "current",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Work"
+            },
+            "</NavLink>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

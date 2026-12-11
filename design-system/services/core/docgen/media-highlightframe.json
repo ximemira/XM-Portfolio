@@ -1,0 +1,217 @@
+{
+  "components": {
+    "media-highlightframe": {
+      "id": "media-highlightframe",
+      "path": "./src/design-system/media/HighlightFrame/HighlightFrame.stories.tsx",
+      "name": "HighlightFrame",
+      "description": "A tilted yellow outline that points at one detail of a screenshot. One per image. Place it inside a relatively positioned wrapper that also holds the image.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HighlightFrame",
+        "exportName": "HighlightFrame",
+        "filePath": "src/design-system/media/HighlightFrame/HighlightFrame.tsx",
+        "props": {
+          "top": {
+            "name": "top",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Position and size as a percentage of the image it sits on (0 to 100).",
+            "defaultValue": null,
+            "parent": {
+              "name": "HighlightFrameProps",
+              "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HighlightFrameProps",
+                "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+              }
+            ]
+          },
+          "left": {
+            "name": "left",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HighlightFrameProps",
+              "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HighlightFrameProps",
+                "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HighlightFrameProps",
+              "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HighlightFrameProps",
+                "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HighlightFrameProps",
+              "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HighlightFrameProps",
+                "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+              }
+            ]
+          },
+          "rotate": {
+            "name": "rotate",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tilt in degrees. Negative is counter-clockwise.",
+            "defaultValue": {
+              "value": "-8"
+            },
+            "parent": {
+              "name": "HighlightFrameProps",
+              "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HighlightFrameProps",
+                "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "What the frame points at (\"Progress timeline\"). Omit when the nearby text already says it: the frame is then hidden from assistive tech.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HighlightFrameProps",
+              "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HighlightFrameProps",
+                "fileName": "src/design-system/media/HighlightFrame/HighlightFrame.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "top": {
+          "name": "top",
+          "description": "Position and size as a percentage of the image it sits on (0 to 100).",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "left": {
+          "name": "left",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "rotate": {
+          "name": "rotate",
+          "description": "Tilt in degrees. Negative is counter-clockwise.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "-8"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "What the frame points at (\"Progress timeline\"). Omit when the nearby text already says it: the frame is then hidden from assistive tech.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

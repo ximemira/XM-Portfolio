@@ -1,0 +1,390 @@
+{
+  "v": 1,
+  "components": {
+    "foundations-colors": {
+      "id": "foundations-colors",
+      "name": "Colors",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-colors.json#/components/foundations-colors"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-colors.json#/components/foundations-colors"
+      }
+    },
+    "foundations-shape-and-focus": {
+      "id": "foundations-shape-and-focus",
+      "name": "Shape",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-shape-and-focus.json#/components/foundations-shape-and-focus"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-shape-and-focus.json#/components/foundations-shape-and-focus"
+      }
+    },
+    "foundations-spacing-and-grid": {
+      "id": "foundations-spacing-and-grid",
+      "name": "SpacingAndGrid",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-spacing-and-grid.json#/components/foundations-spacing-and-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-spacing-and-grid.json#/components/foundations-spacing-and-grid"
+      }
+    },
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-typography.json#/components/foundations-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-typography.json#/components/foundations-typography"
+      }
+    },
+    "layout-container": {
+      "id": "layout-container",
+      "name": "Container",
+      "description": "Sets the page margin so every edge lands on the same column line. Holds a Grid, or sits around plain content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-container.json#/components/layout-container"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-container.json#/components/layout-container"
+      }
+    },
+    "layout-eyebrowheadline": {
+      "id": "layout-eyebrowheadline",
+      "name": "EyebrowHeadline",
+      "description": "An eyebrow (\"Case study 1/3 – Topic\") above a headline that states the conclusion.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-eyebrowheadline.json#/components/layout-eyebrowheadline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-eyebrowheadline.json#/components/layout-eyebrowheadline"
+      }
+    },
+    "layout-grid": {
+      "id": "layout-grid",
+      "name": "Grid",
+      "description": "The 12-column grid (4 columns under 720px). Place children with GridItem.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-grid.json#/components/layout-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-grid.json#/components/layout-grid"
+      }
+    },
+    "layout-impactband": {
+      "id": "layout-impactband",
+      "name": "ImpactBand",
+      "description": "Full-bleed mint band with a title above a NodeLine. Only the band lives here; the nodes are a NodeLine.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-impactband.json#/components/layout-impactband"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-impactband.json#/components/layout-impactband"
+      }
+    },
+    "layout-railsection": {
+      "id": "layout-railsection",
+      "name": "RailSection",
+      "description": "A section with the deck's vertical rail on the left. Under 720px the rail becomes a bar on top.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-railsection.json#/components/layout-railsection"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-railsection.json#/components/layout-railsection"
+      }
+    },
+    "layout-stack": {
+      "id": "layout-stack",
+      "name": "Stack",
+      "description": "Puts children in a line with one token gap. The building block for composed components: use it instead of writing flex CSS.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-stack.json#/components/layout-stack"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-stack.json#/components/layout-stack"
+      }
+    },
+    "layout-takeawayband": {
+      "id": "layout-takeawayband",
+      "name": "TakeawayBand",
+      "description": "The closing \"Key takeaways\" band: 3 or 4 columns, a bold lead and one sentence each. Ink on mint.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-takeawayband.json#/components/layout-takeawayband"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-takeawayband.json#/components/layout-takeawayband"
+      }
+    },
+    "media-figure": {
+      "id": "media-figure",
+      "name": "Figure",
+      "description": "An image with a frame, an optional caption and an optional hover animation. One component for screenshots, photos and mint duotone working documents.",
+      "docgen": {
+        "$ref": "../services/core/docgen/media-figure.json#/components/media-figure"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/media-figure.json#/components/media-figure"
+      }
+    },
+    "media-highlightframe": {
+      "id": "media-highlightframe",
+      "name": "HighlightFrame",
+      "description": "A tilted yellow outline that points at one detail of a screenshot. One per image. Place it inside a relatively positioned wrapper that also holds the image.",
+      "docgen": {
+        "$ref": "../services/core/docgen/media-highlightframe.json#/components/media-highlightframe"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/media-highlightframe.json#/components/media-highlightframe"
+      }
+    },
+    "navigation-footer": {
+      "id": "navigation-footer",
+      "name": "Footer",
+      "description": "The site footer. Repeats the 12-column grid; links sit in columns, never centred.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-footer.json#/components/navigation-footer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-footer.json#/components/navigation-footer"
+      }
+    },
+    "navigation-navbar": {
+      "id": "navigation-navbar",
+      "name": "NavBar",
+      "description": "The site header: name at the left, page links at the right, on the page margins. Always visible, no menu to open.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-navbar.json#/components/navigation-navbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-navbar.json#/components/navigation-navbar"
+      }
+    },
+    "navigation-navlink": {
+      "id": "navigation-navlink",
+      "name": "NavLink",
+      "description": "A link in site navigation. Underline appears on hover and focus; the current page keeps a thick one.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-navlink.json#/components/navigation-navlink"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-navlink.json#/components/navigation-navlink"
+      }
+    },
+    "navigation-skiplink": {
+      "id": "navigation-skiplink",
+      "name": "SkipLink",
+      "description": "First focusable element on every page. Hidden until it receives keyboard focus.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-skiplink.json#/components/navigation-skiplink"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-skiplink.json#/components/navigation-skiplink"
+      }
+    },
+    "navigation-stepper": {
+      "id": "navigation-stepper",
+      "name": "Stepper",
+      "description": "Numbered case-study navigation that mirrors the rail names. Links jump to sections; arrow keys move between steps.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-stepper.json#/components/navigation-stepper"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-stepper.json#/components/navigation-stepper"
+      }
+    },
+    "patterns-datatable": {
+      "id": "patterns-datatable",
+      "name": "DataTable",
+      "description": "A comparison or scoring table (heuristic scores, benchmark matrix, test method table).",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-datatable.json#/components/patterns-datatable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-datatable.json#/components/patterns-datatable"
+      }
+    },
+    "patterns-diamondlist": {
+      "id": "patterns-diamondlist",
+      "name": "DiamondList",
+      "description": "A list whose bullet is the ◆ diamond.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-diamondlist.json#/components/patterns-diamondlist"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-diamondlist.json#/components/patterns-diamondlist"
+      }
+    },
+    "patterns-insightlist": {
+      "id": "patterns-insightlist",
+      "name": "InsightList",
+      "description": "\"Bold concept ▶ one-sentence lesson\" list for CRITICAL INSIGHTS and BUILD INSIGHTS.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-insightlist.json#/components/patterns-insightlist"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-insightlist.json#/components/patterns-insightlist"
+      }
+    },
+    "patterns-linenode": {
+      "id": "patterns-linenode",
+      "name": "LineNode",
+      "description": "One diamond on a line, with a key value and/or text under it. The parts of a `NodeLine`:\na start node, middle nodes and an end node. With no value and no text it is just the diamond (a line terminator).",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-linenode.json#/components/patterns-linenode"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-linenode.json#/components/patterns-linenode"
+      }
+    },
+    "patterns-nodeline": {
+      "id": "patterns-nodeline",
+      "name": "NodeLine",
+      "description": "A line with a diamond node per item, each with a key value and/or text. Built from LineNode: start, middle and end join into one line.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-nodeline.json#/components/patterns-nodeline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-nodeline.json#/components/patterns-nodeline"
+      }
+    },
+    "patterns-procon": {
+      "id": "patterns-procon",
+      "name": "ProCon",
+      "description": "▲ pro and ▼ con markers. Each is a shape plus hidden text (\"Pro:\" / \"Con:\"), never colour alone.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-procon.json#/components/patterns-procon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-procon.json#/components/patterns-procon"
+      }
+    },
+    "patterns-projectcard": {
+      "id": "patterns-projectcard",
+      "name": "ProjectCard",
+      "description": "A linked card for a project. It only composes library pieces (Figure, ChamferCard, ArrowTag, Heading, Text, StatTile, Stack); every part is optional.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-projectcard.json#/components/patterns-projectcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-projectcard.json#/components/patterns-projectcard"
+      }
+    },
+    "patterns-stattile": {
+      "id": "patterns-stattile",
+      "name": "StatTile",
+      "description": "A big number with a short label. Group tiles in a row (\"A: vs benchmark\", \"B: learning effect\").",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-stattile.json#/components/patterns-stattile"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-stattile.json#/components/patterns-stattile"
+      }
+    },
+    "patterns-summarytable": {
+      "id": "patterns-summarytable",
+      "name": "SummaryTable",
+      "description": "At-a-glance key/value project summary on yellow rows: Project, My role, Methods, Tools.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-summarytable.json#/components/patterns-summarytable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-summarytable.json#/components/patterns-summarytable"
+      }
+    },
+    "primitives-arrowtag": {
+      "id": "primitives-arrowtag",
+      "name": "ArrowTag",
+      "description": "Arrow-tail tag pointing right: tools, team size, credentials, \"Case study 1/3\", swimlane row labels.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-arrowtag.json#/components/primitives-arrowtag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-arrowtag.json#/components/primitives-arrowtag"
+      }
+    },
+    "primitives-button": {
+      "id": "primitives-button",
+      "name": "Button",
+      "description": "The one call-to-action control. Renders a <button> for actions and an <a> for navigation.\nNo className/style: variation is by `variant` only. See RULES.md.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-button.json#/components/primitives-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-button.json#/components/primitives-button"
+      }
+    },
+    "primitives-chamfercard": {
+      "id": "primitives-chamfercard",
+      "name": "ChamferCard",
+      "description": "Box with 45 degree cut corners. Replaces rounded cards. No shadow, no border.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-chamfercard.json#/components/primitives-chamfercard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-chamfercard.json#/components/primitives-chamfercard"
+      }
+    },
+    "primitives-heading": {
+      "id": "primitives-heading",
+      "name": "Heading",
+      "description": "A heading whose semantic level and visual size are chosen separately.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-heading.json#/components/primitives-heading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-heading.json#/components/primitives-heading"
+      }
+    },
+    "primitives-iconbadge": {
+      "id": "primitives-iconbadge",
+      "name": "IconBadge",
+      "description": "Icon in a solid circle. The only circle in the system besides flow nodes.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-iconbadge.json#/components/primitives-iconbadge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-iconbadge.json#/components/primitives-iconbadge"
+      }
+    },
+    "primitives-label": {
+      "id": "primitives-label",
+      "name": "Label",
+      "description": "Bold caps data label: BACKGROUND, AIM, IMPACT, FINDINGS. Write the text normally; CSS capitalises it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-label.json#/components/primitives-label"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-label.json#/components/primitives-label"
+      }
+    },
+    "primitives-link": {
+      "id": "primitives-link",
+      "name": "Link",
+      "description": "An inline text link: ink, underlined, thicker underline on hover. For calls to action use Button.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-link.json#/components/primitives-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-link.json#/components/primitives-link"
+      }
+    },
+    "primitives-text": {
+      "id": "primitives-text",
+      "name": "Text",
+      "description": "Running text. Flush-left, ragged-right, never centred or justified.",
+      "docgen": {
+        "$ref": "../services/core/docgen/primitives-text.json#/components/primitives-text"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/primitives-text.json#/components/primitives-text"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

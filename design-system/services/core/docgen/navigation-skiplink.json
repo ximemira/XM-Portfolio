@@ -1,0 +1,94 @@
+{
+  "components": {
+    "navigation-skiplink": {
+      "id": "navigation-skiplink",
+      "path": "./src/design-system/navigation/SkipLink/SkipLink.stories.tsx",
+      "name": "SkipLink",
+      "description": "First focusable element on every page. Hidden until it receives keyboard focus.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SkipLink",
+        "exportName": "SkipLink",
+        "filePath": "src/design-system/navigation/SkipLink/SkipLink.tsx",
+        "props": {
+          "targetId": {
+            "name": "targetId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "id of the main landmark this link jumps to.",
+            "defaultValue": {
+              "value": "'main'"
+            },
+            "parent": {
+              "name": "SkipLinkProps",
+              "fileName": "src/design-system/navigation/SkipLink/SkipLink.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SkipLinkProps",
+                "fileName": "src/design-system/navigation/SkipLink/SkipLink.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Skip to main content'"
+            },
+            "parent": {
+              "name": "SkipLinkProps",
+              "fileName": "src/design-system/navigation/SkipLink/SkipLink.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SkipLinkProps",
+                "fileName": "src/design-system/navigation/SkipLink/SkipLink.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "targetId": {
+          "name": "targetId",
+          "description": "id of the main landmark this link jumps to.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'main'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Skip to main content'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

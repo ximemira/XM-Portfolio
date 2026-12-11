@@ -1,0 +1,280 @@
+{
+  "components": {
+    "primitives-iconbadge": {
+      "id": "primitives-iconbadge",
+      "name": "IconBadge",
+      "path": "./src/design-system/primitives/IconBadge/IconBadge.stories.tsx",
+      "import": "import { IconBadge } from './IconBadge';\nimport { Mail, Search, Users } from 'lucide-react';\nimport mural from '../../../assets/tools/mural-mono.png?url';",
+      "stories": {
+        "primitives-iconbadge--mint": {
+          "id": "primitives-iconbadge--mint",
+          "name": "Mint",
+          "snippet": "const Mint = () => (\n  <IconBadge icon={<Search strokeWidth={2} />} label=\"Research\" />\n);",
+          "template": [
+            "const Mint = () => (\n  <IconBadge",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Search strokeWidth={2} />}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Research\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "primitives-iconbadge--yellow": {
+          "id": "primitives-iconbadge--yellow",
+          "name": "Yellow",
+          "snippet": "const Yellow = () => (\n  <IconBadge icon={<Users strokeWidth={2} />} label=\"Testing\" tone=\"yellow\" />\n);",
+          "template": [
+            "const Yellow = () => (\n  <IconBadge",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Users strokeWidth={2} />}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Testing\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"yellow\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "primitives-iconbadge--small": {
+          "id": "primitives-iconbadge--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <IconBadge icon={<Mail strokeWidth={2} />} label=\"Contact\" size=\"sm\" />\n);",
+          "template": [
+            "const Small = () => (\n  <IconBadge",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Mail strokeWidth={2} />}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Contact\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "primitives-iconbadge--without-label": {
+          "id": "primitives-iconbadge--without-label",
+          "name": "Without Label",
+          "snippet": "const WithoutLabel = () => (\n  <IconBadge icon={<Search strokeWidth={2} />} label={undefined} />\n);",
+          "template": [
+            "const WithoutLabel = () => (\n  <IconBadge",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Search strokeWidth={2} />}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "primitives-iconbadge--yellow-on-mint": {
+          "id": "primitives-iconbadge--yellow-on-mint",
+          "name": "Yellow On Mint",
+          "snippet": "const YellowOnMint = () => (\n  <IconBadge icon={<Search strokeWidth={2} />} label=\"Research\" tone=\"yellow\" />\n);",
+          "template": [
+            "const YellowOnMint = () => (\n  <IconBadge",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Search strokeWidth={2} />}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Research\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"yellow\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "primitives-iconbadge--extra-small": {
+          "id": "primitives-iconbadge--extra-small",
+          "name": "Extra Small",
+          "snippet": "const ExtraSmall = () => (\n  <IconBadge icon={<Search strokeWidth={2} />} label=\"Research\" size=\"xs\" />\n);",
+          "template": [
+            "const ExtraSmall = () => (\n  <IconBadge",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={<Search strokeWidth={2} />}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Research\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "primitives-iconbadge--logo-no-circle": {
+          "id": "primitives-iconbadge--logo-no-circle",
+          "name": "Logo No Circle",
+          "snippet": "const LogoNoCircle = () => (\n  <IconBadge\n    icon={<img src={mural} alt=\"\" />}\n    label={undefined}\n    tone=\"none\"\n    size=\"xs\"\n  />\n);",
+          "template": [
+            "const LogoNoCircle = () => (\n  <IconBadge",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<img src={mural} alt=\"\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"none\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"xs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "tone",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "A logo alone, with no circle: the tool tiles. Use an `<img alt=\"\">`; the name sits beside it."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

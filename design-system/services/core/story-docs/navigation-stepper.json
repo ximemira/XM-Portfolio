@@ -1,0 +1,181 @@
+{
+  "components": {
+    "navigation-stepper": {
+      "id": "navigation-stepper",
+      "name": "Stepper",
+      "path": "./src/design-system/navigation/Stepper/Stepper.stories.tsx",
+      "import": "import { Stepper } from './Stepper';",
+      "stories": {
+        "navigation-stepper--first-step": {
+          "id": "navigation-stepper--first-step",
+          "name": "First Step",
+          "snippet": "const FirstStep = () => (\n  <Stepper\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}\n    activeIndex={0}\n  />\n);",
+          "template": [
+            "const FirstStep = () => (\n  <Stepper",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeIndex",
+              "text": "\n    activeIndex={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "activeIndex"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-stepper--middle-step": {
+          "id": "navigation-stepper--middle-step",
+          "name": "Middle Step",
+          "snippet": "const MiddleStep = () => (\n  <Stepper\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}\n    activeIndex={2}\n  />\n);",
+          "template": [
+            "const MiddleStep = () => (\n  <Stepper",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeIndex",
+              "text": "\n    activeIndex={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "activeIndex"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-stepper--sticky": {
+          "id": "navigation-stepper--sticky",
+          "name": "Sticky",
+          "snippet": "const Sticky = () => (\n  <Stepper\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}\n    activeIndex={3}\n    sticky\n  />\n);",
+          "template": [
+            "const Sticky = () => (\n  <Stepper",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeIndex",
+              "text": "\n    activeIndex={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sticky",
+              "text": "\n    sticky",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "activeIndex",
+                "sticky"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-stepper--on-mint": {
+          "id": "navigation-stepper--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <Stepper\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}\n    activeIndex={0}\n  />\n);",
+          "template": [
+            "const OnMint = () => (\n  <Stepper",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeIndex",
+              "text": "\n    activeIndex={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "activeIndex"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-stepper--arrow-keys": {
+          "id": "navigation-stepper--arrow-keys",
+          "name": "Arrow Keys",
+          "snippet": "const ArrowKeys = () => (\n  <Stepper\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}\n    activeIndex={0}\n  />\n);",
+          "template": [
+            "const ArrowKeys = () => (\n  <Stepper",
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={[\n      { label: 'Overview', href: '#overview' },\n      { label: 'Exploration', href: '#exploration' },\n      { label: 'Definition', href: '#definition' },\n      { label: 'Brand identity', href: '#brand-identity' },\n      { label: 'Testing', href: '#testing' },\n      { label: 'Impact', href: '#impact' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "activeIndex",
+              "text": "\n    activeIndex={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "steps",
+                "activeIndex"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Interaction test: arrow keys, Home and End move focus between the steps."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

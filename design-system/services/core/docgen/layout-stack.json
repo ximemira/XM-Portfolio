@@ -1,0 +1,326 @@
+{
+  "components": {
+    "layout-stack": {
+      "id": "layout-stack",
+      "path": "./src/design-system/layout/Stack/Stack.stories.tsx",
+      "name": "Stack",
+      "description": "Puts children in a line with one token gap. The building block for composed components: use it instead of writing flex CSS.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Stack",
+        "exportName": "Stack",
+        "filePath": "src/design-system/layout/Stack/Stack.tsx",
+        "props": {
+          "direction": {
+            "name": "direction",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"column\" | \"row\"",
+              "value": [
+                {
+                  "value": "\"column\""
+                },
+                {
+                  "value": "\"row\""
+                }
+              ]
+            },
+            "description": "column stacks children top to bottom, row lays them out left to right.",
+            "defaultValue": {
+              "value": "'column'"
+            },
+            "parent": {
+              "name": "StackProps",
+              "fileName": "src/design-system/layout/Stack/Stack.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackProps",
+                "fileName": "src/design-system/layout/Stack/Stack.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 6",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Space between children, in 8px steps: 1 = 8px, 2 = 16px, 3 = 24px, 4 = 32px, 6 = 48px.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "StackProps",
+              "fileName": "src/design-system/layout/Stack/Stack.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackProps",
+                "fileName": "src/design-system/layout/Stack/Stack.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"baseline\" | \"end\" | \"stretch\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"baseline\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"stretch\""
+                }
+              ]
+            },
+            "description": "Alignment across the direction. `baseline` lines up text of different sizes (a big number beside its label).",
+            "defaultValue": {
+              "value": "'start'"
+            },
+            "parent": {
+              "name": "StackProps",
+              "fileName": "src/design-system/layout/Stack/Stack.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackProps",
+                "fileName": "src/design-system/layout/Stack/Stack.tsx"
+              }
+            ]
+          },
+          "wrap": {
+            "name": "wrap",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Let a row wrap onto more lines instead of overflowing.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "StackProps",
+              "fileName": "src/design-system/layout/Stack/Stack.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackProps",
+                "fileName": "src/design-system/layout/Stack/Stack.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"div\" | \"ul\" | \"ol\" | \"li\"",
+              "value": [
+                {
+                  "value": "\"div\""
+                },
+                {
+                  "value": "\"ul\""
+                },
+                {
+                  "value": "\"ol\""
+                },
+                {
+                  "value": "\"li\""
+                }
+              ]
+            },
+            "description": "Use `ul`, `ol` and `li` when the children are list items.",
+            "defaultValue": {
+              "value": "'div'"
+            },
+            "parent": {
+              "name": "StackProps",
+              "fileName": "src/design-system/layout/Stack/Stack.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackProps",
+                "fileName": "src/design-system/layout/Stack/Stack.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StackProps",
+              "fileName": "src/design-system/layout/Stack/Stack.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StackProps",
+                "fileName": "src/design-system/layout/Stack/Stack.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "direction": {
+          "name": "direction",
+          "description": "column stacks children top to bottom, row lays them out left to right.",
+          "type": {
+            "required": false,
+            "raw": "\"column\" | \"row\"",
+            "name": "enum",
+            "value": [
+              "column",
+              "row"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"column\" | \"row\""
+            },
+            "defaultValue": {
+              "summary": "'column'"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "Space between children, in 8px steps: 1 = 8px, 2 = 16px, 3 = 24px, 4 = 32px, 6 = 48px.",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4 | 6",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 6"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "Alignment across the direction. `baseline` lines up text of different sizes (a big number beside its label).",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"baseline\" | \"end\" | \"stretch\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "baseline",
+              "end",
+              "stretch"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"baseline\" | \"end\" | \"stretch\""
+            },
+            "defaultValue": {
+              "summary": "'start'"
+            }
+          }
+        },
+        "wrap": {
+          "name": "wrap",
+          "description": "Let a row wrap onto more lines instead of overflowing.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "Use `ul`, `ol` and `li` when the children are list items.",
+          "type": {
+            "required": false,
+            "raw": "\"div\" | \"ul\" | \"ol\" | \"li\"",
+            "name": "enum",
+            "value": [
+              "div",
+              "ul",
+              "ol",
+              "li"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"div\" | \"ul\" | \"ol\" | \"li\""
+            },
+            "defaultValue": {
+              "summary": "'div'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

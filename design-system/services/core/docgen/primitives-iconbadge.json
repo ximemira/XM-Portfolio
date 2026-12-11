@@ -1,0 +1,195 @@
+{
+  "components": {
+    "primitives-iconbadge": {
+      "id": "primitives-iconbadge",
+      "path": "./src/design-system/primitives/IconBadge/IconBadge.stories.tsx",
+      "name": "IconBadge",
+      "description": "Icon in a solid circle. The only circle in the system besides flow nodes.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "IconBadge",
+        "exportName": "IconBadge",
+        "filePath": "src/design-system/primitives/IconBadge/IconBadge.tsx",
+        "props": {
+          "icon": {
+            "name": "icon",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "An icon element (`<Mail />` from lucide-react) or a logo `<img alt=\"\" />`. Decorative: it is hidden from assistive tech.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconBadgeProps",
+              "fileName": "src/design-system/primitives/IconBadge/IconBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconBadgeProps",
+                "fileName": "src/design-system/primitives/IconBadge/IconBadge.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Visible caption under the badge. Without it the badge must sit next to text that names it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconBadgeProps",
+              "fileName": "src/design-system/primitives/IconBadge/IconBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconBadgeProps",
+                "fileName": "src/design-system/primitives/IconBadge/IconBadge.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"mint\" | \"yellow\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"mint\""
+                },
+                {
+                  "value": "\"yellow\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "none = the icon or logo alone, with no circle (tool logos).",
+            "defaultValue": {
+              "value": "'mint'"
+            },
+            "parent": {
+              "name": "IconBadgeProps",
+              "fileName": "src/design-system/primitives/IconBadge/IconBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconBadgeProps",
+                "fileName": "src/design-system/primitives/IconBadge/IconBadge.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"xs\" | \"sm\" | \"md\"",
+              "value": [
+                {
+                  "value": "\"xs\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "IconBadgeProps",
+              "fileName": "src/design-system/primitives/IconBadge/IconBadge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconBadgeProps",
+                "fileName": "src/design-system/primitives/IconBadge/IconBadge.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "icon": {
+          "name": "icon",
+          "description": "An icon element (`<Mail />` from lucide-react) or a logo `<img alt=\"\" />`. Decorative: it is hidden from assistive tech.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Visible caption under the badge. Without it the badge must sit next to text that names it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "none = the icon or logo alone, with no circle (tool logos).",
+          "type": {
+            "required": false,
+            "raw": "\"mint\" | \"yellow\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "mint",
+              "yellow",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"mint\" | \"yellow\" | \"none\""
+            },
+            "defaultValue": {
+              "summary": "'mint'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"xs\" | \"sm\" | \"md\"",
+            "name": "enum",
+            "value": [
+              "xs",
+              "sm",
+              "md"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"xs\" | \"sm\" | \"md\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

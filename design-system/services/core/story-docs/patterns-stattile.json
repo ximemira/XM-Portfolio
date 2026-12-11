@@ -1,0 +1,303 @@
+{
+  "components": {
+    "patterns-stattile": {
+      "id": "patterns-stattile",
+      "name": "StatTile",
+      "path": "./src/design-system/patterns/StatTile/StatTile.stories.tsx",
+      "import": "import { StatTile } from './StatTile';",
+      "stories": {
+        "patterns-stattile--yellow": {
+          "id": "patterns-stattile--yellow",
+          "name": "Yellow",
+          "snippet": "const Yellow = () => <StatTile value=\"85%\" label=\"Completion rate\" />;",
+          "template": [
+            "const Yellow = () => <StatTile",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"85%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Completion rate\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-stattile--mint": {
+          "id": "patterns-stattile--mint",
+          "name": "Mint",
+          "snippet": "const Mint = () => (\n  <StatTile value=\"+0.8\" label=\"Aesthetic appeal\" tone=\"mint\" />\n);",
+          "template": [
+            "const Mint = () => (\n  <StatTile",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"+0.8\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Aesthetic appeal\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"mint\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "label",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-stattile--tint": {
+          "id": "patterns-stattile--tint",
+          "name": "Tint",
+          "snippet": "const Tint = () => (\n  <StatTile value=\"3.2/5\" label=\"Overall engagement\" tone=\"tint\" />\n);",
+          "template": [
+            "const Tint = () => (\n  <StatTile",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"3.2/5\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Overall engagement\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"tint\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "label",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-stattile--no-box": {
+          "id": "patterns-stattile--no-box",
+          "name": "No Box",
+          "snippet": "const NoBox = () => (\n  <StatTile value=\"40%\" label=\"Faster onboarding\" tone=\"none\" />\n);",
+          "template": [
+            "const NoBox = () => (\n  <StatTile",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"40%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Faster onboarding\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"none\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "label",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-stattile--inline": {
+          "id": "patterns-stattile--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => (\n  <StatTile\n    value=\"<24 hrs\"\n    label=\"Research to shipped tool\"\n    tone=\"none\"\n    layout=\"inline\"\n  />\n);",
+          "template": [
+            "const Inline = () => (\n  <StatTile",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"<24 hrs\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Research to shipped tool\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"none\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"inline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "label",
+                "tone",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Label beside the number in small caps: the form used inside a ProjectCard."
+        },
+        "patterns-stattile--inline-on-mint": {
+          "id": "patterns-stattile--inline-on-mint",
+          "name": "Inline On Mint",
+          "snippet": "const InlineOnMint = () => (\n  <StatTile\n    value=\"80%\"\n    label=\"Unassisted completion\"\n    tone=\"none\"\n    layout=\"inline\"\n  />\n);",
+          "template": [
+            "const InlineOnMint = () => (\n  <StatTile",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"80%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Unassisted completion\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"none\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"inline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "label",
+                "tone",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-stattile--value-only": {
+          "id": "patterns-stattile--value-only",
+          "name": "Value Only",
+          "snippet": "const ValueOnly = () => <StatTile value=\"300+\" label={undefined} tone=\"none\" />;",
+          "template": [
+            "const ValueOnly = () => <StatTile",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"300+\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"none\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "label",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "A key value on its own, no label."
+        },
+        "patterns-stattile--row": {
+          "id": "patterns-stattile--row",
+          "name": "Row",
+          "snippet": "const Row = () => (\n  <div style={{ display: 'flex', gap: 24 }}>\n    <StatTile value=\"85%\" label=\"Completion rate\" />\n    <StatTile value=\"3.2/5\" label=\"Engagement\" tone=\"tint\" />\n    <StatTile value=\"N=25\" label=\"Participants\" tone=\"mint\" />\n  </div>\n);",
+          "template": [
+            "const Row = () => (\n  <div style={{ display: 'flex', gap: 24 }}>\n    <StatTile value=\"85%\" label=\"Completion rate\" />\n    <StatTile value=\"3.2/5\" label=\"Engagement\" tone=\"tint\" />\n    <StatTile value=\"N=25\" label=\"Participants\" tone=\"mint\" />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,63 @@
+{
+  "components": {
+    "layout-takeawayband": {
+      "id": "layout-takeawayband",
+      "name": "TakeawayBand",
+      "path": "./src/design-system/layout/TakeawayBand/TakeawayBand.stories.tsx",
+      "import": "import { TakeawayBand } from './TakeawayBand';",
+      "stories": {
+        "layout-takeawayband--four-columns": {
+          "id": "layout-takeawayband--four-columns",
+          "name": "Four Columns",
+          "snippet": "const FourColumns = () => (\n  <TakeawayBand\n    items={[\n      { lead: 'Test early with paper.', text: 'A five-minute paper test removed two screens before any code existed.' },\n      { lead: 'Scaffold, do not simplify.', text: 'Users finished the long form once it was split into four phases.' },\n      { lead: 'Bring evidence to compliance.', text: 'Follow-up testing turned a veto into a partnership.' },\n      { lead: 'Write the rule once.', text: 'Four components replaced nineteen one-off variants.' },\n    ]}\n  />\n);",
+          "template": [
+            "const FourColumns = () => (\n  <TakeawayBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { lead: 'Test early with paper.', text: 'A five-minute paper test removed two screens before any code existed.' },\n      { lead: 'Scaffold, do not simplify.', text: 'Users finished the long form once it was split into four phases.' },\n      { lead: 'Bring evidence to compliance.', text: 'Follow-up testing turned a veto into a partnership.' },\n      { lead: 'Write the rule once.', text: 'Four components replaced nineteen one-off variants.' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-takeawayband--three-columns": {
+          "id": "layout-takeawayband--three-columns",
+          "name": "Three Columns",
+          "snippet": "const ThreeColumns = () => (\n  <TakeawayBand\n    items={[\n      { lead: 'Test early.', text: 'Paper first.' },\n      { lead: 'Scaffold.', text: 'Phases beat length.' },\n      { lead: 'Write it once.', text: 'Components, not copies.' },\n    ]}\n  />\n);",
+          "template": [
+            "const ThreeColumns = () => (\n  <TakeawayBand",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { lead: 'Test early.', text: 'Paper first.' },\n      { lead: 'Scaffold.', text: 'Phases beat length.' },\n      { lead: 'Write it once.', text: 'Components, not copies.' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

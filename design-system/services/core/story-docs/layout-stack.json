@@ -1,0 +1,239 @@
+{
+  "components": {
+    "layout-stack": {
+      "id": "layout-stack",
+      "name": "Stack",
+      "path": "./src/design-system/layout/Stack/Stack.stories.tsx",
+      "import": "import { ArrowTag } from '../../primitives/ArrowTag';\nimport { Stack } from './Stack';\nimport { Text } from '../../primitives/Text';",
+      "stories": {
+        "layout-stack--column": {
+          "id": "layout-stack--column",
+          "name": "Column",
+          "snippet": "const Column = () => (\n  <Stack>\n    {[\n      <ArrowTag key=\"a\">01</ArrowTag>,\n      <Text key=\"b\">One short paragraph.</Text>,\n      <Text key=\"c\" variant=\"small\">\n        A caption.\n      </Text>,\n    ]}\n  </Stack>\n);",
+          "template": [
+            "const Column = () => (\n  <Stack",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <ArrowTag key=\"a\">01</ArrowTag>,\n      <Text key=\"b\">One short paragraph.</Text>,\n      <Text key=\"c\" variant=\"small\">\n        A caption.\n      </Text>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Stack>\n);"
+          ]
+        },
+        "layout-stack--row": {
+          "id": "layout-stack--row",
+          "name": "Row",
+          "snippet": "const Row = () => (\n  <Stack direction=\"row\" align=\"center\" gap={3}>\n    {[\n      <ArrowTag key=\"a\">01</ArrowTag>,\n      <Text key=\"b\">One short paragraph.</Text>,\n      <Text key=\"c\" variant=\"small\">\n        A caption.\n      </Text>,\n    ]}\n  </Stack>\n);",
+          "template": [
+            "const Row = () => (\n  <Stack",
+            {
+              "kind": "attr",
+              "arg": "direction",
+              "text": " direction=\"row\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": " align=\"center\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap={3}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "direction",
+                "align",
+                "gap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <ArrowTag key=\"a\">01</ArrowTag>,\n      <Text key=\"b\">One short paragraph.</Text>,\n      <Text key=\"c\" variant=\"small\">\n        A caption.\n      </Text>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Stack>\n);"
+          ]
+        },
+        "layout-stack--wrapping-row": {
+          "id": "layout-stack--wrapping-row",
+          "name": "Wrapping Row",
+          "snippet": "const WrappingRow = () => (\n  <Stack direction=\"row\" wrap gap={1}>\n    {[\n      <ArrowTag key=\"a\">01</ArrowTag>,\n      <Text key=\"b\">One short paragraph.</Text>,\n      <Text key=\"c\" variant=\"small\">\n        A caption.\n      </Text>,\n    ]}\n  </Stack>\n);",
+          "template": [
+            "const WrappingRow = () => (\n  <Stack",
+            {
+              "kind": "attr",
+              "arg": "direction",
+              "text": " direction=\"row\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrap",
+              "text": " wrap",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "direction",
+                "wrap",
+                "gap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <ArrowTag key=\"a\">01</ArrowTag>,\n      <Text key=\"b\">One short paragraph.</Text>,\n      <Text key=\"c\" variant=\"small\">\n        A caption.\n      </Text>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Stack>\n);"
+          ]
+        },
+        "layout-stack--baseline": {
+          "id": "layout-stack--baseline",
+          "name": "Baseline",
+          "snippet": "const Baseline = () => (\n  <Stack direction=\"row\" align=\"baseline\">\n    {[\n      <span key=\"n\" style={{ fontSize: 48, fontWeight: 800 }}>\n        40%\n      </span>,\n      <span key=\"l\">faster onboarding</span>,\n    ]}\n  </Stack>\n);",
+          "template": [
+            "const Baseline = () => (\n  <Stack",
+            {
+              "kind": "attr",
+              "arg": "direction",
+              "text": " direction=\"row\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": " align=\"baseline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "direction",
+                "align",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <span key=\"n\" style={{ fontSize: 48, fontWeight: 800 }}>\n        40%\n      </span>,\n      <span key=\"l\">faster onboarding</span>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Stack>\n);"
+          ]
+        },
+        "layout-stack--as-list": {
+          "id": "layout-stack--as-list",
+          "name": "As List",
+          "snippet": "const AsList = () => (\n  <Stack as=\"ul\" gap={1}>\n    {[<li key=\"a\">First</li>, <li key=\"b\">Second</li>, <li key=\"c\">Third</li>]}\n  </Stack>\n);",
+          "template": [
+            "const AsList = () => (\n  <Stack",
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": " as=\"ul\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "gap",
+              "text": " gap={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "as",
+                "gap",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[<li key=\"a\">First</li>, <li key=\"b\">Second</li>, <li key=\"c\">Third</li>]}",
+              "space": "\n    "
+            },
+            "\n  </Stack>\n);"
+          ]
+        },
+        "layout-stack--on-mint": {
+          "id": "layout-stack--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <Stack>\n    {[\n      <ArrowTag key=\"a\">01</ArrowTag>,\n      <Text key=\"b\">One short paragraph.</Text>,\n      <Text key=\"c\" variant=\"small\">\n        A caption.\n      </Text>,\n    ]}\n  </Stack>\n);",
+          "template": [
+            "const OnMint = () => (\n  <Stack",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <ArrowTag key=\"a\">01</ArrowTag>,\n      <Text key=\"b\">One short paragraph.</Text>,\n      <Text key=\"c\" variant=\"small\">\n        A caption.\n      </Text>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Stack>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

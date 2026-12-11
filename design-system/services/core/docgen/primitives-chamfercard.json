@@ -1,0 +1,328 @@
+{
+  "components": {
+    "primitives-chamfercard": {
+      "id": "primitives-chamfercard",
+      "path": "./src/design-system/primitives/ChamferCard/ChamferCard.stories.tsx",
+      "name": "ChamferCard",
+      "description": "Box with 45 degree cut corners. Replaces rounded cards. No shadow, no border.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ChamferCard",
+        "exportName": "ChamferCard",
+        "filePath": "src/design-system/primitives/ChamferCard/ChamferCard.tsx",
+        "props": {
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"tint\" | \"mint\" | \"white\" | \"yellow\"",
+              "value": [
+                {
+                  "value": "\"tint\""
+                },
+                {
+                  "value": "\"mint\""
+                },
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"yellow\""
+                }
+              ]
+            },
+            "description": "Fill. `white` is for use on mint or tint grounds; on a white page it has no visible edge.",
+            "defaultValue": {
+              "value": "'tint'"
+            },
+            "parent": {
+              "name": "ChamferCardProps",
+              "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChamferCardProps",
+                "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+              }
+            ]
+          },
+          "cut": {
+            "name": "cut",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Size of the 45 degree corner cut.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "ChamferCardProps",
+              "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChamferCardProps",
+                "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Inner space. Keep at least `md` when children are focusable so their focus ring is not clipped.",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "ChamferCardProps",
+              "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChamferCardProps",
+                "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+              }
+            ]
+          },
+          "hover": {
+            "name": "hover",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"yellow\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"yellow\""
+                }
+              ]
+            },
+            "description": "Colour feedback while the pointer is over the card. Decorative only: the card is not interactive, so nothing may depend on it.",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "ChamferCardProps",
+              "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChamferCardProps",
+                "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"div\" | \"article\" | \"li\"",
+              "value": [
+                {
+                  "value": "\"div\""
+                },
+                {
+                  "value": "\"article\""
+                },
+                {
+                  "value": "\"li\""
+                }
+              ]
+            },
+            "description": "`li` when the card is an item of a list you render yourself.",
+            "defaultValue": {
+              "value": "'div'"
+            },
+            "parent": {
+              "name": "ChamferCardProps",
+              "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChamferCardProps",
+                "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChamferCardProps",
+              "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChamferCardProps",
+                "fileName": "src/design-system/primitives/ChamferCard/ChamferCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "Fill. `white` is for use on mint or tint grounds; on a white page it has no visible edge.",
+          "type": {
+            "required": false,
+            "raw": "\"tint\" | \"mint\" | \"white\" | \"yellow\"",
+            "name": "enum",
+            "value": [
+              "tint",
+              "mint",
+              "white",
+              "yellow"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"tint\" | \"mint\" | \"white\" | \"yellow\""
+            },
+            "defaultValue": {
+              "summary": "'tint'"
+            }
+          }
+        },
+        "cut": {
+          "name": "cut",
+          "description": "Size of the 45 degree corner cut.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "Inner space. Keep at least `md` when children are focusable so their focus ring is not clipped.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "hover": {
+          "name": "hover",
+          "description": "Colour feedback while the pointer is over the card. Decorative only: the card is not interactive, so nothing may depend on it.",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"yellow\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "yellow"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"yellow\""
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "`li` when the card is an item of a list you render yourself.",
+          "type": {
+            "required": false,
+            "raw": "\"div\" | \"article\" | \"li\"",
+            "name": "enum",
+            "value": [
+              "div",
+              "article",
+              "li"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"div\" | \"article\" | \"li\""
+            },
+            "defaultValue": {
+              "summary": "'div'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

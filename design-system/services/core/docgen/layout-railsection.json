@@ -1,0 +1,281 @@
+{
+  "components": {
+    "layout-railsection": {
+      "id": "layout-railsection",
+      "path": "./src/design-system/layout/RailSection/RailSection.stories.tsx",
+      "name": "RailSection",
+      "description": "A section with the deck's vertical rail on the left. Under 720px the rail becomes a bar on top.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RailSection",
+        "exportName": "RailSection",
+        "filePath": "src/design-system/layout/RailSection/RailSection.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"Overview\" | \"Exploration\" | \"Definition\" | \"Brand identity\" | \"Testing\" | \"Impact\"",
+              "value": [
+                {
+                  "value": "\"Overview\""
+                },
+                {
+                  "value": "\"Exploration\""
+                },
+                {
+                  "value": "\"Definition\""
+                },
+                {
+                  "value": "\"Brand identity\""
+                },
+                {
+                  "value": "\"Testing\""
+                },
+                {
+                  "value": "\"Impact\""
+                }
+              ]
+            },
+            "description": "The case-study section this rail names. Same words as the Stepper steps.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RailSectionProps",
+              "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RailSectionProps",
+                "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+              }
+            ]
+          },
+          "sub": {
+            "name": "sub",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional outlined sub-label under the name. Decorative: put no information in it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RailSectionProps",
+              "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RailSectionProps",
+                "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"yellow\" | \"mint\"",
+              "value": [
+                {
+                  "value": "\"yellow\""
+                },
+                {
+                  "value": "\"mint\""
+                }
+              ]
+            },
+            "description": "yellow = structure (default). mint on showcase and brand-identity sections.",
+            "defaultValue": {
+              "value": "'yellow'"
+            },
+            "parent": {
+              "name": "RailSectionProps",
+              "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RailSectionProps",
+                "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+              }
+            ]
+          },
+          "ground": {
+            "name": "ground",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"white\" | \"mint\"",
+              "value": [
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"mint\""
+                }
+              ]
+            },
+            "description": "Ground colour behind the content. Alternate white and mint; never two mints in a row without a rail.",
+            "defaultValue": {
+              "value": "'white'"
+            },
+            "parent": {
+              "name": "RailSectionProps",
+              "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RailSectionProps",
+                "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Anchor id, so a Stepper step can link to the section.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RailSectionProps",
+              "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RailSectionProps",
+                "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RailSectionProps",
+              "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RailSectionProps",
+                "fileName": "src/design-system/layout/RailSection/RailSection.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "The case-study section this rail names. Same words as the Stepper steps.",
+          "type": {
+            "required": true,
+            "raw": "\"Overview\" | \"Exploration\" | \"Definition\" | \"Brand identity\" | \"Testing\" | \"Impact\"",
+            "name": "enum",
+            "value": [
+              "Overview",
+              "Exploration",
+              "Definition",
+              "Brand identity",
+              "Testing",
+              "Impact"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"Overview\" | \"Exploration\" | \"Definition\" | \"Brand identity\" | \"Testing\" | \"Impact\""
+            }
+          }
+        },
+        "sub": {
+          "name": "sub",
+          "description": "Optional outlined sub-label under the name. Decorative: put no information in it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "yellow = structure (default). mint on showcase and brand-identity sections.",
+          "type": {
+            "required": false,
+            "raw": "\"yellow\" | \"mint\"",
+            "name": "enum",
+            "value": [
+              "yellow",
+              "mint"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"yellow\" | \"mint\""
+            },
+            "defaultValue": {
+              "summary": "'yellow'"
+            }
+          }
+        },
+        "ground": {
+          "name": "ground",
+          "description": "Ground colour behind the content. Alternate white and mint; never two mints in a row without a rail.",
+          "type": {
+            "required": false,
+            "raw": "\"white\" | \"mint\"",
+            "name": "enum",
+            "value": [
+              "white",
+              "mint"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"white\" | \"mint\""
+            },
+            "defaultValue": {
+              "summary": "'white'"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Anchor id, so a Stepper step can link to the section.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "components": {
+    "patterns-datatable": {
+      "id": "patterns-datatable",
+      "name": "DataTable",
+      "path": "./src/design-system/patterns/DataTable/DataTable.stories.tsx",
+      "import": "import { DataTable } from './DataTable';",
+      "stories": {
+        "patterns-datatable--default": {
+          "id": "patterns-datatable--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <DataTable\n    caption=\"Sample heuristic scores\"\n    headers={['Heuristic', 'Benchmark', 'Redesign', 'Change']}\n    rows={[\n      ['Visibility of system status', '2.25', '4.25', '+2.00'],\n      ['Error prevention', '3.75', '4.00', '+0.25'],\n      ['Recognition over recall', '2.75', '4.50', '+1.75'],\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <DataTable",
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Sample heuristic scores\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n    headers={['Heuristic', 'Benchmark', 'Redesign', 'Change']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      ['Visibility of system status', '2.25', '4.25', '+2.00'],\n      ['Error prevention', '3.75', '4.00', '+0.25'],\n      ['Recognition over recall', '2.75', '4.50', '+1.75'],\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caption",
+                "headers",
+                "rows"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-datatable--emphasised-result": {
+          "id": "patterns-datatable--emphasised-result",
+          "name": "Emphasised Result",
+          "snippet": "const EmphasisedResult = () => (\n  <DataTable\n    caption=\"Sample heuristic scores\"\n    headers={['Heuristic', 'Benchmark', 'Redesign', 'Change']}\n    rows={[\n      ['Visibility of system status', '2.25', '4.25', '+2.00'],\n      ['Error prevention', '3.75', '4.00', '+0.25'],\n      ['Recognition over recall', '2.75', '4.50', '+1.75'],\n    ]}\n    emphasizeLastColumn\n  />\n);",
+          "template": [
+            "const EmphasisedResult = () => (\n  <DataTable",
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Sample heuristic scores\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n    headers={['Heuristic', 'Benchmark', 'Redesign', 'Change']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      ['Visibility of system status', '2.25', '4.25', '+2.00'],\n      ['Error prevention', '3.75', '4.00', '+0.25'],\n      ['Recognition over recall', '2.75', '4.50', '+1.75'],\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emphasizeLastColumn",
+              "text": "\n    emphasizeLastColumn",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caption",
+                "headers",
+                "rows",
+                "emphasizeLastColumn"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-datatable--visible-caption": {
+          "id": "patterns-datatable--visible-caption",
+          "name": "Visible Caption",
+          "snippet": "const VisibleCaption = () => (\n  <DataTable\n    caption=\"Sample heuristic scores\"\n    headers={['Heuristic', 'Benchmark', 'Redesign', 'Change']}\n    rows={[\n      ['Visibility of system status', '2.25', '4.25', '+2.00'],\n      ['Error prevention', '3.75', '4.00', '+0.25'],\n      ['Recognition over recall', '2.75', '4.50', '+1.75'],\n    ]}\n    captionVisible\n  />\n);",
+          "template": [
+            "const VisibleCaption = () => (\n  <DataTable",
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Sample heuristic scores\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n    headers={['Heuristic', 'Benchmark', 'Redesign', 'Change']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      ['Visibility of system status', '2.25', '4.25', '+2.00'],\n      ['Error prevention', '3.75', '4.00', '+0.25'],\n      ['Recognition over recall', '2.75', '4.50', '+1.75'],\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "captionVisible",
+              "text": "\n    captionVisible",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caption",
+                "headers",
+                "rows",
+                "captionVisible"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "patterns-datatable--on-tint": {
+          "id": "patterns-datatable--on-tint",
+          "name": "On Tint",
+          "snippet": "const OnTint = () => (\n  <DataTable\n    caption=\"Sample heuristic scores\"\n    headers={['Heuristic', 'Benchmark', 'Redesign', 'Change']}\n    rows={[\n      ['Visibility of system status', '2.25', '4.25', '+2.00'],\n      ['Error prevention', '3.75', '4.00', '+0.25'],\n      ['Recognition over recall', '2.75', '4.50', '+1.75'],\n    ]}\n  />\n);",
+          "template": [
+            "const OnTint = () => (\n  <DataTable",
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Sample heuristic scores\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n    headers={['Heuristic', 'Benchmark', 'Redesign', 'Change']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      ['Visibility of system status', '2.25', '4.25', '+2.00'],\n      ['Error prevention', '3.75', '4.00', '+0.25'],\n      ['Recognition over recall', '2.75', '4.50', '+1.75'],\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "caption",
+                "headers",
+                "rows"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

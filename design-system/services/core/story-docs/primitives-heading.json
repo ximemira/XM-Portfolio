@@ -1,0 +1,304 @@
+{
+  "components": {
+    "primitives-heading": {
+      "id": "primitives-heading",
+      "name": "Heading",
+      "path": "./src/design-system/primitives/Heading/Heading.stories.tsx",
+      "import": "import { Heading } from './Heading';",
+      "stories": {
+        "primitives-heading--default": {
+          "id": "primitives-heading--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Heading level={2}>\n    Design choices aligned with available resources for best impact\n  </Heading>\n);",
+          "template": [
+            "const Default = () => (\n  <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Design choices aligned with available resources for best impact",
+              "space": "\n    "
+            },
+            "\n  </Heading>\n);"
+          ]
+        },
+        "primitives-heading--display": {
+          "id": "primitives-heading--display",
+          "name": "Display",
+          "snippet": "const Display = () => <Heading level={1}>Ximena Miranda</Heading>;",
+          "template": [
+            "const Display = () => <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Ximena Miranda"
+            },
+            "</Heading>;"
+          ]
+        },
+        "primitives-heading--hero": {
+          "id": "primitives-heading--hero",
+          "name": "Hero",
+          "snippet": "const Hero = () => <Heading level={1} size=\"hero\">Ximena Miranda</Heading>;",
+          "template": [
+            "const Hero = () => <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"hero\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Ximena Miranda"
+            },
+            "</Heading>;"
+          ]
+        },
+        "primitives-heading--level-and-size-are-independent": {
+          "id": "primitives-heading--level-and-size-are-independent",
+          "name": "Level And Size Are Independent",
+          "snippet": "const LevelAndSizeAreIndependent = () => (\n  <Heading level={2} size=\"display\">\n    Design choices aligned with available resources for best impact\n  </Heading>\n);",
+          "template": [
+            "const LevelAndSizeAreIndependent = () => (\n  <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"display\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Design choices aligned with available resources for best impact",
+              "space": "\n    "
+            },
+            "\n  </Heading>\n);"
+          ],
+          "description": "Level 2 in the outline, but styled like a display heading: level and size are independent."
+        },
+        "primitives-heading--label-size": {
+          "id": "primitives-heading--label-size",
+          "name": "Label Size",
+          "snippet": "const LabelSize = () => (\n  <Heading level={3} size=\"label\">\n    Critical insights\n  </Heading>\n);",
+          "template": [
+            "const LabelSize = () => (\n  <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"label\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Critical insights",
+              "space": "\n    "
+            },
+            "\n  </Heading>\n);"
+          ]
+        },
+        "primitives-heading--french-title": {
+          "id": "primitives-heading--french-title",
+          "name": "French Title",
+          "snippet": "const FrenchTitle = () => (\n  <Heading level={2} lang=\"fr\">\n    Entre parcelles et portraits\n  </Heading>\n);",
+          "template": [
+            "const FrenchTitle = () => (\n  <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "lang",
+              "text": " lang=\"fr\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "lang",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Entre parcelles et portraits",
+              "space": "\n    "
+            },
+            "\n  </Heading>\n);"
+          ]
+        },
+        "primitives-heading--on-mint": {
+          "id": "primitives-heading--on-mint",
+          "name": "On Mint",
+          "snippet": "const OnMint = () => (\n  <Heading level={2}>\n    Design choices aligned with available resources for best impact\n  </Heading>\n);",
+          "template": [
+            "const OnMint = () => (\n  <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Design choices aligned with available resources for best impact",
+              "space": "\n    "
+            },
+            "\n  </Heading>\n);"
+          ]
+        },
+        "primitives-heading--on-yellow": {
+          "id": "primitives-heading--on-yellow",
+          "name": "On Yellow",
+          "snippet": "const OnYellow = () => (\n  <Heading level={2}>\n    Design choices aligned with available resources for best impact\n  </Heading>\n);",
+          "template": [
+            "const OnYellow = () => (\n  <Heading",
+            {
+              "kind": "attr",
+              "arg": "level",
+              "text": " level={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "level",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Design choices aligned with available resources for best impact",
+              "space": "\n    "
+            },
+            "\n  </Heading>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

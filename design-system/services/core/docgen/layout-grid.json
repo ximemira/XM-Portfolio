@@ -1,0 +1,108 @@
+{
+  "components": {
+    "layout-grid": {
+      "id": "layout-grid",
+      "path": "./src/design-system/layout/Grid/Grid.stories.tsx",
+      "name": "Grid",
+      "description": "The 12-column grid (4 columns under 720px). Place children with GridItem.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Grid",
+        "exportName": "Grid",
+        "filePath": "src/design-system/layout/Grid/Grid.tsx",
+        "props": {
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "Cross-axis alignment of the items. Default start: Swiss grids hang from the top edge.",
+            "defaultValue": {
+              "value": "'start'"
+            },
+            "parent": {
+              "name": "GridProps",
+              "fileName": "src/design-system/layout/Grid/Grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridProps",
+                "fileName": "src/design-system/layout/Grid/Grid.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridProps",
+              "fileName": "src/design-system/layout/Grid/Grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridProps",
+                "fileName": "src/design-system/layout/Grid/Grid.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "align": {
+          "name": "align",
+          "description": "Cross-axis alignment of the items. Default start: Swiss grids hang from the top edge.",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "'start'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

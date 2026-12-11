@@ -1,0 +1,122 @@
+{
+  "components": {
+    "navigation-navlink": {
+      "id": "navigation-navlink",
+      "path": "./src/design-system/navigation/NavLink/NavLink.stories.tsx",
+      "name": "NavLink",
+      "description": "A link in site navigation. Underline appears on hover and focus; the current page keeps a thick one.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NavLink",
+        "exportName": "NavLink",
+        "filePath": "src/design-system/navigation/NavLink/NavLink.tsx",
+        "props": {
+          "href": {
+            "name": "href",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavLinkProps",
+              "fileName": "src/design-system/navigation/NavLink/NavLink.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavLinkProps",
+                "fileName": "src/design-system/navigation/NavLink/NavLink.tsx"
+              }
+            ]
+          },
+          "current": {
+            "name": "current",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "True for the link that points at the page the user is on. Sets aria-current and a thick underline.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "NavLinkProps",
+              "fileName": "src/design-system/navigation/NavLink/NavLink.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavLinkProps",
+                "fileName": "src/design-system/navigation/NavLink/NavLink.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavLinkProps",
+              "fileName": "src/design-system/navigation/NavLink/NavLink.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavLinkProps",
+                "fileName": "src/design-system/navigation/NavLink/NavLink.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "current": {
+          "name": "current",
+          "description": "True for the link that points at the page the user is on. Sets aria-current and a thick underline.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

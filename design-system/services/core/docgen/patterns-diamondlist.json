@@ -1,0 +1,97 @@
+{
+  "components": {
+    "patterns-diamondlist": {
+      "id": "patterns-diamondlist",
+      "path": "./src/design-system/patterns/DiamondList/DiamondList.stories.tsx",
+      "name": "DiamondList",
+      "description": "A list whose bullet is the ◆ diamond.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DiamondList",
+        "exportName": "DiamondList",
+        "filePath": "src/design-system/patterns/DiamondList/DiamondList.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "readonly DiamondListItem[]",
+              "element": {
+                "name": "DiamondListItem"
+              }
+            },
+            "description": "A string, or `{ lead, text }` for a bold lead-in followed by the sentence. Keep to 4 items or fewer.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DiamondListProps",
+              "fileName": "src/design-system/patterns/DiamondList/DiamondList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DiamondListProps",
+                "fileName": "src/design-system/patterns/DiamondList/DiamondList.tsx"
+              }
+            ]
+          },
+          "ordered": {
+            "name": "ordered",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Numbers instead of diamonds, for steps that happen in order.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DiamondListProps",
+              "fileName": "src/design-system/patterns/DiamondList/DiamondList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DiamondListProps",
+                "fileName": "src/design-system/patterns/DiamondList/DiamondList.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "A string, or `{ lead, text }` for a bold lead-in followed by the sentence. Keep to 4 items or fewer.",
+          "type": {
+            "required": true,
+            "raw": "readonly DiamondListItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DiamondListItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly DiamondListItem[]"
+            }
+          }
+        },
+        "ordered": {
+          "name": "ordered",
+          "description": "Numbers instead of diamonds, for steps that happen in order.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

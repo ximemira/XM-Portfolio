@@ -1,0 +1,148 @@
+{
+  "components": {
+    "patterns-nodeline": {
+      "id": "patterns-nodeline",
+      "path": "./src/design-system/patterns/NodeLine/NodeLine.stories.tsx",
+      "name": "NodeLine",
+      "description": "A line with a diamond node per item, each with a key value and/or text. Built from LineNode: start, middle and end join into one line.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NodeLine",
+        "exportName": "NodeLine",
+        "filePath": "src/design-system/patterns/NodeLine/NodeLine.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "(string | NodeLineItem)[]",
+              "element": {
+                "name": "string | NodeLineItem"
+              }
+            },
+            "description": "Three to five nodes. A plain string is text only. The first is the start node and the last the end node.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NodeLineProps",
+              "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NodeLineProps",
+                "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"white\" | \"ink\"",
+              "value": [
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"ink\""
+                }
+              ]
+            },
+            "description": "Colour of the line and of every diamond (the same). white on mint or ink grounds; ink on white, mint or yellow.",
+            "defaultValue": {
+              "value": "'white'"
+            },
+            "parent": {
+              "name": "NodeLineProps",
+              "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NodeLineProps",
+                "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+              }
+            ]
+          },
+          "terminator": {
+            "name": "terminator",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Close the line with a bare diamond after the last item (every item is then a start or middle node).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "NodeLineProps",
+              "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NodeLineProps",
+                "fileName": "src/design-system/patterns/NodeLine/NodeLine.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Three to five nodes. A plain string is text only. The first is the start node and the last the end node.",
+          "type": {
+            "required": true,
+            "raw": "(string | NodeLineItem)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "string | NodeLineItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(string | NodeLineItem)[]"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Colour of the line and of every diamond (the same). white on mint or ink grounds; ink on white, mint or yellow.",
+          "type": {
+            "required": false,
+            "raw": "\"white\" | \"ink\"",
+            "name": "enum",
+            "value": [
+              "white",
+              "ink"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"white\" | \"ink\""
+            },
+            "defaultValue": {
+              "summary": "'white'"
+            }
+          }
+        },
+        "terminator": {
+          "name": "terminator",
+          "description": "Close the line with a bare diamond after the last item (every item is then a start or middle node).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

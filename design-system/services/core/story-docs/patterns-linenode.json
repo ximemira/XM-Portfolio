@@ -1,0 +1,317 @@
+{
+  "components": {
+    "patterns-linenode": {
+      "id": "patterns-linenode",
+      "name": "LineNode",
+      "path": "./src/design-system/patterns/LineNode/LineNode.stories.tsx",
+      "import": "import { LineNode } from './LineNode';\nimport { Stack } from '../../layout/Stack';",
+      "stories": {
+        "patterns-linenode--middle": {
+          "id": "patterns-linenode--middle",
+          "name": "Middle",
+          "snippet": "const Middle = () => <LineNode value=\"40%\" text=\"Faster client onboarding\" />;",
+          "template": [
+            "const Middle = () => <LineNode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"40%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Faster client onboarding\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "text"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "patterns-linenode--ink-on-white": {
+          "id": "patterns-linenode--ink-on-white",
+          "name": "Ink On White",
+          "snippet": "const InkOnWhite = () => (\n  <LineNode value=\"40%\" text=\"Faster client onboarding\" tone=\"ink\" />\n);",
+          "template": [
+            "const InkOnWhite = () => (\n  <LineNode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"40%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Faster client onboarding\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"ink\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "text",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Ink line and diamonds, for white, mint or yellow grounds."
+        },
+        "patterns-linenode--ink-on-mint": {
+          "id": "patterns-linenode--ink-on-mint",
+          "name": "Ink On Mint",
+          "snippet": "const InkOnMint = () => (\n  <LineNode value=\"40%\" text=\"Faster client onboarding\" tone=\"ink\" />\n);",
+          "template": [
+            "const InkOnMint = () => (\n  <LineNode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"40%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Faster client onboarding\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"ink\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "text",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-linenode--start": {
+          "id": "patterns-linenode--start",
+          "name": "Start",
+          "snippet": "const Start = () => (\n  <LineNode value=\"40%\" text=\"Faster client onboarding\" position=\"start\" />\n);",
+          "template": [
+            "const Start = () => (\n  <LineNode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"40%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Faster client onboarding\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "position",
+              "text": " position=\"start\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "text",
+                "position"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-linenode--end": {
+          "id": "patterns-linenode--end",
+          "name": "End",
+          "snippet": "const End = () => (\n  <LineNode value=\"40%\" text=\"Faster client onboarding\" position=\"end\" />\n);",
+          "template": [
+            "const End = () => (\n  <LineNode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"40%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Faster client onboarding\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "position",
+              "text": " position=\"end\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "text",
+                "position"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "patterns-linenode--value-only": {
+          "id": "patterns-linenode--value-only",
+          "name": "Value Only",
+          "snippet": "const ValueOnly = () => <LineNode value=\"300+\" text={undefined} />;",
+          "template": [
+            "const ValueOnly = () => <LineNode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"300+\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "text"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Key value alone."
+        },
+        "patterns-linenode--text-only": {
+          "id": "patterns-linenode--text-only",
+          "name": "Text Only",
+          "snippet": "const TextOnly = () => (\n  <LineNode value={undefined} text=\"Design system adopted by 4 teams\" />\n);",
+          "template": [
+            "const TextOnly = () => (\n  <LineNode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Design system adopted by 4 teams\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "text"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Text alone, no number."
+        },
+        "patterns-linenode--terminator": {
+          "id": "patterns-linenode--terminator",
+          "name": "Terminator",
+          "snippet": "const Terminator = () => (\n  <LineNode value={undefined} text={undefined} position=\"end\" />\n);",
+          "template": [
+            "const Terminator = () => (\n  <LineNode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "position",
+              "text": " position=\"end\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "text",
+                "position"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "No content: just the diamond that ends a line."
+        },
+        "patterns-linenode--whole-line": {
+          "id": "patterns-linenode--whole-line",
+          "name": "Whole Line",
+          "snippet": "const WholeLine = () => (\n  <>\n    <LineNode position=\"start\" value=\"40%\" text=\"Faster onboarding\" />\n    <LineNode value=\"300+\" text=\"Forms in one system\" />\n    <LineNode position=\"end\" value=\"10+ yrs\" />\n  </>\n);",
+          "template": [
+            "const WholeLine = () => (\n  <>\n    <LineNode position=\"start\" value=\"40%\" text=\"Faster onboarding\" />\n    <LineNode value=\"300+\" text=\"Forms in one system\" />\n    <LineNode position=\"end\" value=\"10+ yrs\" />\n  </>\n);"
+          ],
+          "description": "The three positions side by side, joined into one line. Prefer NodeLine, which does this for you."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

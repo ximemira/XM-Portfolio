@@ -1,0 +1,172 @@
+{
+  "components": {
+    "media-highlightframe": {
+      "id": "media-highlightframe",
+      "name": "HighlightFrame",
+      "path": "./src/design-system/media/HighlightFrame/HighlightFrame.stories.tsx",
+      "import": "import { HighlightFrame } from './HighlightFrame';",
+      "stories": {
+        "media-highlightframe--decorative": {
+          "id": "media-highlightframe--decorative",
+          "name": "Decorative",
+          "snippet": "const Decorative = () => (\n  <HighlightFrame top={8} left={6} width={40} height={22} />\n);",
+          "template": [
+            "const Decorative = () => (\n  <HighlightFrame",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": " top={8}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": " left={6}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={22}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "media-highlightframe--labelled": {
+          "id": "media-highlightframe--labelled",
+          "name": "Labelled",
+          "snippet": "const Labelled = () => (\n  <HighlightFrame\n    top={8}\n    left={6}\n    width={40}\n    height={22}\n    label=\"Progress timeline\"\n    rotate={-4}\n  />\n);",
+          "template": [
+            "const Labelled = () => (\n  <HighlightFrame",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": "\n    top={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n    left={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={22}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Progress timeline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rotate",
+              "text": "\n    rotate={-4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height",
+                "label",
+                "rotate"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "media-highlightframe--straight": {
+          "id": "media-highlightframe--straight",
+          "name": "Straight",
+          "snippet": "const Straight = () => (\n  <HighlightFrame top={40} left={30} width={35} height={30} rotate={0} />\n);",
+          "template": [
+            "const Straight = () => (\n  <HighlightFrame",
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": " top={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": " left={30}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={35}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={30}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rotate",
+              "text": " rotate={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "top",
+                "left",
+                "width",
+                "height",
+                "rotate"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
